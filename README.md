@@ -1,1 +1,7 @@
-hi
+# Entity Graph Complexity as a Lens for Understanding LLM Dialogue Summarization
+
+Long, multi-speaker dialogues, such as those found in the CRD3 dataset (Rameshkumar & Bailey, 2020), pose significant challenges for LLM-based abstractive summarization. Entities (characters, locations, items, events) are introduced and referenced across hundreds or thousands of turns, creating complex webs of relationships that a summarizer must track and compress. Meanwhile, recent work on LLM reasoning (Rameshkumar et al., 2025) has shown that model performance on graph reasoning tasks shifts sharply as structural complexity, measured by lookahead and branching factor, changes.
+
+We propose connecting these two findings. Given a long dialogue, we use LLM-based entity and relation extraction to construct an entity interaction graph over the dialogue's turn structure. We then compute graph complexity metrics (lookahead and branching factor) and study how LLM summarization behavior varies as a function of these metrics. Specifically, we measure whether entity pairs and relations present in gold summaries are preserved, altered, or omitted in LLM-generated summaries, stratified by structural complexity.
+
+Our hypothesis is that summarization quality is not uniform across a dialogue but tracks the underlying graph complexity of the entities involved. This yields a complexity-aware evaluation framework for dialogue summarization.
