@@ -1,0 +1,5 @@
+pipeline_v2/cache.tar.zst filter=lfs diff=lfs merge=lfs -text
+outputs/**/*.json filter=lfs diff=lfs merge=lfs -text
+data/aligned/*.json filter=lfs diff=lfs merge=lfs -text
+data/events/*.json filter=lfs diff=lfs merge=lfs -text
+data/transcripts/*.json filter=lfs diff=lfs merge=lfs -text
