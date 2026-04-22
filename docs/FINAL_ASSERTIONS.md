@@ -210,7 +210,7 @@ Key numbers:
 - Averaged one-shot precision drops from 44.9% to 14.4% (-30.5pp)
 - Averaged chunked precision stays between 31.7% and 37.9%, much flatter than one-shot
 
-The precision cliff is a search space scaling problem. When each chunk processes 200-300 turns, precision stays at 23-46% regardless of total episode length. The model's causal reasoning is intact. It fails only when forced to search across 2000+ turns.
+The cliff is consistent with known complexity thresholds for reasoning models: forcing the model to summarize 2000+ turns in one shot pushes the causal reasoning past the point where accuracy collapses. Chunking into 200-300 turn windows keeps each per-chunk reasoning task within the tractable regime, which is why precision stays at 23-46% independent of total episode length.
 
 E003's chunked gain is smaller (+9.8pp vs E001 +25.9pp and E002 +16.1pp). Two factors: E003's one-shot precision is already higher (16.5% vs 11.4% for E001) and its chunked summary is shorter (34K chars vs 40-43K). The smaller chunked output extracts fewer claims and, mechanically, fewer claims to validate means less room for the chunked-vs-oneshot gap to show up.
 
@@ -342,7 +342,7 @@ With the new pipeline (filtered graph and BFS≤3), N=200 precision by position 
 - One-shot output scales sublinearly with N (A1b, A3). Chars grow ~1.3-1.6x while N grows 8-11x under default prompting. Strong prompting raises the absolute ceiling about 4x but the slope stays flat or slightly negative. Both GPT and R1 show the pattern. Chunking, by contrast, is linear in N by construction (each chunk is an independent generation at fixed size), which is why it escapes the cliff
 - Chunking recovers the cliff (A5). Reducing search space to ~285 turns per prompt keeps precision flat at 23-46% across all N. Average improvement of +17.3pp at full episode
 - Human baseline. Human wiki precision (averaged 25.9%) is 1.8x better than LLM one-shot (averaged 14.4%). Chunked LLM (31.7%) matches or exceeds human precision
-- The cliff is a search space problem, not a reasoning problem. The model can do causal reasoning. It just can't search across 2000+ turns effectively. Chunking proves this by recovering precision with the same model on the same content
+- The cliff is consistent with documented complexity thresholds in large reasoning models. One-shot summarization of a full long dialogue exceeds the per-prompt complexity budget at which accuracy collapses. Chunking keeps each per-chunk reasoning task below that budget and recovers precision with the same model on the same content
 
 ---
 
