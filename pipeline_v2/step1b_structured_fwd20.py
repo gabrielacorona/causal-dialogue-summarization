@@ -185,14 +185,17 @@ def run(transcript_path, episode_id, speaker_map="", max_turns=None,
     # Phase C: Adjacent recovery
     print(f"\n{'='*50}\nPhase C: Adjacent-turn recovery (±3)\n{'='*50}",
           flush=True)
-    p4_links = adjacent_recovery(events, links, episode_data, max_turns, workers)
+    p4_links, p4_reasons = adjacent_recovery(events, links, episode_data,
+                                             max_turns, workers)
     links.extend(p4_links)
+    reasons.update(p4_reasons)
 
     # Phase D: Agent recovery
     print(f"\n{'='*50}\nPhase D: Agent-scoped recovery\n{'='*50}",
           flush=True)
-    p3_links = agent_recovery(events, links, speaker_map, workers)
+    p3_links, p3_reasons = agent_recovery(events, links, speaker_map, workers)
     links.extend(p3_links)
+    reasons.update(p3_reasons)
 
     # Deduplicate
     links = list({(l["cause"], l["effect"]): l for l in links}.values())

@@ -106,7 +106,8 @@ def api_call_openai(system, user, max_tokens=4096):
     payload = {"model": EXTRACT_MODEL,
                "messages": [{"role": "system", "content": system},
                             {"role": "user", "content": user}],
-               "max_completion_tokens": max_tokens, "temperature": 0}
+               "max_completion_tokens": max_tokens, "temperature": 0,
+               "response_format": {"type": "json_object"}}
     last_err = "unknown"
     for a in range(4):
         try:

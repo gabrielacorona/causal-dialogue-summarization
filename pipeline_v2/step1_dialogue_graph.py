@@ -172,10 +172,15 @@ def adjacent_recovery(events, existing_links, episode_data, max_turns,
     if not candidates:
         return []
 
-    P4_SYS = """For each pair of adjacent dialogue events, does the first lead to the second?
-Answer true if: A causes B, A prompts B, A enables B, or B is a direct response to A.
-Answer false if: A and B are unrelated, or just happen near each other.
-Return JSON: {"verdicts": [true, false, ...]}"""
+    P4_SYS = f"""You identify causal links between adjacent dialogue events.
+
+{CAUSATION_DEFINITION}
+
+For each numbered pair, decide whether it is a genuine causal link and
+give a brief reason. Return one entry per pair, in order.
+Return JSON: {{"verdicts": [{{"keep": true, "reason": "brief reason"}}, ...]}}
+Set keep=false (reason may be empty) for pairs that are unrelated or just
+happen near each other."""
 
     BATCH = 40
     batches = [candidates[i:i + BATCH] for i in range(0, len(candidates), BATCH)]
@@ -194,25 +199,37 @@ Return JSON: {"verdicts": [true, false, ...]}"""
             f"T{e2.get('turn',0)}: {e2['description'][:50]}"
             for j, (e1, e2) in enumerate(batch))
         user = (f"DIALOGUE:\n{local}\n\n{pairs}\n\n"
-                f"Return {{\"verdicts\": [...]}} — {len(batch)} booleans.")
+                f"Return {{\"verdicts\": [...]}} with {len(batch)} entries, "
+                f"one per pair in order.")
         r = api_call(P4_SYS, user)
+        links = []
+        reasons = {}
         if r and "verdicts" in r and len(r["verdicts"]) == len(batch):
-            return [{"cause": e1["id"], "effect": e2["id"], "strength": "direct"}
-                    for (e1, e2), v in zip(batch, r["verdicts"]) if v]
-        return []
+            for (e1, e2), v in zip(batch, r["verdicts"]):
+                # v may be a dict {keep, reason} or (legacy cache) a bool
+                keep = v.get("keep") if isinstance(v, dict) else bool(v)
+                if keep:
+                    links.append({"cause": e1["id"], "effect": e2["id"],
+                                  "strength": "direct"})
+                    reason = v.get("reason", "") if isinstance(v, dict) else ""
+                    reasons[(e1["id"], e2["id"])] = reason
+        return links, reasons
 
     new_links = []
+    new_reasons = {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as ex:
         futures = [ex.submit(process_batch, b) for b in batches]
         done = 0
         for f in concurrent.futures.as_completed(futures):
-            new_links.extend(f.result())
+            ls, rs = f.result()
+            new_links.extend(ls)
+            new_reasons.update(rs)
             done += 1
             if done % 20 == 0:
                 print(f"  C: {done}/{len(batches)}, +{len(new_links)}", flush=True)
 
     print(f"  Phase C: +{len(new_links)} adjacent links", flush=True)
-    return new_links
+    return new_links, new_reasons
 
 
 # ── Phase D: Pass 3 — Agent-scoped recovery ──────────────────────────────
@@ -254,10 +271,18 @@ def agent_recovery(events, existing_links, speaker_map, workers=10):
     agents = [(a, evts) for a, evts in events_by_agent.items()
               if len(evts) >= 3 and a != "MATT"]
 
-    P3_SYS = ("You find missing causal links between events involving "
-              "the same character. Only link if A genuinely causes or "
-              "leads to B in the story.\n"
-              "Return JSON: {\"new_links\": [{\"cause\": \"id\", \"effect\": \"id\"}]}")
+    P3_SYS = (f"You find missing causal links between events involving the "
+              f"same character.\n\n{CAUSATION_DEFINITION}\n\n"
+              "Additional constraint for same-character continuation: do NOT "
+              "link two events by the same character if they are separated "
+              "by 10+ turns where other speakers held the floor — the "
+              "discourse center shifted away and returned, so this is not a "
+              "genuine continuation. Only link if A exerts force on B "
+              "(speech act, information that changes B's trajectory, or "
+              "direct continuation within the same tight scene).\n\n"
+              "Return JSON: "
+              "{\"new_links\": [{\"cause\": \"id\", \"effect\": \"id\", "
+              "\"reason\": \"brief reason\"}]}")
 
     def process_agent(agent, evts):
         if len(evts) > 30:
@@ -277,28 +302,36 @@ def agent_recovery(events, existing_links, speaker_map, workers=10):
         user = (f'Events involving "{agent}":\n\n{event_list}{known_text}\n\n'
                 f"Any ADDITIONAL causal links? Return JSON.")
         r = api_call(P3_SYS, user)
+        links = []
+        reasons = {}
         if r:
-            return [l for l in r.get("new_links", [])
-                    if (l["cause"], l["effect"]) not in existing
-                    and l["cause"] in agent_ids and l["effect"] in agent_ids]
-        return []
+            for l in r.get("new_links", []):
+                c, e = l.get("cause"), l.get("effect")
+                if not c or not e:
+                    continue
+                if (c, e) in existing or c not in agent_ids or e not in agent_ids:
+                    continue
+                links.append({"cause": c, "effect": e, "strength": "indirect"})
+                reasons[(c, e)] = l.get("reason", "")
+        return links, reasons
 
     new_links = []
+    new_reasons = {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as ex:
         futures = {ex.submit(process_agent, a, e): a for a, e in agents}
         done = 0
         for f in concurrent.futures.as_completed(futures):
-            links = f.result()
+            links, reasons = f.result()
             for l in links:
-                l["strength"] = "indirect"
                 existing.add((l["cause"], l["effect"]))
             new_links.extend(links)
+            new_reasons.update(reasons)
             done += 1
             if done % 10 == 0 and new_links:
                 print(f"  D: {done}/{len(agents)}, +{len(new_links)}", flush=True)
 
     print(f"  Phase D: +{len(new_links)} agent recovery links", flush=True)
-    return new_links
+    return new_links, new_reasons
 
 
 # ── Main orchestrator ────────────────────────────────────────────────────
