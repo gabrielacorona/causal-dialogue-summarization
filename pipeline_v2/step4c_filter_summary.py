@@ -208,8 +208,8 @@ def cmd_prepare(args):
         cid = f"{l['cause']}|{l['effect']}"
         reason = reasons.get(cid, "")
         if not reason:
-            # No reason available — keep by default
-            cached_verdicts[cid] = True
+            # Fail closed on missing reason. Mirrors the cmd_run path.
+            cached_verdicts[cid] = False
             continue
 
         src = event_by_id.get(l["cause"], {})
@@ -393,7 +393,10 @@ def cmd_run(args):
         cid = f"{l['cause']}|{l['effect']}"
         reason = reasons.get(cid, "")
         if not reason:
-            return l, True
+            # No reason attached → fail closed. Symmetric with step1c.
+            # Under normal operation step4b always emits a reason, so this
+            # only triggers on rare malformed model output.
+            return l, False
 
         src = event_by_id.get(l["cause"], {})
         tgt = event_by_id.get(l["effect"], {})
