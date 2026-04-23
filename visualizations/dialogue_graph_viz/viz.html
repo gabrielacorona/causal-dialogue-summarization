@@ -14,7 +14,8 @@ th{text-align:left;padding:6px;border-bottom:2px solid #444;position:sticky;top:
 td{padding:4px 6px;border-bottom:1px solid #222;vertical-align:top;word-wrap:break-word;overflow-wrap:anywhere}
 .tn{color:#888;font-weight:bold}
 .sp{color:#ffd700;font-weight:bold}
-.ev{background:#0a3d62;border-left:3px solid #00d4ff;padding:2px 5px;border-radius:3px;margin:1px 0}
+.ev{background:#0a3d62;border-left:3px solid #00d4ff;padding:2px 5px;border-radius:3px;margin:1px 0;cursor:pointer}
+.ev:hover{background:#0e4a75;outline:1px solid #00d4ff}
 .ev-a{color:#ffa500;font-size:9px}
 .nm{color:#444;font-style:italic}
 .lo a{color:#00ff88;text-decoration:none;display:block;margin:1px 0;font-size:10px}
@@ -46,6 +47,28 @@ tr:target td{border-bottom:1px solid #00d4ff}
 .hint{color:#666;font-size:10px}
 .legend{font-size:10px;color:#888}
 .legend span{display:inline-block;padding:1px 6px;margin-right:6px;border-radius:3px;border-left:2px solid}
+
+/* Modal for potential-links inspector */
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,0.7);display:none;z-index:100;align-items:flex-start;justify-content:center;padding:40px 20px;overflow-y:auto}
+.overlay.show{display:flex}
+.modal{background:#16213e;border:1px solid #444;border-radius:8px;padding:16px 20px;width:min(1200px,100%);color:#e0e0e0;font-size:12px;max-height:calc(100vh - 80px);overflow-y:auto}
+.modal h2{margin:0 0 8px;color:#00d4ff;font-size:14px}
+.modal .close{float:right;cursor:pointer;color:#888;font-size:18px;line-height:1;user-select:none;background:none;border:none;padding:0 4px}
+.modal .close:hover{color:#fff}
+.modal .anchor{color:#888;font-size:11px;margin-bottom:12px}
+.modal .cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.modal .section{background:#0f1830;padding:10px 12px;border-radius:6px}
+.modal h3{font-size:12px;margin:0 0 8px;color:#ffd700}
+.modal .sub{font-size:11px;margin:8px 0 4px;color:#aaa;font-weight:bold;text-transform:uppercase}
+.modal .sub.ok{color:#00ff88}
+.modal .sub.no{color:#ff6666}
+.modal .lnk{padding:6px 8px;margin:3px 0;border-radius:4px;font-size:11px;line-height:1.35}
+.modal .lnk.ok{background:#15341a;border-left:3px solid #00ff88}
+.modal .lnk.no{background:#2d1515;border-left:3px solid #ff6666}
+.modal .lnk a{color:#9ad;text-decoration:none}
+.modal .lnk a:hover{text-decoration:underline}
+.modal .lnk .reason{color:#bbb;font-style:italic;margin-top:2px;font-size:10px}
+.modal .empty{color:#555;font-style:italic;font-size:10px}
 </style>
 </head>
 <body>
@@ -62,6 +85,10 @@ tr:target td{border-bottom:1px solid #00d4ff}
   <span style="background:#2a1a3d;border-left-color:#aa88ff;color:#aa88ff">Human wiki (at N)</span>
 </div>
 <div id="content"><div class="loading">Loading…</div></div>
+
+<div class="overlay" id="overlay" onclick="if(event.target===this)closeModal()">
+  <div class="modal" id="modal"></div>
+</div>
 
 <script>
 const EPISODES = {
@@ -91,6 +118,31 @@ async function ensureData(ep, n){
     if (!window.DATA[key]) tasks.push(loadScript('data/' + key + '.js'));
   }
   await Promise.all(tasks);
+}
+
+const _potentialIndex = {}; // ep -> {fwd:{id:[linkIdx]}, back:{id:[linkIdx]}, byId:{id:{t,desc,agents}}}
+
+async function ensurePotential(ep){
+  const key = 'ep' + ep + '_potential';
+  if (!window.DATA[key]) await loadScript('data/' + key + '.js');
+  if (!_potentialIndex[ep]) {
+    const pot = window.DATA[key];
+    const fwd = {}, back = {};
+    const links = pot.links;
+    for (let i = 0; i < links.length; i++) {
+      const [c, e] = links[i];
+      (fwd[c] = fwd[c] || []).push(i);
+      (back[e] = back[e] || []).push(i);
+    }
+    // Build event-by-id from base
+    const base = window.DATA['ep' + ep + '_base'];
+    const byId = {};
+    for (const turn of base.turns) {
+      for (const e of turn.events) byId[e.id] = {t: turn.n, desc: e.desc, agents: e.agents};
+    }
+    _potentialIndex[ep] = {fwd, back, byId, links};
+  }
+  return _potentialIndex[ep];
 }
 
 function esc(s){
@@ -144,7 +196,8 @@ function renderTurnRow(turn, oneshot, chunked, human, N){
   const evCol = turn.events.length === 0
     ? '<span class="nm">—</span>'
     : turn.events.map(e =>
-        '<div class="ev">' + esc(e.desc) +
+        '<div class="ev" data-eid="' + esc(e.id) + '" title="Click to see all potential links">' +
+        esc(e.desc) +
         ' <span class="ev-a">[' + esc(e.agents.join(', ')) + ']</span></div>'
       ).join('');
 
@@ -223,6 +276,101 @@ async function render(){
   parts.push('</tbody></table>');
   document.getElementById('content').innerHTML = parts.join('');
 }
+
+function closeModal(){
+  document.getElementById('overlay').classList.remove('show');
+}
+
+function renderLinkItem(link, otherId, idx, direction){
+  const [, , ok, reason] = link;
+  const data = _potentialIndex[curEp];
+  const other = data.byId[otherId];
+  if (!other) return '';
+  const label = direction === 'fwd' ? '→' : '←';
+  const cls = ok ? 'ok' : 'no';
+  const desc = esc(other.desc);
+  const agents = other.agents && other.agents.length
+    ? ' <span class="ev-a">[' + esc(other.agents.join(', ')) + ']</span>' : '';
+  return '<div class="lnk ' + cls + '">'
+    + '<a href="#t' + other.t + '" onclick="closeModal()">' + label + 'T' + other.t + '</a>: '
+    + desc + agents
+    + (reason ? '<div class="reason">' + esc(reason) + '</div>' : '')
+    + '</div>';
+}
+
+async function openEventModal(eventId){
+  const overlay = document.getElementById('overlay');
+  const modal = document.getElementById('modal');
+  modal.innerHTML = '<div class="loading">Loading potential links…</div>';
+  overlay.classList.add('show');
+
+  try {
+    await ensurePotential(curEp);
+  } catch (err) {
+    modal.innerHTML = '<div class="loading">Error: ' + esc(err.message) + '</div>';
+    return;
+  }
+
+  const data = _potentialIndex[curEp];
+  const self = data.byId[eventId];
+  if (!self) {
+    modal.innerHTML = '<div class="loading">Event not found.</div>';
+    return;
+  }
+
+  const fwdIdx = data.fwd[eventId] || [];
+  const backIdx = data.back[eventId] || [];
+
+  const outAcc = [], outRej = [];
+  for (const i of fwdIdx){
+    const l = data.links[i];
+    (l[2] ? outAcc : outRej).push(l);
+  }
+  const inAcc = [], inRej = [];
+  for (const i of backIdx){
+    const l = data.links[i];
+    (l[2] ? inAcc : inRej).push(l);
+  }
+
+  function section(title, acc, rej, dir){
+    const renderList = (arr) => arr.length
+      ? arr.map(l => renderLinkItem(l, dir === 'fwd' ? l[1] : l[0], 0, dir)).join('')
+      : '<div class="empty">(none)</div>';
+    return '<div class="section">'
+      + '<h3>' + esc(title) + '</h3>'
+      + '<div class="sub ok">Accepted (' + acc.length + ')</div>'
+      + renderList(acc)
+      + '<div class="sub no">Rejected (' + rej.length + ')</div>'
+      + renderList(rej)
+      + '</div>';
+  }
+
+  const agents = self.agents && self.agents.length
+    ? ' <span class="ev-a">[' + esc(self.agents.join(', ')) + ']</span>' : '';
+  const total = fwdIdx.length + backIdx.length;
+  const accepted = outAcc.length + inAcc.length;
+
+  modal.innerHTML =
+    '<button class="close" onclick="closeModal()">×</button>'
+    + '<h2>T' + self.t + ': ' + esc(self.desc) + agents + '</h2>'
+    + '<div class="anchor">' + total + ' proposed links · ' + accepted + ' accepted · ' + (total - accepted) + ' rejected</div>'
+    + '<div class="cols">'
+    + section('Outgoing (this event → others)', outAcc, outRej, 'fwd')
+    + section('Incoming (others → this event)', inAcc, inRej, 'back')
+    + '</div>';
+}
+
+document.addEventListener('click', (e) => {
+  const ev = e.target.closest('.ev[data-eid]');
+  if (ev) {
+    e.preventDefault();
+    openEventModal(ev.dataset.eid);
+  }
+});
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') closeModal();
+});
 
 document.getElementById('search').addEventListener('input', (e) => {
   searchQuery = e.target.value;

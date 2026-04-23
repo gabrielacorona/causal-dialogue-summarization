@@ -179,22 +179,83 @@ def sg_to_by_turn(sg, sent_to_turn):
     return {str(k): v for k, v in by_turn.items()}
 
 
-def build_summary_at_n(sg_path, filtered_graph, N):
-    """Load summary graph, restrict dialogue to turns<N, align, build by_turn."""
-    if not os.path.exists(sg_path):
-        return None
-    with open(sg_path) as f:
-        sg = json.load(f)
-    if not sg.get("events"):
-        return {"n_sents": 0, "n_links": 0, "by_turn": {}}
+def build_summary_potential(structured_path, reasons_path, filtered_links,
+                             sent_to_turn, sent_map):
+    """Build potential-links data for a summary variant.
 
+    - structured_path: pre-filter summary graph (all proposed links)
+    - reasons_path: dict "cause|effect" -> reason text
+    - filtered_links: set of (cause, effect) from sg_filtered (accepted)
+    - sent_to_turn: alignment dict (sent_id -> primary turn)
+    - sent_map: sent_id -> event dict with description
+    """
+    if not os.path.exists(structured_path):
+        return None
+    with open(structured_path) as f:
+        sg = json.load(f)
+    reasons = {}
+    if os.path.exists(reasons_path):
+        with open(reasons_path) as f:
+            reasons = json.load(f)
+
+    byId = {}
+    for e in sg["events"]:
+        sid = e["id"]
+        byId[sid] = {
+            "t": sent_to_turn.get(sid, 0),
+            "text": e["description"],
+        }
+    links = []
+    for l in sg["causal_links"]:
+        c, e = l["cause"], l["effect"]
+        ok = (c, e) in filtered_links
+        reason = reasons.get(f"{c}|{e}", "")
+        links.append([c, e, 1 if ok else 0, reason])
+    return {
+        "n_proposed": len(links),
+        "n_accepted": sum(1 for l in links if l[2]),
+        "byId": byId,
+        "links": links,
+    }
+
+
+def build_summary_at_n(structured_path, filtered_path, reasons_path,
+                       filtered_graph, N):
+    """Load summary graph, restrict dialogue to turns<N, align, build by_turn.
+
+    Returns a dict with 'by_turn' (using ONLY accepted links for display) and
+    a 'potential' field (all proposed links + accepted flag + reason) for
+    the click-to-inspect modal.
+    """
+    if not os.path.exists(structured_path):
+        return None
+    with open(structured_path) as f:
+        sg_pre = json.load(f)
+    if not sg_pre.get("events"):
+        return {"n_sents": 0, "n_links": 0, "by_turn": {}, "potential": None}
+
+    # Alignment uses the pre-filter events (same event set as filtered).
     d_events_all = [e for e in filtered_graph["events"]
                     if e.get("turn", 0) < N]
-    sent_to_turn = align_summary_to_turns(sg, d_events_all)
+    sent_to_turn = align_summary_to_turns(sg_pre, d_events_all)
+    sent_map = {e["id"]: e for e in sg_pre["events"]}
+
+    # Display uses only filtered (accepted) links for the summary column.
+    if os.path.exists(filtered_path):
+        with open(filtered_path) as f:
+            sg_filt = json.load(f)
+    else:
+        sg_filt = sg_pre
+    filtered_set = {(l["cause"], l["effect"]) for l in sg_filt["causal_links"]}
+
+    potential = build_summary_potential(
+        structured_path, reasons_path, filtered_set, sent_to_turn, sent_map)
+
     return {
-        "n_sents": len(sg["events"]),
-        "n_links": len(sg["causal_links"]),
-        "by_turn": sg_to_by_turn(sg, sent_to_turn),
+        "n_sents": len(sg_filt["events"]),
+        "n_links": len(sg_filt["causal_links"]),
+        "by_turn": sg_to_by_turn(sg_filt, sent_to_turn),
+        "potential": potential,
     }
 
 
@@ -229,18 +290,33 @@ def build_potential(ep, run):
 
 def build_chunked(ep, run, filtered_graph):
     """Chunked summary is per-episode (full-dialogue). Align once."""
-    sg_path = f"{REPO}/outputs/{run}/a5/sg_structured_{ep}_chunked.json"
-    if not os.path.exists(sg_path):
+    structured_path = f"{REPO}/outputs/{run}/a5/sg_structured_{ep}_chunked.json"
+    filtered_path   = f"{REPO}/outputs/{run}/a5/sg_filtered_{ep}_chunked.json"
+    reasons_path    = f"{REPO}/outputs/{run}/a5/sg_structured_{ep}_chunked_reasons.json"
+    if not os.path.exists(structured_path):
         return None
-    with open(sg_path) as f:
-        sg = json.load(f)
+    with open(structured_path) as f:
+        sg_pre = json.load(f)
 
     d_events_all = list(filtered_graph["events"])
-    sent_to_turn = align_summary_to_turns(sg, d_events_all)
+    sent_to_turn = align_summary_to_turns(sg_pre, d_events_all)
+    sent_map = {e["id"]: e for e in sg_pre["events"]}
+
+    if os.path.exists(filtered_path):
+        with open(filtered_path) as f:
+            sg_filt = json.load(f)
+    else:
+        sg_filt = sg_pre
+    filtered_set = {(l["cause"], l["effect"]) for l in sg_filt["causal_links"]}
+
+    potential = build_summary_potential(
+        structured_path, reasons_path, filtered_set, sent_to_turn, sent_map)
+
     return {
-        "n_sents": len(sg["events"]),
-        "n_links": len(sg["causal_links"]),
-        "by_turn": sg_to_by_turn(sg, sent_to_turn),
+        "n_sents": len(sg_filt["events"]),
+        "n_links": len(sg_filt["causal_links"]),
+        "by_turn": sg_to_by_turn(sg_filt, sent_to_turn),
+        "potential": potential,
     }
 
 
@@ -270,6 +346,10 @@ td{padding:4px 6px;border-bottom:1px solid #222;vertical-align:top;word-wrap:bre
 .li a:hover{text-decoration:underline;background:#3a1a3a}
 
 /* One-shot GPT summary (green) */
+.os-ev,.ch-ev,.hu-ev{cursor:pointer}
+.os-ev:hover{background:#22552b;outline:1px solid #00ff88}
+.ch-ev:hover{background:#553822;outline:1px solid #ff8844}
+.hu-ev:hover{background:#38225a;outline:1px solid #aa88ff}
 .os-ev{background:#1a3d1a;border-left:3px solid #00ff88;padding:2px 5px;margin:2px 0;border-radius:3px}
 .os-lk a{color:#00ff88;text-decoration:none;font-size:10px;display:block;margin:1px 0}
 .os-lk a:hover{text-decoration:underline;background:#1a3a1a}
@@ -425,7 +505,7 @@ async function switchEp(ep){
   await render();
 }
 
-function renderSummaryCell(items, evClass, lkClass, maxLinks){
+function renderSummaryCell(items, evClass, lkClass, maxLinks, kind){
   if (!items || !items.length) return '';
   return items.map(s => {
     const fwd = s.fwd.slice(0, maxLinks).map(l =>
@@ -434,7 +514,8 @@ function renderSummaryCell(items, evClass, lkClass, maxLinks){
     const back = s.back.slice(0, maxLinks).map(l =>
       '<span class="' + lkClass + ' back"><a href="#t' + l.t + '">←T' + l.t + ': ' + esc(trunc(l.text, 70)) + '</a></span>'
     ).join('');
-    return '<div class="' + evClass + '">' + esc(s.text) + '</div>' + fwd + back;
+    return '<div class="' + evClass + '" data-sid="' + esc(s.id) + '" data-kind="' + kind + '" title="Click to see all potential links">'
+      + esc(s.text) + '</div>' + fwd + back;
   }).join('');
 }
 
@@ -460,10 +541,10 @@ function renderTurnRow(turn, oneshot, chunked, human, N){
     .filter(() => turn.n < N);
 
   const osCol = renderSummaryCell(
-    (oneshot && oneshot.by_turn[String(turn.n)]) || [], 'os-ev', 'os-lk', 5);
-  const chCol = renderSummaryCell(chItems, 'ch-ev', 'ch-lk', 5);
+    (oneshot && oneshot.by_turn[String(turn.n)]) || [], 'os-ev', 'os-lk', 5, 'oneshot');
+  const chCol = renderSummaryCell(chItems, 'ch-ev', 'ch-lk', 5, 'chunked');
   const huCol = renderSummaryCell(
-    (human && human.by_turn[String(turn.n)]) || [], 'hu-ev', 'hu-lk', 5);
+    (human && human.by_turn[String(turn.n)]) || [], 'hu-ev', 'hu-lk', 5, 'human');
 
   return '<tr id="t' + turn.n + '">'
     + '<td class="tn">' + turn.n + '</td>'
@@ -606,11 +687,97 @@ async function openEventModal(eventId){
     + '</div>';
 }
 
+function summaryPotentialFor(kind){
+  const bundle = (kind === 'chunked')
+    ? window.DATA['ep' + curEp + '_chunked']
+    : window.DATA['ep' + curEp + '_n' + curN];
+  if (!bundle) return null;
+  if (kind === 'chunked')   return bundle.potential;
+  if (kind === 'oneshot')   return bundle.oneshot && bundle.oneshot.potential;
+  if (kind === 'human')     return bundle.human   && bundle.human.potential;
+  return null;
+}
+
+function sumKindLabel(kind){
+  return {oneshot: 'GPT one-shot', chunked: 'GPT chunked', human: 'Human wiki'}[kind] || kind;
+}
+
+function openSummaryModal(sid, kind){
+  const overlay = document.getElementById('overlay');
+  const modal = document.getElementById('modal');
+  const pot = summaryPotentialFor(kind);
+  if (!pot) {
+    modal.innerHTML = '<button class="close" onclick="closeModal()">×</button>'
+      + '<div class="loading">No potential-links data available for this summary.</div>';
+    overlay.classList.add('show');
+    return;
+  }
+  const self = pot.byId[sid];
+  if (!self) {
+    modal.innerHTML = '<button class="close" onclick="closeModal()">×</button>'
+      + '<div class="loading">Sentence not found.</div>';
+    overlay.classList.add('show');
+    return;
+  }
+
+  const outAcc = [], outRej = [], inAcc = [], inRej = [];
+  for (const l of pot.links){
+    if (l[0] === sid) (l[2] ? outAcc : outRej).push(l);
+    if (l[1] === sid) (l[2] ? inAcc : inRej).push(l);
+  }
+
+  function renderOne(l, dir){
+    const otherId = dir === 'fwd' ? l[1] : l[0];
+    const other = pot.byId[otherId];
+    if (!other) return '';
+    const label = dir === 'fwd' ? '→' : '←';
+    const cls = l[2] ? 'ok' : 'no';
+    const reason = l[3];
+    return '<div class="lnk ' + cls + '">'
+      + '<a href="#t' + other.t + '" onclick="closeModal()">' + label + 'T' + other.t + '</a>: '
+      + esc(other.text)
+      + (reason ? '<div class="reason">' + esc(reason) + '</div>' : '')
+      + '</div>';
+  }
+
+  function section(title, acc, rej, dir){
+    const renderList = (arr) => arr.length
+      ? arr.map(l => renderOne(l, dir)).join('')
+      : '<div class="empty">(none)</div>';
+    return '<div class="section">'
+      + '<h3>' + esc(title) + '</h3>'
+      + '<div class="sub ok">Accepted (' + acc.length + ')</div>' + renderList(acc)
+      + '<div class="sub no">Rejected (' + rej.length + ')</div>' + renderList(rej)
+      + '</div>';
+  }
+
+  const total = outAcc.length + outRej.length + inAcc.length + inRej.length;
+  const accepted = outAcc.length + inAcc.length;
+
+  modal.innerHTML =
+    '<button class="close" onclick="closeModal()">×</button>'
+    + '<h2>' + esc(sumKindLabel(kind)) + ' · ' + esc(sid) + ' (aligned T' + self.t + ')</h2>'
+    + '<div style="margin-bottom:10px;padding:6px 8px;background:#0f1830;border-radius:4px">' + esc(self.text) + '</div>'
+    + '<div class="anchor">' + total + ' proposed links · ' + accepted + ' accepted · ' + (total - accepted) + ' rejected</div>'
+    + '<div class="cols">'
+    + section('Outgoing (this sentence → others)', outAcc, outRej, 'fwd')
+    + section('Incoming (others → this sentence)', inAcc, inRej, 'back')
+    + '</div>';
+  overlay.classList.add('show');
+}
+
 document.addEventListener('click', (e) => {
   const ev = e.target.closest('.ev[data-eid]');
   if (ev) {
     e.preventDefault();
     openEventModal(ev.dataset.eid);
+    return;
+  }
+  const sev = e.target.closest('[data-sid][data-kind]');
+  if (sev) {
+    e.preventDefault();
+    openSummaryModal(sev.dataset.sid, sev.dataset.kind);
+    return;
   }
 });
 
@@ -673,18 +840,23 @@ def main():
 
         for N in Ns:
             print(f"  N={N}: oneshot…", flush=True, end=" ")
+            a1 = f"{REPO}/outputs/{run}/a1"
             one = build_summary_at_n(
-                f"{REPO}/outputs/{run}/a1/sg_structured_{ep}_n{N}.json",
+                f"{a1}/sg_structured_{ep}_n{N}.json",
+                f"{a1}/sg_filtered_{ep}_n{N}.json",
+                f"{a1}/sg_structured_{ep}_n{N}_reasons.json",
                 fg, N)
             print(f"{one['n_sents']}s", flush=True, end=" · ")
 
             print("human…", flush=True, end=" ")
             hu = build_summary_at_n(
-                f"{REPO}/outputs/{run}/a1/sg_structured_{ep}_human_n{N}.json",
+                f"{a1}/sg_structured_{ep}_human_n{N}.json",
+                f"{a1}/sg_filtered_{ep}_human_n{N}.json",
+                f"{a1}/sg_structured_{ep}_human_n{N}_reasons.json",
                 fg, N)
             if hu is None:
                 print("MISSING", flush=True)
-                hu = {"n_sents": 0, "n_links": 0, "by_turn": {}}
+                hu = {"n_sents": 0, "n_links": 0, "by_turn": {}, "potential": None}
             else:
                 print(f"{hu['n_sents']}s", flush=True)
 
