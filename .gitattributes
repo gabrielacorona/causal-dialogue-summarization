@@ -3,3 +3,4 @@ outputs/**/*.json filter=lfs diff=lfs merge=lfs -text
 data/aligned/*.json filter=lfs diff=lfs merge=lfs -text
 data/events/*.json filter=lfs diff=lfs merge=lfs -text
 data/transcripts/*.json filter=lfs diff=lfs merge=lfs -text
+visualizations/dialogue_graph_viz/data/*.js filter=lfs diff=lfs merge=lfs -text
