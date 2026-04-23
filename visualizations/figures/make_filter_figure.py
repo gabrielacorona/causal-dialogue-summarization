@@ -13,6 +13,7 @@ Output:
   docs/figures/filter_illustration.png
   docs/figures/filter_illustration.pdf
 """
+import glob
 import json
 import os
 import sys
@@ -21,11 +22,16 @@ import matplotlib.patches as mpatches
 from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
 
 REPO = os.path.realpath(os.path.join(os.path.dirname(__file__), "..", ".."))
-RUN = os.path.join(REPO, "outputs", "run_C1E001_20260422_105703")
 SRC_ID = "t12_zac_reports_audio_bottleneck"
 
 
+def latest_run(ep):
+    matches = sorted(glob.glob(os.path.join(REPO, "outputs", f"run_{ep}_*")))
+    return matches[-1]
+
+
 def load_case():
+    RUN = latest_run("C1E001")
     reasons = json.load(
         open(os.path.join(RUN, "graph_v2_structured_fwd20_C1E001_reasons.json")))
     graph = json.load(

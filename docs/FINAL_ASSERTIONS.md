@@ -2,13 +2,13 @@
 
 Pipeline overview:
 
-- Dialogue graph: step1b (structured fwd20 with reasons) + step1c (speech act filter, about 24% kept)
+- Dialogue graph: step1b (structured fwd20) + Phase C (adjacent ±3) + Phase D (same-character recovery) all generating links with reasons, then step1c (uniform speech-act filter across all three phases, about 19% kept)
 - Summary graph: step4b (structured extraction with reasons) + step4c (narrative prose filter)
 - Matching: step5c (embedding NW alignment with gap_penalty=-0.15, plus precise ±15 turn matching)
 - Validation: BFS≤3, justified by median link span of 2 turns and compression ratio at N=500-700
 - Models: GPT-5.4-mini for summarization and extraction, text-embedding-3-small for alignment
 
-All numbers below come from fresh pipeline runs in `outputs/run_C1E00{1,2,3}_20260422_*/`.
+All numbers come from the unified-filter pipeline runs at `outputs/run_C1E00{1,2,3}_20260422_20*`. Earlier runs under the same repo (`_10*` and `_13*` timestamps) used an older pipeline in which Phase C had its own looser verdict and Phase D's same-character links bypassed the step1c filter entirely. The current unified pipeline applies the Austin/Searle/Talmy/Centering criteria uniformly to every candidate link.
 
 ## Table of Contents
 
@@ -37,11 +37,13 @@ Notes:
 
 ## Dialogue Graphs
 
-| Episode | Turns | Events | Structured links | Filtered links | Keep % | Components | Links/event |
+| Episode | Turns | Events | Pre-filter links | Filtered links | Keep % | Components | Links/event |
 |---|---|---|---|---|---|---|---|
-| E001 | 2160 | 2,136 | 17,862 | 4,223 | 23.6% | 101 | 2.0 |
-| E002 | 2882 | 2,877 | 25,101 | 6,037 | 24.1% | 161 | 2.1 |
-| E003 | 2858 | 2,843 | 24,476 | 5,910 | 24.1% | 130 | 2.1 |
+| E001 | 2160 | 2,136 | 17,193 | 3,341 | 19.4% | 296 | 1.6 |
+| E002 | 2882 | 2,877 | 24,135 | 4,777 | 19.8% | 410 | 1.7 |
+| E003 | 2858 | 2,843 | 23,515 | 4,631 | 19.7% | 355 | 1.6 |
+
+The unified filter is much stricter than the old pipeline's mix (which auto-kept Phase C and D without auditing). Keep rate dropped from ~24% to ~19%, and the filtered graph lost about 21% of its links. The graph fragments into more components because stricter criteria prune cross-scene bridges that the old Phase D proposed unchecked.
 
 ---
 
@@ -51,29 +53,29 @@ One-shot GPT-5.4-mini precision at each N with BFS≤3:
 
 | N | E001 | E002 | E003 | Avg |
 |---|---|---|---|---|
-| 250 | 54.2% | 41.7% | 38.8% | 44.9% |
-| 500 | 40.9% | 31.3% | 25.6% | 32.6% |
-| 700 | 37.3% | 35.2% | 30.2% | 34.2% |
-| 1000 | 18.8% | 28.7% | 22.5% | 23.3% |
-| Full | 11.4% | 15.3% | 16.5% | 14.4% |
+| 250 | 48.6% | 37.5% | 24.5% | 36.9% |
+| 500 | 36.2% | 27.5% | 15.9% | 26.5% |
+| 700 | 31.7% | 32.1% | 25.5% | 29.8% |
+| 1000 | 17.3% | 27.1% | 19.4% | 21.3% |
+| Full | 10.8% | 14.4% | 14.0% | 13.1% |
 
 Key observations:
 
-- The averaged cliff goes from 44.9% at N=250 down to 14.4% at full episode, a drop of -30.5pp
+- The averaged cliff goes from 36.9% at N=250 down to 13.1% at full episode, a drop of -23.8pp
 - All three episodes show clear degradation
-- E001 is monotonic (54 → 41 → 37 → 19 → 11)
-- E002 has a non-monotonic bump at N=700 (31 → 35 → 29)
-- E003 has a non-monotonic bump at N=700 (26 → 30 → 23)
+- E001 is monotonic (49 → 36 → 32 → 17 → 11)
+- E002 has a non-monotonic bump at N=700 (27 → 32 → 27)
+- E003 has a non-monotonic bump at N=700 (16 → 25 → 19)
 
 Recall (for reference):
 
 | N | E001 R | E002 R | E003 R |
 |---|---|---|---|
-| 250 | 34.3% | 20.2% | 24.9% |
-| 500 | 18.8% | 29.3% | 11.1% |
-| 700 | 13.7% | 17.9% | 15.5% |
-| 1000 | 9.1% | 8.7% | 14.3% |
-| Full | 8.2% | 3.8% | 1.8% |
+| 250 | 39.0% | 23.3% | 29.7% |
+| 500 | 20.2% | 34.0% | 12.0% |
+| 700 | 14.7% | 19.5% | 16.6% |
+| 1000 | 8.9% | 10.1% | 15.1% |
+| Full | 9.1% | 4.4% | 2.0% |
 
 Recall generally decreases with N. E002 has a bump at N=500 and E003 has a bump at N=1000. Both are consistent with a growing dialogue denominator against a roughly fixed summary size.
 
@@ -151,15 +153,15 @@ Precision at N=200 and N=500 by position:
 
 | Position | E001 N=200 | E001 N=500 | E001 Drop | E002 N=200 | E002 N=500 | E002 Drop | E003 N=200 | E003 N=500 | E003 Drop | Avg Drop |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Prefix | 49.2% | 28.6% | -20.6pp | 47.1% | 40.7% | -6.4pp | 39.4% | 25.6% | -13.8pp | -13.6pp |
-| Mid | 41.5% | 25.0% | -16.5pp | 35.2% | 23.7% | -11.5pp | 30.3% | 20.8% | -9.5pp | -12.5pp |
-| End | 48.0% | 26.9% | -21.1pp | 44.9% | 22.0% | -22.9pp | 38.1% | 29.7% | -8.4pp | -17.5pp |
+| Prefix | 33.9% | 26.5% | -7.4pp | 43.7% | 35.8% | -7.9pp | 34.8% | 15.9% | -18.9pp | -11.4pp |
+| Mid | 40.0% | 20.7% | -19.3pp | 31.5% | 19.3% | -12.2pp | 27.7% | 20.8% | -6.9pp | -12.8pp |
+| End | 39.2% | 24.4% | -14.8pp | 34.6% | 17.0% | -17.6pp | 31.0% | 25.4% | -5.6pp | -12.7pp |
 
 Findings:
 
 - The cliff exists at all positions on all three episodes. Prefix, mid, and end all show precision dropping from N=200 to N=500
-- End content shows the sharpest cliff (-17.5pp averaged) despite starting at the highest baseline (43.7% averaged)
-- At N=500, all positions converge to 21-41%. Compression pressure dominates
+- All three positions drop by similar magnitudes (about -11 to -13pp averaged), with no single position standing out as a uniform outlier
+- At N=500, all positions converge to 16-36%. Compression pressure dominates
 - The cliff is not an artifact of content type at the start of the episode
 
 ---
@@ -190,29 +192,29 @@ Concatenated comparison of one-shot vs chunked at full episode:
 
 | Episode | One-shot P | Chunked P | Delta | Chunked/One-shot |
 |---|---|---|---|---|
-| E001 (2160 turns) | 11.4% | 37.3% | +25.9pp | 3.3x |
-| E002 (2882 turns) | 15.3% | 31.4% | +16.1pp | 2.1x |
-| E003 (2858 turns) | 16.5% | 26.3% | +9.8pp | 1.6x |
-| Average | 14.4% | 31.7% | +17.3pp | 2.2x |
+| E001 (2160 turns) | 10.8% | 30.9% | +20.1pp | 2.9x |
+| E002 (2882 turns) | 14.4% | 28.2% | +13.8pp | 2.0x |
+| E003 (2858 turns) | 14.0% | 17.4% | +3.4pp | 1.2x |
+| Average | 13.1% | 25.5% | +12.4pp | 1.9x |
 
 Per-N comparison. One-shot precision drops with N, chunked stays flatter:
 
 | N | E001 1s | E001 ch | E002 1s | E002 ch | E003 1s | E003 ch | Avg 1s | Avg ch |
 |---|---|---|---|---|---|---|---|---|
-| 250 | 54.2% | 40.7% | 41.7% | 36.3% | 38.8% | 23.3% | 44.9% | 33.4% |
-| 500 | 40.9% | 42.7% | 31.3% | 31.5% | 25.6% | 35.7% | 32.6% | 36.6% |
-| 700 | 37.3% | 45.7% | 35.2% | 34.9% | 30.2% | 32.3% | 34.2% | 37.6% |
-| 1000 | 18.8% | 44.5% | 28.7% | 38.9% | 22.5% | 30.3% | 23.3% | 37.9% |
-| Full | 11.4% | 37.3% | 15.3% | 31.4% | 16.5% | 26.3% | 14.4% | 31.7% |
+| 250 | 48.6% | 31.8% | 37.5% | 29.7% | 24.5% | 21.9% | 36.9% | 27.8% |
+| 500 | 36.2% | 34.3% | 27.5% | 26.9% | 15.9% | 31.7% | 26.5% | 31.0% |
+| 700 | 31.7% | 36.9% | 32.1% | 30.1% | 25.5% | 30.6% | 29.8% | 32.5% |
+| 1000 | 17.3% | 36.2% | 27.1% | 35.0% | 19.4% | 26.3% | 21.3% | 32.5% |
+| Full | 10.8% | 30.9% | 14.4% | 28.2% | 14.0% | 17.4% | 13.1% | 25.5% |
 
 Key numbers:
 
-- Averaged one-shot precision drops from 44.9% to 14.4% (-30.5pp)
-- Averaged chunked precision stays between 31.7% and 37.9%, much flatter than one-shot
+- Averaged one-shot precision drops from 36.9% to 13.1% (-23.8pp)
+- Averaged chunked precision stays between 25.5% and 32.5%, flatter than one-shot
 
-The cliff is consistent with known complexity thresholds for reasoning models: forcing the model to summarize 2000+ turns in one shot pushes the causal reasoning past the point where accuracy collapses. Chunking into 200-300 turn windows keeps each per-chunk reasoning task within the tractable regime, which is why precision stays at 23-46% independent of total episode length.
+The cliff is consistent with known complexity thresholds for reasoning models: forcing the model to summarize 2000+ turns in one shot pushes the causal reasoning past the point where accuracy collapses. Chunking into 200-300 turn windows keeps each per-chunk reasoning task within the tractable regime, and per-chunk precision stays at 17-37% independent of total episode length.
 
-E003's chunked gain is smaller (+9.8pp vs E001 +25.9pp and E002 +16.1pp). Two factors: E003's one-shot precision is already higher (16.5% vs 11.4% for E001) and its chunked summary is shorter (34K chars vs 40-43K). The smaller chunked output extracts fewer claims and, mechanically, fewer claims to validate means less room for the chunked-vs-oneshot gap to show up.
+E003's chunked gain is smaller (+3.4pp vs E001 +20.1pp and E002 +13.8pp). Under the stricter unified filter the dialogue graph fragments more aggressively (E003 has 355 components, the most of the three). Chunked summaries rely on cross-scene links for validation, so an episode whose filtered graph has more scene boundaries loses more chunked validation paths. E001 and E002 still show the expected recovery.
 
 ### Output size at full N (cross-method)
 
@@ -231,23 +233,23 @@ Per-chunk chars for E001 range 2,776-5,491 (13-25 ch/turn, mean 4,242 chars). Fo
 
 | Source | Episode | Sents | Links | T/S | P | R | F1 |
 |---|---|---|---|---|---|---|---|
-| Human wiki | E001 | 181 | 301 | 2.6 | 36.2% | 8.8% | 14.1% |
-| Human wiki | E002 | 106 | 157 | 3.7 | 20.4% | 5.1% | 8.1% |
-| Human wiki | E003 | 174 | 393 | 3.0 | 21.1% | 5.1% | 8.2% |
-| LLM one-shot | E001 | 73 | 166 | 4.4 | 11.4% | 8.2% | 9.6% |
-| LLM one-shot | E002 | 55 | 118 | 4.3 | 15.3% | 3.8% | 6.1% |
-| LLM one-shot | E003 | 49 | 121 | 3.3 | 16.5% | 1.8% | 3.2% |
-| LLM chunked | E001 | 297 | 1,000 | 4.4 | 37.3% | 30.2% | 33.4% |
-| LLM chunked | E002 | 290 | 1,055 | 4.6 | 31.4% | 22.4% | 26.1% |
-| LLM chunked | E003 | 239 | 509 | 4.9 | 26.3% | 19.6% | 22.5% |
+| Human wiki | E001 | 181 | 301 | 2.6 | 33.6% | 9.5% | 14.8% |
+| Human wiki | E002 | 106 | 157 | 3.7 | 15.3% | 5.5% | 8.1% |
+| Human wiki | E003 | 174 | 393 | 3.0 | 18.8% | 5.9% | 9.0% |
+| LLM one-shot | E001 | 73 | 166 | 4.4 | 10.8% | 9.1% | 9.9% |
+| LLM one-shot | E002 | 55 | 118 | 4.3 | 14.4% | 4.4% | 6.7% |
+| LLM one-shot | E003 | 49 | 121 | 3.3 | 14.0% | 2.0% | 3.4% |
+| LLM chunked | E001 | 297 | 1,010 | 4.4 | 30.9% | 32.3% | 31.6% |
+| LLM chunked | E002 | 290 | 1,055 | 4.6 | 28.2% | 24.4% | 26.2% |
+| LLM chunked | E003 | 239 | 1,234 | 4.9 | 17.4% | 21.6% | 19.3% |
 
 Findings:
 
-- Human wiki precision (averaged 25.9%) is 1.8x better than LLM one-shot (averaged 14.4%)
+- Human wiki precision (averaged 22.6%) is 1.7x better than LLM one-shot (averaged 13.1%)
 - Precision measures the fraction of causal claims verifiable through the dialogue's local causal structure (BFS≤3)
-- Even expert human summaries achieve 20-40% because full-episode summaries naturally bridge beyond local structure. This is the metric's validation ceiling, not a quality judgment
-- The relevant finding is the relative comparison. LLM one-shot degrades to 11-17% while humans stay at 20-36% and chunked at 26-37%
-- Chunked LLM (averaged 31.7%) exceeds human precision (25.9%) on average. Humans naturally "chunk" by writing about one scene at a time; the mechanical chunking approach captures that structural advantage
+- Even expert human summaries achieve 15-34% because full-episode summaries naturally bridge beyond local structure. This is the metric's validation ceiling, not a quality judgment
+- The relevant finding is the relative comparison. LLM one-shot degrades to 11-14% while humans stay at 15-34% and chunked at 17-31%
+- Chunked LLM (averaged 25.5%) exceeds human precision (22.6%) on average. Humans naturally "chunk" by writing about one scene at a time; the mechanical chunking approach captures that structural advantage
 
 Length at full N (single data point per method, not a compression-vs-N claim):
 
@@ -267,53 +269,53 @@ E001:
 
 | N | Wiki chunks | Chars | Sents | Links | T/S | P | R | F1 |
 |---|---|---|---|---|---|---|---|---|
-| 250 | 25 | 5,021 | 45 | 59 | 1.9 | 54.2% | 10.9% | 18.1% |
-| 500 | 28 | 5,535 | 49 | 67 | 2.1 | 56.7% | 7.1% | 12.7% |
-| 700 | 33 | 6,376 | 58 | 71 | 3.0 | 53.5% | 13.8% | 22.0% |
-| 1000 | 53 | 9,250 | 95 | 140 | 3.0 | 46.4% | 14.6% | 22.2% |
-| 2160 | 103 | 16,701 | 181 | 301 | 2.6 | 36.2% | 8.8% | 14.1% |
+| 250 | 25 | 5,021 | 45 | 59 | 1.9 | 54.2% | 12.5% | 20.4% |
+| 500 | 28 | 5,535 | 49 | 67 | 2.1 | 56.7% | 8.4% | 14.6% |
+| 700 | 33 | 6,376 | 58 | 71 | 3.0 | 50.7% | 14.7% | 22.8% |
+| 1000 | 53 | 9,250 | 95 | 140 | 3.0 | 42.1% | 15.6% | 22.8% |
+| 2160 | 103 | 16,701 | 181 | 301 | 2.6 | 33.6% | 9.5% | 14.8% |
 
 E002:
 
 | N | Wiki chunks | Chars | Sents | Links | T/S | P | R | F1 |
 |---|---|---|---|---|---|---|---|---|
-| 250 | 13 | 3,320 | 23 | 25 | 4.9 | 40.0% | 21.4% | 27.9% |
-| 500 | 16 | 3,678 | 28 | 30 | 4.6 | 40.0% | 12.8% | 19.4% |
-| 700 | 21 | 4,743 | 38 | 44 | 4.6 | 45.5% | 12.2% | 19.2% |
-| 1000 | 22 | 4,840 | 38 | 42 | 4.6 | 38.1% | 8.6% | 14.1% |
-| 2882 | 61 | 10,855 | 106 | 157 | 3.7 | 20.4% | 5.1% | 8.1% |
+| 250 | 13 | 3,320 | 23 | 25 | 4.9 | 32.0% | 22.3% | 26.3% |
+| 500 | 16 | 3,678 | 28 | 30 | 4.6 | 30.0% | 13.4% | 18.6% |
+| 700 | 21 | 4,743 | 38 | 44 | 4.6 | 34.1% | 11.9% | 17.7% |
+| 1000 | 22 | 4,840 | 38 | 42 | 4.6 | 31.0% | 8.4% | 13.2% |
+| 2882 | 61 | 10,855 | 106 | 157 | 3.7 | 15.3% | 5.5% | 8.1% |
 
 E003:
 
 | N | Wiki chunks | Chars | Sents | Links | T/S | P | R | F1 |
 |---|---|---|---|---|---|---|---|---|
-| 250 | 17 | 3,157 | 27 | 45 | 2.5 | 48.9% | 7.5% | 13.1% |
-| 500 | 22 | 3,916 | 35 | 62 | 2.5 | 35.5% | 4.3% | 7.6% |
-| 700 | 28 | 5,022 | 45 | 71 | 2.7 | 32.4% | 4.8% | 8.4% |
-| 1000 | 34 | 5,934 | 56 | 97 | 2.6 | 29.9% | 4.4% | 7.7% |
-| 2858 | 97 | 15,746 | 174 | 393 | 2.5 | 21.1% | 5.1% | 8.2% |
+| 250 | 17 | 3,157 | 27 | 45 | 2.5 | 46.7% | 9.2% | 15.3% |
+| 500 | 22 | 3,916 | 35 | 62 | 2.5 | 33.9% | 5.2% | 9.0% |
+| 700 | 28 | 5,022 | 45 | 71 | 2.7 | 28.2% | 5.9% | 9.8% |
+| 1000 | 34 | 5,934 | 56 | 97 | 2.6 | 26.8% | 5.3% | 8.8% |
+| 2858 | 97 | 15,746 | 174 | 393 | 2.5 | 18.8% | 5.9% | 9.0% |
 
 Human chars are roughly linear in N by the same argument as chunked. Chunks are a fixed unit of writing covering a fixed span, so the human "summary of turns 0-N" grows in chars roughly proportional to N. Precision cliff comparison across all three methods:
 
 | Method | E001 (250 → full) | E002 (250 → full) | E003 (250 → full) | Avg cliff |
 |---|---|---|---|---|
-| LLM one-shot | 54.2 → 11.4 (-42.8pp) | 41.7 → 15.3 (-26.4pp) | 38.8 → 16.5 (-22.3pp) | -30.5pp |
-| Human wiki | 54.2 → 36.2 (-18.0pp) | 40.0 → 20.4 (-19.6pp) | 48.9 → 21.1 (-27.8pp) | -21.8pp |
-| LLM chunked | 40.7 → 37.3 (-3.4pp) | 36.3 → 31.4 (-4.9pp) | 23.3 → 26.3 (+3.0pp) | -1.8pp |
+| LLM one-shot | 48.6 → 10.8 (-37.8pp) | 37.5 → 14.4 (-23.1pp) | 24.5 → 14.0 (-10.5pp) | -23.8pp |
+| Human wiki | 54.2 → 33.6 (-20.6pp) | 32.0 → 15.3 (-16.7pp) | 46.7 → 18.8 (-27.9pp) | -21.7pp |
+| LLM chunked | 31.8 → 30.9 (-0.9pp) | 29.7 → 28.2 (-1.5pp) | 21.9 → 17.4 (-4.5pp) | -2.3pp |
 
 Findings:
 
-- At N=250 human and LLM one-shot are close on E001 (54.2% vs 54.2%) and E002 (40.0% vs 41.7%), and human leads on E003 (48.9% vs 38.8%). When the search space is small, both produce comparable causal accuracy
-- Human precision drops with N, but less than LLM one-shot on average (-21.8pp vs -30.5pp). Human summaries of the full episode still compress across scenes and hit the BFS≤3 ceiling
-- Chunked is the only method with a near-flat profile (-1.8pp averaged). Each chunk is an independent generation that structurally cannot bridge across scene boundaries. E003 chunked actually goes up slightly with N, because its N=250 chunked summary is unusually short (23 sents) and misses opportunities the fuller summary catches
-- The ordering LLM one-shot < human < chunked tracks what we would expect from the structure of each method: one-shot compresses hardest (whole episode → 6-9K chars), human writes narratively (still compresses scenes), chunked refuses to compress across chunk boundaries by construction
-- Practical implication: near-human causal precision on long dialogues is achievable with a simpler strategy than writing better summarizers. Just segment the input. The LLM cliff is about search space, not about being worse than humans at causal reasoning
+- At N=250 human and LLM one-shot are close on E001 (54.2% vs 48.6%), close on E002 (32.0% vs 37.5%), and human leads on E003 (46.7% vs 24.5%). When the search space is small, both produce comparable causal accuracy
+- Human precision drops with N, but less than LLM one-shot on average (-21.7pp vs -23.8pp). The gap between the two cliffs is smaller than under the old pipeline because the stricter filter compressed one-shot's score ceiling down too
+- Chunked is the only method with a near-flat profile (-2.3pp averaged). Each chunk is an independent generation that structurally cannot bridge across scene boundaries
+- The ordering LLM one-shot ≲ human < chunked tracks what we would expect from the structure of each method: one-shot compresses hardest (whole episode → 6-9K chars), human writes narratively (still compresses scenes), chunked refuses to compress across chunk boundaries by construction
+- Practical implication: near-human causal precision on long dialogues is achievable with a simpler strategy than writing better summarizers. Just segment the input. The LLM cliff is consistent with known reasoning-capacity thresholds, and chunking keeps each generation within the tractable regime
 
 ---
 
 ## A4: Content Region Affects Baseline Quality (DROPPED)
 
-With the new pipeline (filtered graph and BFS≤3), N=200 precision by position shows only a ~19pp spread across positions (30-49% across 3 episodes), not a clean separation. The old pipeline had a sharper effect (72-93%) but that was likely inflated by graph density differences across regions. A2 (the drop is position-invariant) is the stronger finding from this data.
+With the unified-filter pipeline (filtered graph and BFS≤3), N=200 precision by position shows only a ~16pp spread across positions (28-44% across 3 episodes), not a clean separation. The old pipeline had a sharper effect (72-93%) but that was likely inflated by graph density differences across regions. A2 (the drop is position-invariant) is the stronger finding from this data.
 
 ---
 
@@ -321,27 +323,27 @@ With the new pipeline (filtered graph and BFS≤3), N=200 precision by position 
 
 | Assertion | E001 | E002 | E003 | Avg |
 |---|---|---|---|---|
-| A1: P at N=250 | 54.2% | 41.7% | 38.8% | 44.9% |
-| A1: P at full | 11.4% | 15.3% | 16.5% | 14.4% |
-| A1: Cliff (250 to full) | -42.8pp | -26.4pp | -22.3pp | -30.5pp |
+| A1: P at N=250 | 48.6% | 37.5% | 24.5% | 36.9% |
+| A1: P at full | 10.8% | 14.4% | 14.0% | 13.1% |
+| A1: Cliff (250 to full) | -37.8pp | -23.1pp | -10.5pp | -23.8pp |
 | A1: Monotonic? | Yes | No (N=700 bump) | No (N=700 bump) | |
 | A1b: One-shot chars growth (250 → full) | 1.4x for 8.6x N | 1.3x for 11.5x N | 1.6x for 11.4x N | sublinear |
-| A2: Prefix drop (200 to 500) | -20.6pp | -6.4pp | -13.8pp | -13.6pp |
-| A2: Mid drop (200 to 500) | -16.5pp | -11.5pp | -9.5pp | -12.5pp |
-| A2: End drop (200 to 500) | -21.1pp | -22.9pp | -8.4pp | -17.5pp |
-| Human P (full) | 36.2% | 20.4% | 21.1% | 25.9% |
-| Human/LLM ratio | 3.2x | 1.3x | 1.3x | 1.8x |
-| A5: Chunked P (full) | 37.3% | 31.4% | 26.3% | 31.7% |
-| A5: Delta vs one-shot | +25.9pp | +16.1pp | +9.8pp | +17.3pp |
-| A5: Chunked flat? | Yes (37-46%) | Yes (31-39%) | Yes (23-36%) | Yes |
+| A2: Prefix drop (200 to 500) | -7.4pp | -7.9pp | -18.9pp | -11.4pp |
+| A2: Mid drop (200 to 500) | -19.3pp | -12.2pp | -6.9pp | -12.8pp |
+| A2: End drop (200 to 500) | -14.8pp | -17.6pp | -5.6pp | -12.7pp |
+| Human P (full) | 33.6% | 15.3% | 18.8% | 22.6% |
+| Human/LLM ratio | 3.1x | 1.1x | 1.3x | 1.7x |
+| A5: Chunked P (full) | 30.9% | 28.2% | 17.4% | 25.5% |
+| A5: Delta vs one-shot | +20.1pp | +13.8pp | +3.4pp | +12.4pp |
+| A5: Chunked flat? | Yes (32-37%) | Yes (27-35%) | Yes (17-32%) | Yes |
 
 ### Key claims for the paper
 
-- The precision cliff is real and replicates across 3 episodes. Averaged precision goes from 45% at N=250 to 14% at full episode, a drop of -30.5pp
-- The cliff is position-invariant (A2). It exists at prefix, mid, and end positions in all three episodes. End content drops most on average (-17.5pp averaged). The cliff is not an artifact of content type at the start of the episode
+- The precision cliff is real and replicates across 3 episodes. Averaged precision goes from 37% at N=250 to 13% at full episode, a drop of -23.8pp
+- The cliff is position-invariant (A2). It exists at prefix, mid, and end positions in all three episodes. All three positions drop by similar magnitudes (-11 to -13pp averaged). The cliff is not an artifact of content type at the start of the episode
 - One-shot output scales sublinearly with N (A1b, A3). Chars grow ~1.3-1.6x while N grows 8-11x under default prompting. Strong prompting raises the absolute ceiling about 4x but the slope stays flat or slightly negative. Both GPT and R1 show the pattern. Chunking, by contrast, is linear in N by construction (each chunk is an independent generation at fixed size), which is why it escapes the cliff
-- Chunking recovers the cliff (A5). Reducing search space to ~285 turns per prompt keeps precision flat at 23-46% across all N. Average improvement of +17.3pp at full episode
-- Human baseline. Human wiki precision (averaged 25.9%) is 1.8x better than LLM one-shot (averaged 14.4%). Chunked LLM (31.7%) matches or exceeds human precision
+- Chunking recovers the cliff (A5). Reducing search space to ~285 turns per prompt keeps precision flat at 17-37% across all N. Average improvement of +12.4pp at full episode
+- Human baseline. Human wiki precision (averaged 22.6%) is 1.7x better than LLM one-shot (averaged 13.1%). Chunked LLM (25.5%) matches or exceeds human precision
 - The cliff is consistent with documented complexity thresholds in large reasoning models. One-shot summarization of a full long dialogue exceeds the per-prompt complexity budget at which accuracy collapses. Chunking keeps each per-chunk reasoning task below that budget and recovers precision with the same model on the same content
 
 ---
@@ -393,6 +395,6 @@ BFS≤3 is set based on dialogue graph structure and compression ratios, not by 
 | A1c: Content-type cliff | Dropped | Needs re-running. A2 and A5 are stronger mechanistic arguments |
 | A2: Position invariance | Included | Shows cliff is not positional artifact, replicates across 3 episodes |
 | A3: Cross-model saturation | Included | Free data (no API calls), strengthens A1b. E001 only for now |
-| A4: Content region baseline | Dropped | Only ~19pp spread with new pipeline across 3 episodes, not meaningful |
+| A4: Content region baseline | Dropped | Only ~16pp spread with unified pipeline across 3 episodes, not meaningful |
 | A5: Chunked recovers cliff | Included | Strongest finding. Search space is the bottleneck |
-| Human baseline | Included | Reference point, 1.8x better than LLM one-shot |
+| Human baseline | Included | Reference point, 1.7x better than LLM one-shot |

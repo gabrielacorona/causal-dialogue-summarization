@@ -23,10 +23,18 @@ REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 OUT = os.path.join(REPO, "visualizations", "dialogue_graph_viz")
 DATA_DIR = os.path.join(OUT, "data")
 
+def _latest(ep):
+    import glob
+    matches = sorted(glob.glob(os.path.join(REPO, "outputs", f"run_{ep}_*")))
+    if not matches:
+        raise SystemExit(f"No run found for {ep}")
+    return os.path.basename(matches[-1])
+
+
 EPISODES = [
-    ("C1E001", "run_C1E001_20260422_105703", [250, 500, 700, 1000, 2160]),
-    ("C1E002", "run_C1E002_20260422_105530", [250, 500, 700, 1000, 2882]),
-    ("C1E003", "run_C1E003_20260422_133147", [250, 500, 700, 1000, 2858]),
+    ("C1E001", _latest("C1E001"), [250, 500, 700, 1000, 2160]),
+    ("C1E002", _latest("C1E002"), [250, 500, 700, 1000, 2882]),
+    ("C1E003", _latest("C1E003"), [250, 500, 700, 1000, 2858]),
 ]
 
 
