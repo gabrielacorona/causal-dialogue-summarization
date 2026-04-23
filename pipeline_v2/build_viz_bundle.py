@@ -31,10 +31,20 @@ def _latest(ep):
     return os.path.basename(matches[-1])
 
 
+def _total_turns(ep):
+    tr = json.load(open(os.path.join(REPO, "data", "transcripts", f"{ep}.json")))
+    return len(tr["TURNS"])
+
+
+def _default_ns(ep):
+    return [250, 500, 700, 1000, _total_turns(ep)]
+
+
 EPISODES = [
-    ("C1E001", _latest("C1E001"), [250, 500, 700, 1000, 2160]),
-    ("C1E002", _latest("C1E002"), [250, 500, 700, 1000, 2882]),
-    ("C1E003", _latest("C1E003"), [250, 500, 700, 1000, 2858]),
+    ("C1E001", _latest("C1E001"), _default_ns("C1E001")),
+    ("C1E002", _latest("C1E002"), _default_ns("C1E002")),
+    ("C1E003", _latest("C1E003"), _default_ns("C1E003")),
+    ("C1E004", _latest("C1E004"), _default_ns("C1E004")),
 ]
 
 
