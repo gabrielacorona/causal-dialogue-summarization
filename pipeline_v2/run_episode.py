@@ -106,7 +106,7 @@ def ensure_wiki_summary(episode_id):
     return wiki_path
 
 
-def run_episode(episode_id, skip_a5=False):
+def run_episode(episode_id, skip_a5=False, run_causal_aware=False):
     t0_total = time.time()
 
     # Ensure inputs exist
@@ -126,6 +126,7 @@ def run_episode(episode_id, skip_a5=False):
     a1_dir = os.path.join(run_dir, "a1")
     a2_dir = os.path.join(run_dir, "a2")
     a5_dir = os.path.join(run_dir, "a5")
+    ca_dir = os.path.join(run_dir, "causal_aware")
     os.makedirs(a1_dir, exist_ok=True)
 
     print(f"\n{'='*60}")
@@ -136,188 +137,220 @@ def run_episode(episode_id, skip_a5=False):
     # ── Step 1b: Structured fwd20 ──────────────────────────────────────
     structured_graph_path = os.path.join(
         run_dir, f"graph_v2_structured_fwd20_{episode_id}.json")
-
-    print(f"Step 1b: Structured fwd20 extraction...", flush=True)
-    # Look for pre-extracted events in data/events/ (avoid Phase A rerun
-    # and preserve cache hits for downstream steps)
-    events_path = os.path.join(BASE_DIR, "data", "events",
-                               f"events_{episode_id}.json")
-    if not os.path.exists(events_path):
-        events_path = None
-        print(f"  No cached events at {events_path}, will run Phase A",
-              flush=True)
-
-    from step1b_structured_fwd20 import run as run_step1b
-    run_step1b(transcript_path, episode_id,
-               speaker_map=C1_SPEAKER_MAP,
-               events_from=events_path,
-               output_path=structured_graph_path,
-               workers=8)
-
-    # ── Step 1c: Filter dialogue graph ─────────────────────────────────
     filtered_graph_path = os.path.join(
         run_dir, f"graph_v2_filtered_{episode_id}.json")
 
-    print(f"\nStep 1c: Filtering dialogue graph...", flush=True)
-    from step1c_filter_batch import FILTER_SYSTEM, FILTER_MODEL
-    from step1c_filter_batch import extract_reasons_from_cache
-    import requests
-    import concurrent.futures
+    # Check if we can reuse dialogue graphs from a prior run
+    import glob, shutil
+    prior_struct_pattern = os.path.join(
+        BASE_DIR, "outputs", f"run_{episode_id}_*",
+        f"graph_v2_structured_fwd20_{episode_id}.json")
+    prior_filt_pattern = os.path.join(
+        BASE_DIR, "outputs", f"run_{episode_id}_*",
+        f"graph_v2_filtered_{episode_id}.json")
 
-    graph = json.load(open(structured_graph_path))
-    events = graph["events"]
-    links = graph["causal_links"]
-    event_by_id = {e["id"]: e for e in events}
+    prior_struct_files = sorted(p for p in glob.glob(prior_struct_pattern)
+                                if os.path.realpath(p) != os.path.realpath(structured_graph_path))
+    prior_filt_files = sorted(p for p in glob.glob(prior_filt_pattern)
+                              if os.path.realpath(p) != os.path.realpath(filtered_graph_path))
 
-    # Prefer the reasons file written by step1b (covers Phase B', C, D).
-    # Fall back to cache extraction (Phase B' only) for older runs.
-    reasons_path = structured_graph_path.replace(".json", "_reasons.json")
-    if os.path.exists(reasons_path):
-        raw = json.load(open(reasons_path))
-        reasons = {tuple(k.split("|", 1)): v for k, v in raw.items()}
-        print(f"  Loaded {len(reasons)} reasons from {reasons_path}",
-              flush=True)
-    else:
-        reasons = extract_reasons_from_cache(events, transcript, total_turns)
+    reused_dialogue_graph = False
+    if prior_struct_files and prior_filt_files:
+        struct_dirs = {os.path.dirname(f) for f in prior_struct_files}
+        filt_dirs = {os.path.dirname(f) for f in prior_filt_files}
+        common_dirs = sorted(list(struct_dirs.intersection(filt_dirs)))
+        if common_dirs:
+            best_dir = common_dirs[-1]
+            src_struct = os.path.join(best_dir, f"graph_v2_structured_fwd20_{episode_id}.json")
+            src_filt = os.path.join(best_dir, f"graph_v2_filtered_{episode_id}.json")
+            src_reasons = os.path.join(best_dir, f"graph_v2_structured_fwd20_{episode_id}_reasons.json")
 
-    def _filter_cache_key(user_prompt):
-        return _cache_key(FILTER_MODEL + "_filter_v5",
-                          FILTER_SYSTEM, user_prompt, 64)
+            shutil.copy(src_struct, structured_graph_path)
+            shutil.copy(src_filt, filtered_graph_path)
+            if os.path.exists(src_reasons):
+                shutil.copy(src_reasons, os.path.join(run_dir, f"graph_v2_structured_fwd20_{episode_id}_reasons.json"))
 
-    def api_call_filter(user_prompt):
-        key = _filter_cache_key(user_prompt)
-        cached = _cache_get(key)
-        if cached is not None:
-            return cached
-        _cache_stats["misses"] += 1
-        for a in range(3):
-            try:
-                r = requests.post(
-                    "https://api.openai.com/v1/chat/completions",
-                    headers={"Authorization": f"Bearer {OPENAI_KEY}"},
-                    json={"model": FILTER_MODEL,
-                          "messages": [
-                              {"role": "system", "content": FILTER_SYSTEM},
-                              {"role": "user", "content": user_prompt}],
-                          "max_completion_tokens": 64,
-                          "temperature": 0,
-                          "response_format": {"type": "json_object"}},
-                    timeout=60)
-                res = r.json()
-                if "choices" in res:
-                    result = json.loads(
-                        res["choices"][0]["message"]["content"].strip())
-                    _cache_set(key, result)
-                    return result
-                if a < 2:
-                    time.sleep(2 * (a + 1))
-            except:
-                if a < 2:
-                    time.sleep(2)
-        return None
+            print(f"Reused dialogue event graphs from prior run: {best_dir}", flush=True)
+            reused_dialogue_graph = True
 
-    kept_links = []
-    removed = 0
-    missing_reason = 0
-    items_to_filter = []
+    if not reused_dialogue_graph:
+        print(f"Step 1b: Structured fwd20 extraction...", flush=True)
+        # Look for pre-extracted events in data/events/ (avoid Phase A rerun
+        # and preserve cache hits for downstream steps)
+        events_path = os.path.join(BASE_DIR, "data", "events",
+                                    f"events_{episode_id}.json")
+        if not os.path.exists(events_path):
+            events_path = None
+            print(f"  No cached events at {events_path}, will run Phase A",
+                  flush=True)
 
-    for l in links:
-        rkey = (l["cause"], l["effect"])
-        # After the unified filter refactor, every link (B', C, D) has a
-        # reason. If one is missing, the link was generated by legacy code
-        # that has since been replaced — treat it as a quality miss rather
-        # than silently keeping.
-        reason = reasons.get(rkey, "")
-        if not reason:
-            missing_reason += 1
-            removed += 1
-            continue
-        src = event_by_id.get(l["cause"], {})
-        tgt = event_by_id.get(l["effect"], {})
-        gap = tgt.get("turn", 0) - src.get("turn", 0)
-        user_prompt = (
-            f"SOURCE (T{src.get('turn','?')}): {src.get('description','?')}\n"
-            f"TARGET (T{tgt.get('turn','?')}, gap={gap}): {tgt.get('description','?')}\n"
-            f"STATED REASON: {reason}\n\n"
-            f"Does this reason describe genuine causation where SOURCE "
-            f"specifically causes TARGET?")
+        from step1b_structured_fwd20 import run as run_step1b
+        run_step1b(transcript_path, episode_id,
+                   speaker_map=C1_SPEAKER_MAP,
+                   events_from=events_path,
+                   output_path=structured_graph_path,
+                   workers=8)
 
-        cached = _cache_get(_filter_cache_key(user_prompt))
-        if cached is not None:
-            if cached.get("keep", False):
-                kept_links.append(l)
-            else:
+        # ── Step 1c: Filter dialogue graph ─────────────────────────────────
+        print(f"\nStep 1c: Filtering dialogue graph...", flush=True)
+        from step1c_filter_batch import FILTER_SYSTEM, FILTER_MODEL
+        from step1c_filter_batch import extract_reasons_from_cache
+        import concurrent.futures
+
+        graph = json.load(open(structured_graph_path))
+        events = graph["events"]
+        links = graph["causal_links"]
+        event_by_id = {e["id"]: e for e in events}
+
+        # Prefer the reasons file written by step1b (covers Phase B', C, D).
+        # Fall back to cache extraction (Phase B' only) for older runs.
+        reasons_path = structured_graph_path.replace(".json", "_reasons.json")
+        if os.path.exists(reasons_path):
+            raw = json.load(open(reasons_path))
+            reasons = {tuple(k.split("|", 1)): v for k, v in raw.items()}
+            print(f"  Loaded {len(reasons)} reasons from {reasons_path}",
+                  flush=True)
+        else:
+            reasons = extract_reasons_from_cache(events, transcript, total_turns)
+
+        def _filter_cache_key(user_prompt):
+            return _cache_key(FILTER_MODEL + "_filter_v5",
+                              FILTER_SYSTEM, user_prompt, 64)
+
+        def api_call_filter(user_prompt):
+            key = _filter_cache_key(user_prompt)
+            cached = _cache_get(key)
+            if cached is not None:
+                return cached
+            _cache_stats["misses"] += 1
+            for a in range(3):
+                try:
+                    r = requests.post(
+                        "https://api.openai.com/v1/chat/completions",
+                        headers={"Authorization": f"Bearer {OPENAI_KEY}"},
+                        json={"model": FILTER_MODEL,
+                              "messages": [
+                                  {"role": "system", "content": FILTER_SYSTEM},
+                                  {"role": "user", "content": user_prompt}],
+                              "max_completion_tokens": 64,
+                              "temperature": 0,
+                              "response_format": {"type": "json_object"}},
+                        timeout=60)
+                    res = r.json()
+                    if "choices" in res:
+                        result = json.loads(
+                            res["choices"][0]["message"]["content"].strip())
+                        _cache_set(key, result)
+                        return result
+                    if a < 2:
+                        time.sleep(2 * (a + 1))
+                except:
+                    if a < 2:
+                        time.sleep(2)
+            return None
+
+        kept_links = []
+        removed = 0
+        missing_reason = 0
+        items_to_filter = []
+
+        for l in links:
+            rkey = (l["cause"], l["effect"])
+            # After the unified filter refactor, every link (B', C, D) has a
+            # reason. If one is missing, the link was generated by legacy code
+            # that has since been replaced — treat it as a quality miss rather
+            # than silently keeping.
+            reason = reasons.get(rkey, "")
+            if not reason:
+                missing_reason += 1
                 removed += 1
-            continue
-        items_to_filter.append((l, user_prompt))
+                continue
+            src = event_by_id.get(l["cause"], {})
+            tgt = event_by_id.get(l["effect"], {})
+            gap = tgt.get("turn", 0) - src.get("turn", 0)
+            user_prompt = (
+                f"SOURCE (T{src.get('turn','?')}): {src.get('description','?')}\n"
+                f"TARGET (T{tgt.get('turn','?')}, gap={gap}): {tgt.get('description','?')}\n"
+                f"STATED REASON: {reason}\n\n"
+                f"Does this reason describe genuine causation where SOURCE "
+                f"specifically causes TARGET?")
 
-    print(f"  Cached: {len(links) - len(items_to_filter) - missing_reason}, "
-          f"To filter: {len(items_to_filter)}, "
-          f"No-reason dropped: {missing_reason}", flush=True)
-
-    if items_to_filter:
-        done = 0
-
-        def process(item):
-            l, prompt = item
-            result = api_call_filter(prompt)
-            if result is None:
-                raise RuntimeError("API call failed, check quota")
-            return l, result.get("keep", False)
-
-        with concurrent.futures.ThreadPoolExecutor(max_workers=48) as ex:
-            futures = [ex.submit(process, item) for item in items_to_filter]
-            for f in concurrent.futures.as_completed(futures):
-                l, keep = f.result()
-                if keep:
+            cached = _cache_get(_filter_cache_key(user_prompt))
+            if cached is not None:
+                if cached.get("keep", False):
                     kept_links.append(l)
                 else:
                     removed += 1
-                done += 1
-                if done % 500 == 0:
-                    print(f"  {done}/{len(items_to_filter)} filtered",
-                          flush=True)
+                continue
+            items_to_filter.append((l, user_prompt))
 
-    final_links = kept_links
+        print(f"  Cached: {len(links) - len(items_to_filter) - missing_reason}, "
+              f"To filter: {len(items_to_filter)}, "
+              f"No-reason dropped: {missing_reason}", flush=True)
 
-    # Components
-    from collections import deque
-    undirected = defaultdict(set)
-    for l in final_links:
-        undirected[l["cause"]].add(l["effect"])
-        undirected[l["effect"]].add(l["cause"])
-    ids = {e["id"] for e in events}
-    visited = set()
-    components = 0
-    for eid in ids:
-        if eid not in visited:
-            components += 1
-            q = deque([eid])
-            while q:
-                n = q.popleft()
-                if n in visited:
-                    continue
-                visited.add(n)
-                for nb in undirected.get(n, ()):
-                    if nb not in visited:
-                        q.append(nb)
+        if items_to_filter:
+            done = 0
 
-    output = {
-        "metadata": {
-            **graph["metadata"],
-            "method": "v2_1ept_structured_fwd20_filtered_v5",
-            "pre_filter_links": len(links),
-            "post_filter_links": len(final_links),
-            "components": components,
-        },
-        "events": events,
-        "causal_links": final_links,
-    }
-    with open(filtered_graph_path, "w") as f:
-        json.dump(output, f, indent=2)
-    print(f"  Saved: {filtered_graph_path} "
-          f"({len(final_links)} links, {components} components)",
-          flush=True)
+            def process(item):
+                l, prompt = item
+                result = api_call_filter(prompt)
+                if result is None:
+                    raise RuntimeError("API call failed, check quota")
+                return l, result.get("keep", False)
+
+            with concurrent.futures.ThreadPoolExecutor(max_workers=48) as ex:
+                futures = [ex.submit(process, item) for item in items_to_filter]
+                for f in concurrent.futures.as_completed(futures):
+                    l, keep = f.result()
+                    if keep:
+                        kept_links.append(l)
+                    else:
+                        removed += 1
+                    done += 1
+                    if done % 500 == 0:
+                        print(f"  {done}/{len(items_to_filter)} filtered",
+                              flush=True)
+
+        final_links = kept_links
+
+        # Components
+        from collections import deque
+        undirected = defaultdict(set)
+        for l in final_links:
+            undirected[l["cause"]].add(l["effect"])
+            undirected[l["effect"]].add(l["cause"])
+        ids = {e["id"] for e in events}
+        visited = set()
+        components = 0
+        for eid in ids:
+            if eid not in visited:
+                components += 1
+                q = deque([eid])
+                while q:
+                    n = q.popleft()
+                    if n in visited:
+                        continue
+                    visited.add(n)
+                    for nb in undirected.get(n, ()):
+                        if nb not in visited:
+                            q.append(nb)
+
+        output = {
+            "metadata": {
+                **graph["metadata"],
+                "method": "v2_1ept_structured_fwd20_filtered_v5",
+                "pre_filter_links": len(links),
+                "post_filter_links": len(final_links),
+                "components": components,
+            },
+            "events": events,
+            "causal_links": final_links,
+        }
+        with open(filtered_graph_path, "w") as f:
+            json.dump(output, f, indent=2)
+        print(f"  Saved: {filtered_graph_path} "
+              f"({len(final_links)} links, {components} components)",
+              flush=True)
 
     # ── Steps 3-5: Summaries + metrics per N ──────────────────────────
     dg = json.load(open(filtered_graph_path))
@@ -426,6 +459,12 @@ def run_episode(episode_id, skip_a5=False):
                oneshot_sum, oneshot_sg,
                out_dir=a5_dir, n_chunks=10)
 
+    # ── Causal-Aware Dialogue Summarization (New Logic) ───────────────
+    if run_causal_aware:
+        print(f"\nCausal-Aware dialogue summarization experiment...", flush=True)
+        from run_causal_aware import run_causal_aware_experiment
+        run_causal_aware_experiment(episode_id, filtered_graph_path, ca_dir)
+
     elapsed = time.time() - t0_total
     print(f"\n{'='*60}")
     print(f"DONE: {episode_id} in {elapsed:.0f}s")
@@ -441,6 +480,9 @@ if __name__ == "__main__":
         description="V2: Full episode pipeline orchestrator")
     parser.add_argument("--episode", required=True)
     parser.add_argument("--skip-a5", action="store_true")
+    parser.add_argument("--run-causal-aware", action="store_true",
+                        help="Run the Causal-Aware Summarization experiment")
     args = parser.parse_args()
 
-    run_episode(args.episode, skip_a5=args.skip_a5)
+    run_episode(args.episode, skip_a5=args.skip_a5,
+                run_causal_aware=args.run_causal_aware)

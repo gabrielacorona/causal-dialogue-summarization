@@ -194,14 +194,14 @@ def api_call_text(system, user, max_tokens=8192, model=None):
             print(f"  WARN: API error (retry {a+1}/3): {last_err[:120]}",
                   flush=True)
             if a < 2:
-                time.sleep(5)
+                time.sleep(20 * (a + 1))
                 continue
         except FatalAPIError:
             raise
         except Exception as e:
             last_err = f"{type(e).__name__}: {e}"
             print(f"  WARN: {last_err} (retry {a+1}/3)", flush=True)
-            if a < 2: time.sleep(5)
+            if a < 2: time.sleep(20 * (a + 1))
     raise FatalAPIError(
         f"api_call_text failed after 3 retries. Last error: {last_err}. "
         f"Cache is preserved — safe to rerun.")

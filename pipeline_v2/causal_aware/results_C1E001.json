@@ -1,0 +1,47 @@
+[
+  {
+    "N": 250,
+    "sents": 72,
+    "links": 166,
+    "turns_per_sent": 3.2,
+    "precision": 59.6,
+    "recall": 50.4,
+    "f1": 54.6
+  },
+  {
+    "N": 500,
+    "sents": 56,
+    "links": 131,
+    "turns_per_sent": 4.4,
+    "precision": 35.9,
+    "recall": 30.1,
+    "f1": 32.8
+  },
+  {
+    "N": 700,
+    "sents": 80,
+    "links": 188,
+    "turns_per_sent": 4.8,
+    "precision": 41.5,
+    "recall": 27.3,
+    "f1": 32.9
+  },
+  {
+    "N": 1000,
+    "sents": 86,
+    "links": 212,
+    "turns_per_sent": 4.7,
+    "precision": 29.2,
+    "recall": 23.0,
+    "f1": 25.7
+  },
+  {
+    "N": 2160,
+    "sents": 64,
+    "links": 131,
+    "turns_per_sent": 4.3,
+    "precision": 15.3,
+    "recall": 6.7,
+    "f1": 9.4
+  }
+]

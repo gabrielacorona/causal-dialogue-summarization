@@ -29,9 +29,13 @@ cp .env.example .env
 # 4. Run one episode end-to-end
 source .env && export $(grep -v '^#' .env | xargs)
 python3 pipeline_v2/run_episode.py --episode C1E001
+
+# 5. Run Causal-Aware Summarization Experiment (New Logic)
+python3 pipeline_v2/run_episode.py --episode C1E001 --run-causal-aware
 ```
 
 Outputs land in `outputs/run_{episode}_{timestamp}/`. API calls are disk-cached so re-runs are free (see caching section below).
+The new Causal-Aware experiment generates summaries guided by pre-computed event graphs and compares the resulting structural F1 metrics.
 
 ---
 

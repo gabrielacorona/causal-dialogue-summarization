@@ -1,0 +1,890 @@
+{
+  "events": [
+    {
+      "id": "sent_0",
+      "description": "The session opens with Matthew Mercer welcoming viewers to **Critical Role**, explaining that the show is a loose, house-ruled D&D game and that the cast will be introducing their characters before diving into the adventure."
+    },
+    {
+      "id": "sent_1",
+      "description": "One by one, the players present their heroes in exaggerated, characterful fashion: Travis introduces **Grog Strongjaw**, a brutal goliath barbarian with a love of ale and combat, and then reveals his exile from his herd and rescue by Pike; Marisha introduces **Keyleth**, a shy but powerful half-elven druid of the Air Ashari, burdened by the expectations of the Aramente; Taliesin presents **Percy**, the noble-born gunslinger driven by the destruction of Whitestone and a dream of vengeance; Sam introduces **Scanlan Shorthalt**, a vain, charming gnome bard with a tragic past and a flair for performance; Orion introduces **Tiberius Stormwind**, a red dragonborn sorcerer from Draconia seeking legendary artifacts; Liam introduces **Vax\u2019ildan**, an outsider and blade-wielding half-elf who grew up alongside his twin sister; and Laura introduces **Vex\u2019ahlia**, the self-reliant ranger and tracker with her bear companion, Trinket."
+    },
+    {
+      "id": "sent_2",
+      "description": "Before play begins, the stream briefly stumbles through technical issues: an audio bottleneck interrupts the cast, Zac reports the problem, Matt pauses the show, and the group jokes through the delay until the sound is fixed."
+    },
+    {
+      "id": "sent_3",
+      "description": "Matt then explains the transition to **5th edition**, notes Ashley\u2019s absence, and mentions the show\u2019s donation plans and the charity **826LA**, which Marisha enthusiastically promotes."
+    },
+    {
+      "id": "sent_4",
+      "description": "Once the introductions are complete, Matt recaps the party\u2019s recent history: they had saved Emon from a demonic threat, earned a keep, and were then approached by Allura Vysoren with a request to find **Lady Kima of Vord**, who had gone missing after a troubling vision about evil stirring beneath **Kraghammer**."
+    },
+    {
+      "id": "sent_5",
+      "description": "The party had been ambushed by goliaths on the road, but Grog managed to talk one of them down, and they were eventually granted entry into the dwarven city."
+    },
+    {
+      "id": "sent_6",
+      "description": "The party enters **Kraghammer**, an immense underground metropolis carved into the mountain, lit by crimson stone and dominated by a central forge."
+    },
+    {
+      "id": "sent_7",
+      "description": "They confirm that Allura secured their paperwork, and they realize Pike\u2019s Dwarvish would have been useful\u2014though Orion reveals that Tiberius also speaks the language."
+    },
+    {
+      "id": "sent_8",
+      "description": "Matt explains that Kima had gone into a mithral mine, and the only name they have is **Lord Nostoc Greyspine**."
+    },
+    {
+      "id": "sent_9",
+      "description": "The group debates priorities: Percy wants rest first, Scanlan jokes about stowing his \u201cbooty,\u201d and Tiberius wants to find enchanted libraries."
+    },
+    {
+      "id": "sent_10",
+      "description": "Vax urges them not to get ahead of themselves, and the party spots two armored dwarf guards nearby."
+    },
+    {
+      "id": "sent_11",
+      "description": "Tiberius handles the conversation and asks for lodging, prompting the guards to recommend the **Pig Pits**."
+    },
+    {
+      "id": "sent_12",
+      "description": "The party is skeptical and amused, but after Vex offers gold, the guard points them instead to the **Iron Hearth Tavern**, a proper place to stay."
+    },
+    {
+      "id": "sent_13",
+      "description": "At the Iron Hearth, the party is immediately immersed in dwarven social life: the tavern smells of stale alcohol and smoked wood, has a built-in brawling circle, and is packed with dwarves who laugh at the non-dwarven newcomers."
+    },
+    {
+      "id": "sent_14",
+      "description": "Grog, delighted by the atmosphere, joins a group of dwarves for a drink."
+    },
+    {
+      "id": "sent_15",
+      "description": "Vax dramatically buys a round for the entire tavern, and the bartender\u2014**Adra**, the clear owner and boss of the place\u2014accepts the generosity."
+    },
+    {
+      "id": "sent_16",
+      "description": "The party negotiates rooms, haggling down the price and arranging five rooms for the week."
+    },
+    {
+      "id": "sent_17",
+      "description": "Adra warns them not to do anything stupid near the **Carvers**, the city\u2019s law-enforcing military class."
+    },
+    {
+      "id": "sent_18",
+      "description": "The group fumbles through the name, mishearing and mispronouncing it repeatedly, while Adra clarifies that the Carvers are the strict guard force that keeps Kraghammer in line."
+    },
+    {
+      "id": "sent_19",
+      "description": "While settling in, the party gathers information."
+    },
+    {
+      "id": "sent_20",
+      "description": "Vex asks about a halfling woman, and Adra says one had been staying at the **Firebrook Inn** a few weeks earlier\u2014apparently a fiery fighter in silver armor, likely **Lady Kima**."
+    },
+    {
+      "id": "sent_21",
+      "description": "Grog asks about the tavern\u2019s fighting champion and learns that **Balgus** is the undefeated local bruiser, though he is currently passed out drunk at the bar."
+    },
+    {
+      "id": "sent_22",
+      "description": "The party also asks about Greyspine, and Adra explains that **Nostoc Greyspine** is the business-minded member of the family, while **Ironkeeper Gradim Greyspine** heads House Greyspine and the city council."
+    },
+    {
+      "id": "sent_23",
+      "description": "She warns that outsiders are tolerated only if they behave, spend money, and stay in the upper levels; the lower levels are where the mines and business interests are, and where scrutiny is much heavier."
+    },
+    {
+      "id": "sent_24",
+      "description": "The party learns that the **Keystone Quarry** is the Greyspines\u2019 mithral operation, and that there are rumors of trouble there\u2014workers injured, goblins emerging from the caves, and something worse than goblins lurking below."
+    },
+    {
+      "id": "sent_25",
+      "description": "The conversation turns briefly awkward and racist when the dwarves react to comments about miners, but the party presses on."
+    },
+    {
+      "id": "sent_26",
+      "description": "Adra also points Tiberius toward **House Thunderbrand**, the family line associated with arcane arts and enchantment in Kraghammer."
+    },
+    {
+      "id": "sent_27",
+      "description": "The party takes this in, then steps aside as the tavern fills with dwarves collecting the drinks they promised to buy."
+    },
+    {
+      "id": "sent_28",
+      "description": "Vex asks what time it is and learns they arrived in the afternoon, now nearing sunset; a brief discussion follows about dwarven schedules, leading to an intelligence check and Matt\u2019s explanation that dwarves generally keep flexible hours but often align with other races for convenience."
+    },
+    {
+      "id": "sent_29",
+      "description": "With that settled, the party debates next steps: check the Firebrook Inn, scout Greyspine Manor, or find a local dwarf to introduce them to Nostoc."
+    },
+    {
+      "id": "sent_30",
+      "description": "They reject a direct approach to the mines as too obvious and decide subtlety is probably pointless anyway."
+    },
+    {
+      "id": "sent_31",
+      "description": "Grog suggests using the drunk dwarf at the bar, and Vex sends him to do it because the locals seem to like him."
+    },
+    {
+      "id": "sent_32",
+      "description": "Grog approaches **Balgus** with a giant drink and his chest scar on display, while Scanlan uses a flute-based **Healing Word** to reduce just enough of Grog\u2019s drunkenness to make the conversation possible."
+    },
+    {
+      "id": "sent_33",
+      "description": "Balgus wakes grumpily, but Grog flatters him as a renowned fighter and asks about challengers."
+    },
+    {
+      "id": "sent_34",
+      "description": "Balgus proves unimpressed by being disturbed, but the party pivots to flattery and flirtation."
+    },
+    {
+      "id": "sent_35",
+      "description": "Vex and Keyleth take the lead, with Vex praising Balgus\u2019s muscles and reputation, Keyleth awkwardly joining in, and Tiberius whispering warnings through his earring to keep things from getting too suggestive."
+    },
+    {
+      "id": "sent_36",
+      "description": "Keyleth, missing the cue, reaches out and strokes Balgus\u2019s bicep, prompting him to swat her hand away."
+    },
+    {
+      "id": "sent_37",
+      "description": "Vex recovers by complimenting his strength and asking what he knows about the town and the Greyspines."
+    },
+    {
+      "id": "sent_38",
+      "description": "Balgus dismisses the Greyspines as having \u201cass minds,\u201d which the party repeatedly mishears and riffs on until he clarifies that he means they have the minds of asses."
+    },
+    {
+      "id": "sent_39",
+      "description": "He then reveals that he owns the town brewery, the only one in Kraghammer, and boasts that his ale is exported across Tal\u2019Dorei."
+    },
+    {
+      "id": "sent_40",
+      "description": "Tiberius steps in and introduces himself to Balgus, who recognizes him as a dragonborn and recalls the last one he fought was \u201cBroken and Bloody.\u201d That name sparks more banter, and Tiberius starts to mention the Bloody family before the conversation veers back to the Greyspines."
+    },
+    {
+      "id": "sent_41",
+      "description": "Percy warns that something may be rotten in the mines, and the DM calls for a persuasion roll with Percy assisting."
+    },
+    {
+      "id": "sent_42",
+      "description": "The roll succeeds, and Balgus agrees to talk\u2014but only if they bring a gift when they visit the Greyspines."
+    },
+    {
+      "id": "sent_43",
+      "description": "He explains that visitors are expected to arrive with something valuable, and offers to sell them rare drinks from his brewery."
+    },
+    {
+      "id": "sent_44",
+      "description": "Laura asks what kind of gift would impress them, and Balgus offers a rare **bloodthistle wine** for 500 gold."
+    },
+    {
+      "id": "sent_45",
+      "description": "Marisha checks whether he is lying, but the Insight roll reveals he is simply too drunk to be deceptive."
+    },
+    {
+      "id": "sent_46",
+      "description": "The party decides to go for it."
+    },
+    {
+      "id": "sent_47",
+      "description": "They bargain with Balgus using one of their prized dragon trophies."
+    },
+    {
+      "id": "sent_48",
+      "description": "Grog lists their dragon pieces\u2014teeth, an eye, and dragon blood\u2014while Laura pitches a cup of dragon blood as a valuable additive for wine."
+    },
+    {
+      "id": "sent_49",
+      "description": "Balgus sniffs it, approves, and offers to trade the ornate barrel of bloodthistle wine straight across for the dragon blood."
+    },
+    {
+      "id": "sent_50",
+      "description": "Laura hesitates, but Sam urges them to accept, and she relents, giving up one cup."
+    },
+    {
+      "id": "sent_51",
+      "description": "Balgus has his staff bring out a lavish, gold-trimmed barrel of exquisite dwarven wine and declares it should get them in the door."
+    },
+    {
+      "id": "sent_52",
+      "description": "The party tries to stuff the barrel into the bag of holding, only to discover it is far too large."
+    },
+    {
+      "id": "sent_53",
+      "description": "This leads to a ridiculous side conversation about the time they once put a small ox in the bag of holding and nearly suffocated it, followed by more jokes about the old troll dick they once carried around and eventually got rid of."
+    },
+    {
+      "id": "sent_54",
+      "description": "Finally, Laura asks Adra where Greyspine Manor is, and Adra sends a young worker to guide them outside."
+    },
+    {
+      "id": "sent_55",
+      "description": "He points them toward the residential district and explains that Greyspine Manor is the black marble house with gold veining, wrought iron gates, pikes, and a statue of the current ironkeeper in the front yard\u2014the place they\u2019ll need to go next."
+    }
+  ],
+  "causal_links": [
+    {
+      "cause": "sent_2",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_50",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_50",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_52",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_45",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_46",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_46",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_46",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_46",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_46",
+      "effect": "sent_52",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_47",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_47",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_46",
+      "effect": "sent_53",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_47",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_49",
+      "effect": "sent_50",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_49",
+      "effect": "sent_53",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_49",
+      "effect": "sent_52",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_54",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_48",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_51",
+      "effect": "sent_52",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_52",
+      "effect": "sent_53",
+      "strength": "direct"
+    }
+  ],
+  "metadata": {
+    "pre_filter_links": 455,
+    "post_filter_links": 131,
+    "filter_model": "gpt-5.4-mini"
+  }
+}

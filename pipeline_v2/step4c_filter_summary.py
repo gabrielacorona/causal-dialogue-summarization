@@ -357,7 +357,8 @@ def cmd_run(args):
         if cached is not None:
             return cached
         _cache_stats["misses"] += 1
-        for a in range(3):
+        last_err = "unknown"
+        for a in range(4):
             try:
                 r = requests.post(
                     "https://api.openai.com/v1/chat/completions",
@@ -376,11 +377,15 @@ def cmd_run(args):
                         res["choices"][0]["message"]["content"].strip())
                     _filter_cache_set(user_prompt, result)
                     return result
-                if a < 2:
-                    time.sleep(2)
-            except:
-                if a < 2:
-                    time.sleep(2)
+                last_err = (res.get("error") or {}).get("message", "no choices in response")
+                print(f"  WARN: filter API error (retry {a+1}/4): {last_err[:120]}", flush=True)
+                if a < 3:
+                    time.sleep(5 * (a + 1))
+            except Exception as e:
+                last_err = str(e)
+                print(f"  WARN: filter connection error (retry {a+1}/4): {last_err[:120]}", flush=True)
+                if a < 3:
+                    time.sleep(5 * (a + 1))
         return None
 
     print(f"Filtering {len(links)} summary links with {args.workers} workers",
