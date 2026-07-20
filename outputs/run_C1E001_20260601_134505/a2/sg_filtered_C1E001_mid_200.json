@@ -1,3 +1,468 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:e023c7434147198b440b90d6c5845711aec97c722c3380c8eec84e55a1907c6b
-size 12105
+{
+  "events": [
+    {
+      "id": "sent_0",
+      "description": "The party\u2019s night in Kraghammer splits into two very different adventures: one half of the group tries to approach House Thunderbrand with caution, while the other half gets swept into the chaos of a tavern brawl."
+    },
+    {
+      "id": "sent_1",
+      "description": "Vex takes the diplomatic route first, charming a guard into giving her a personal tour of the town."
+    },
+    {
+      "id": "sent_2",
+      "description": "The guard\u2019s coworkers are clearly annoyed by his flirting, but he insists on escorting her anyway."
+    },
+    {
+      "id": "sent_3",
+      "description": "Meanwhile, Vax slips away into the shadows, leaving Vex to continue alone."
+    },
+    {
+      "id": "sent_4",
+      "description": "Her attempt to get directions proves frustrating and time-consuming; because she\u2019s a dragonborn, some locals refuse to help her at all, while others send her in the wrong direction."
+    },
+    {
+      "id": "sent_5",
+      "description": "After two hours of wandering, she finally reaches House Thunderbrand, an impressive alabaster structure with a white dome, spires, and an open lawn that feels almost unnaturally serene for a dwarven city."
+    },
+    {
+      "id": "sent_6",
+      "description": "Tiberius, on the other hand, approaches the house with far less subtlety."
+    },
+    {
+      "id": "sent_7",
+      "description": "He steps onto the grass and immediately triggers hidden dwarven runes embedded in the ground."
+    },
+    {
+      "id": "sent_8",
+      "description": "The runes blast him with thunderous magical force, knocking him back and dealing damage."
+    },
+    {
+      "id": "sent_9",
+      "description": "He tries to test the defenses with Mage Hand and then Glacial Blast, but both attempts are stopped by the invisible warding barrier around the property."
+    },
+    {
+      "id": "sent_10",
+      "description": "Before he can do anything else, four Carver guards rush him down, surrounding him and accusing him of attacking one of Kraghammer\u2019s great families."
+    },
+    {
+      "id": "sent_11",
+      "description": "Tiberius responds with bluster and intimidation, then quickly pivots into a more respectful explanation: he\u2019s seeking information about artifacts and had only come to ask questions."
+    },
+    {
+      "id": "sent_12",
+      "description": "His apology and persuasion work."
+    },
+    {
+      "id": "sent_13",
+      "description": "The guards, though still hostile, let him off with a warning, and a more senior Carver makes it clear that any further disrespect toward dwarves in the city will end badly for him."
+    },
+    {
+      "id": "sent_14",
+      "description": "Tiberius backs down and returns to the tavern."
+    },
+    {
+      "id": "sent_15",
+      "description": "Vax also scouts the area around House Thunderbrand and confirms just how heavily fortified it is."
+    },
+    {
+      "id": "sent_16",
+      "description": "Carvers patrol the streets in pairs, and the building is watched closely from within and without."
+    },
+    {
+      "id": "sent_17",
+      "description": "He realizes the place is too well guarded to casually infiltrate and decides not to push his luck, heading back to the inn as well."
+    },
+    {
+      "id": "sent_18",
+      "description": "When the group reconvenes, the mood is rowdy and amused."
+    },
+    {
+      "id": "sent_19",
+      "description": "They compare notes, joke about hickies, and Taliesin\u2019s character hands out \u201ccomment cards\u201d as if the evening were some kind of bizarre customer service experience."
+    },
+    {
+      "id": "sent_20",
+      "description": "Vax reports that diplomacy is probably the best path forward, since the house is under constant watch."
+    },
+    {
+      "id": "sent_21",
+      "description": "Then the tavern\u2019s atmosphere shifts."
+    },
+    {
+      "id": "sent_22",
+      "description": "Adra appears at the room\u2019s door and asks nervously whether the bear belongs to them."
+    },
+    {
+      "id": "sent_23",
+      "description": "That bear, Trinket, has apparently wandered downstairs and into the tavern\u2019s fighting ring, where a crowd of dwarves has begun prodding him into a fight."
+    },
+    {
+      "id": "sent_24",
+      "description": "Vex rushes down in alarm, followed by Vax, Grog, and Keyleth."
+    },
+    {
+      "id": "sent_25",
+      "description": "The dwarves are delighted by the spectacle, and Balgus\u2014already drunk and eager for a scrap\u2014seems thrilled at the idea of fighting a bear."
+    },
+    {
+      "id": "sent_26",
+      "description": "Vex, caught up in the moment, leaps into the ring to defend Trinket and ends up being shoved into the fight herself."
+    },
+    {
+      "id": "sent_27",
+      "description": "Keyleth responds by casting fog over the ring, turning the whole scene into a chaotic, coughing blur."
+    },
+    {
+      "id": "sent_28",
+      "description": "In the confusion, she first taps Trinket out, then polymorphs him into a tiny mouse and hands him off to Scanlan, who reluctantly agrees to protect him."
+    },
+    {
+      "id": "sent_29",
+      "description": "Keyleth then transforms herself into a bear, effectively replacing Trinket in the ring and escalating the absurdity even further."
+    },
+    {
+      "id": "sent_30",
+      "description": "Amid the fog and shouting, Vax takes advantage of the confusion."
+    },
+    {
+      "id": "sent_31",
+      "description": "He stealthily moves through the crowd, flips over a dwarf, and tries to strike Balgus from behind with the butt of his dagger, aiming to knock him out rather than kill him."
+    },
+    {
+      "id": "sent_32",
+      "description": "He rolls well enough to land the attack, and the scene ends with the party fully committed to the brawl, while Scanlan loudly reminds everyone not to kill their drunken dwarf opponent."
+    }
+  ],
+  "causal_links": [
+    {
+      "cause": "sent_1",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_32",
+      "strength": "direct"
+    }
+  ],
+  "metadata": {
+    "pre_filter_links": 156,
+    "post_filter_links": 65,
+    "filter_model": "gpt-5.4-mini"
+  }
+}

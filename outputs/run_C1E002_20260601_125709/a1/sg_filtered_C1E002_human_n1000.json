@@ -1,3 +1,373 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:5ba5f5abe43b71b3c2ae572acd36cc962280927a078291c8356ef2d00080e377
-size 11148
+{
+  "events": [
+    {
+      "id": "sent_0",
+      "description": "The backstory videos for Grog Strongjaw, Keyleth, Percival de Rolo, Scanlan Shorthalt, Tiberius Stormwind, Vax'ildan, and Vex'ahlia are shown."
+    },
+    {
+      "id": "sent_1",
+      "description": "The charity option is not available just yet, but Critical Role will soon be taking donations, half of which will go to support the channel, the other half to 826LA."
+    },
+    {
+      "id": "sent_2",
+      "description": "Ashley Johnson, who plays the gnome cleric Pike, is absent due to filming."
+    },
+    {
+      "id": "sent_3",
+      "description": "She is sad she can't be here and looks forward to re-joining the campaign."
+    },
+    {
+      "id": "sent_4",
+      "description": "Tonight's goal is to hit one thousand subscribers on the Twitch channel."
+    },
+    {
+      "id": "sent_5",
+      "description": "If that goal is hit before the end of the show there will be a random giveaway for one of those subscribers to win a copy of the Player's Handbook signed by the cast of Critical Role, as well as a signed image sent out by Geek & Sundry."
+    },
+    {
+      "id": "sent_6",
+      "description": "Marisha explains how 826LA is a non-profit charity organization that helps children ages 6-18 and with creative and structural writing skills."
+    },
+    {
+      "id": "sent_7",
+      "description": "Although the donation system is not ready yet, Marisha encourages the audience to go the 826LA website and donate there."
+    },
+    {
+      "id": "sent_8",
+      "description": "\"[ Vox Machina] has been hired by their friend Arcanist Allura Vysoren in the city of Emon to head towards the dwarven town of Kraghammer, as a good friend of hers, and one of the members of the Council of Tal'Dorei, has gone missing."
+    },
+    {
+      "id": "sent_9",
+      "description": "[The] halfling paladin named Lady Kima of Vord, who was on a vision quest as part of a pilgrimage and was drawn towards some dark evil she said was manifesting somewhere deep beneath Kraghammer, and hadn't been heard from since."
+    },
+    {
+      "id": "sent_10",
+      "description": "The party was sent there to seek her."
+    },
+    {
+      "id": "sent_11",
+      "description": "\"Upon arriving in Kraghammer, shenanigans ensued."
+    },
+    {
+      "id": "sent_12",
+      "description": "They made some friends, made some enemies, wandered the town, brothers and sisters walked around as if they were married,  bears almost got into fights in rings, and eventually the party made their way towards the bottom ring of Kraghammer proper."
+    },
+    {
+      "id": "sent_13",
+      "description": "Talking to Lord Nostoc Greyspine, who is the head of the Greyspine mines at the bottom of Kraghammer, where supposedly this paladin disappeared to."
+    },
+    {
+      "id": "sent_14",
+      "description": "After having a conversation with him, a bunch of goblins and ogres began to spring from the mines, attacking the workers."
+    },
+    {
+      "id": "sent_15",
+      "description": "The party swooped down to aid, [but] realized that the goblins and ogres weren't attacking; they were fleeing from something else that emerged from the mines:\u00a0 a strange, naga-based hydra-ish abomination."
+    },
+    {
+      "id": "sent_16",
+      "description": "The party then proceeded to slaughter it, the final blow dealt by Scanlan.\"\nAfter the battle, Nostoc Greyspine invites them to continue their conversation."
+    },
+    {
+      "id": "sent_17",
+      "description": "He admits that these \"intrusions\" have been bad for business and begrudgingly accepts their help and offers a reward if they stop the source."
+    },
+    {
+      "id": "sent_18",
+      "description": "They seal the deal with a drink of the Thistle Branch Dark Blood Wine, and Vax'ildan again tries to steal some of it."
+    },
+    {
+      "id": "sent_19",
+      "description": "This time he manages it with the help of Scanlan playing some gnomish music that Nostoc does not like."
+    },
+    {
+      "id": "sent_20",
+      "description": "The party leaves his office and looks for Foreman Herris to learn about what creatures they might encounter in the mines."
+    },
+    {
+      "id": "sent_21",
+      "description": "Scanlan sings a song of rest:\u00a0 \"Scanlan make you feel good."
+    },
+    {
+      "id": "sent_22",
+      "description": "Scanlan make you feel real goo-o-ood.\" Finding Foreman Herris, they learn of the nightmarish creatures he has seen\u2014goblins stitched together, unstable mutated slimes and oozes, a swollen duergar with multiple mouths and sets of eyes, and creatures from the surface that don't normally wander down on their own."
+    },
+    {
+      "id": "sent_23",
+      "description": "Tiberius suggests this is the work of necromancy, but Herris believes that the creatures are still alive."
+    },
+    {
+      "id": "sent_24",
+      "description": "Herris gives them a map of the mines before they leave."
+    },
+    {
+      "id": "sent_25",
+      "description": "Vox Machina heads back to House Thunderbrand to stock up."
+    },
+    {
+      "id": "sent_26",
+      "description": "This time Vax attempts to walk toward the door and gets blasted by blue energy."
+    },
+    {
+      "id": "sent_27",
+      "description": "Tiberius casts Dispel Magic but the spell has no effect."
+    },
+    {
+      "id": "sent_28",
+      "description": "Vex'ahlia wants to fly the magic carpet over to the door, but Scanlan casts Unseen Servant and commands it to knock on the door."
+    },
+    {
+      "id": "sent_29",
+      "description": "The door is answered by Lord Thunderbrand."
+    },
+    {
+      "id": "sent_30",
+      "description": "Tiberius tries to introduce the group but Lord Thunderbrand casts Silence on him, upset by his intrusion a few nights ago."
+    },
+    {
+      "id": "sent_31",
+      "description": "Tiberius tries to mime his way through a conversation while the rest of the group make excuses for his weirdness."
+    },
+    {
+      "id": "sent_32",
+      "description": "When Tiberius can be heard again he makes an impassioned speech about his respect for the arcane to persuade Lord Thunderbrand, but the dwarf turns away because Tiberius is not a dwarf himself."
+    },
+    {
+      "id": "sent_33",
+      "description": "While Lord Thunderbrand's back is turned, Tiberius casts Alter Self on Keyleth, who had previously been a squirrel hiding in Vex's pocket, and turns her into a dwarf."
+    },
+    {
+      "id": "sent_34",
+      "description": "Lord Thunderbrand sees through the spell."
+    },
+    {
+      "id": "sent_35",
+      "description": "Before he can turn away again, Vax tries to make peace but fails."
+    },
+    {
+      "id": "sent_36",
+      "description": "Not even Vex's wink got them in the door."
+    },
+    {
+      "id": "sent_37",
+      "description": "Scanlan makes one last effort by offering him anything interesting they find in the mine and he replies, \"When you bring them, then we'll talk!\"\n The party head to the Value of Valor, an elven establishment, for potions and enchanted arrows."
+    }
+  ],
+  "causal_links": [
+    {
+      "cause": "sent_4",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_37",
+      "strength": "direct"
+    }
+  ],
+  "metadata": {
+    "pre_filter_links": 188,
+    "post_filter_links": 42,
+    "filter_model": "gpt-5.4-mini"
+  }
+}

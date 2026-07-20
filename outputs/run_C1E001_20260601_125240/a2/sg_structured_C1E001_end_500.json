@@ -1,3 +1,1864 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:b3104bba66f7fe761445cb96832ce698571a287dbe2d7b910a523c5105a4c522
-size 69707
+{
+  "events": [
+    {
+      "id": "sent_0",
+      "description": "The battle in the mine chamber erupts into a brutal, fast-moving slaughter as the party unleashes everything they have on the goblins and ogres pouring through the tunnel."
+    },
+    {
+      "id": "sent_1",
+      "description": "Tiberius opens the fight with devastating efficiency."
+    },
+    {
+      "id": "sent_2",
+      "description": "Seeing a cluster of goblins and both ogres bunched together, he abandons Scorching Ray and instead drops a Fireball into the center of the enemy formation."
+    },
+    {
+      "id": "sent_3",
+      "description": "The explosion wipes out all five goblins instantly, reducing them to ash, while the two ogres survive only barely, one of them badly burned and bloodied."
+    },
+    {
+      "id": "sent_4",
+      "description": "Without wasting a beat, Tiberius follows up with Telekinesis, lifting the wounded ogre and hurling it bodily into the other."
+    },
+    {
+      "id": "sent_5",
+      "description": "The impact knocks both ogres prone and slams them into the ground hard enough to deal additional damage, leaving them reeling and exposed."
+    },
+    {
+      "id": "sent_6",
+      "description": "Vex and Grog capitalize immediately."
+    },
+    {
+      "id": "sent_7",
+      "description": "Vex marks the most injured ogre with Hunter\u2019s Mark, then closes in and fires a Lightning Arrow at point-blank range."
+    },
+    {
+      "id": "sent_8",
+      "description": "The shot lands cleanly and overloads the ogre\u2019s body with electricity, killing it outright in a dramatic collapse of smoke and muscle spasms."
+    },
+    {
+      "id": "sent_9",
+      "description": "The lightning then arcs to the second ogre, shocking it as well and leaving it staggered."
+    },
+    {
+      "id": "sent_10",
+      "description": "Grog, meanwhile, charges the goblins that are still moving around the battlefield and cleaves through two of them in a frenzy of axe swings, bisecting one and embedding his blade in the face of another."
+    },
+    {
+      "id": "sent_11",
+      "description": "The goblins are cut down so thoroughly that the scene becomes almost absurdly one-sided."
+    },
+    {
+      "id": "sent_12",
+      "description": "At first, the goblins seem like more enemies rushing in, but an Insight check reveals the truth: they are not attacking at all."
+    },
+    {
+      "id": "sent_13",
+      "description": "They are fleeing in terror from something deeper in the mine."
+    },
+    {
+      "id": "sent_14",
+      "description": "That realization shifts the mood immediately."
+    },
+    {
+      "id": "sent_15",
+      "description": "The party understands that the goblins are running from a greater threat, and the ogre itself is also acting with a strange desperation."
+    },
+    {
+      "id": "sent_16",
+      "description": "That threat arrives soon after."
+    },
+    {
+      "id": "sent_17",
+      "description": "Keyleth rushes forward and raises a Wall of Stone to seal off the tunnel where the danger is coming from, buying the party a moment to prepare."
+    },
+    {
+      "id": "sent_18",
+      "description": "The dwarven guards, shaken and unwilling to intervene directly, watch as the wall begins to crack under repeated impacts from the other side."
+    },
+    {
+      "id": "sent_19",
+      "description": "Keyleth tries to intimidate the guards into explaining what is coming, and though her attempt is awkward, they admit they don\u2019t know exactly what\u2019s down there\u2014only that strange abominations have been coming out, stitched together from different parts."
+    },
+    {
+      "id": "sent_20",
+      "description": "The wall shudders again, and the party braces for whatever is about to break through."
+    },
+    {
+      "id": "sent_21",
+      "description": "When the stone finally gives way, the horror is revealed: a massive naga-like monstrosity, swollen and unnatural, with five different naga heads stitched onto its body."
+    },
+    {
+      "id": "sent_22",
+      "description": "The creature bursts through the rubble and immediately begins attacking with terrifying speed."
+    },
+    {
+      "id": "sent_23",
+      "description": "The party scrambles into position."
+    },
+    {
+      "id": "sent_24",
+      "description": "Tiberius hurls Scorching Rays into it, landing solid hits."
+    },
+    {
+      "id": "sent_25",
+      "description": "Vex, hidden and steady, fires flaming arrows into the beast, while Grog uses a returning chain-axe to hurl his weapon into its torso and then wrest it back free."
+    },
+    {
+      "id": "sent_26",
+      "description": "The creature responds with a vicious multi-headed assault, striking Keyleth and Tiberius with its fangs and claws."
+    },
+    {
+      "id": "sent_27",
+      "description": "Keyleth\u2019s Stoneskin softens some of the physical damage, but the poison is another matter entirely: she fails her Constitution save and is hit with a massive dose of venom, leaving her badly hurt and reeling."
+    },
+    {
+      "id": "sent_28",
+      "description": "Tiberius resists the poison and theatrically blows fire from his nostrils in defiance."
+    },
+    {
+      "id": "sent_29",
+      "description": "Vax then darts in with his trademark speed and precision."
+    },
+    {
+      "id": "sent_30",
+      "description": "Using the opening created by his allies, he throws both daggers into the creature, landing a devastating sneak attack that tears through one of the naga heads and leaves the abomination visibly falling apart at the seams."
+    },
+    {
+      "id": "sent_31",
+      "description": "Keyleth, badly wounded and furious, answers with Thunderwave, blasting the creature backward before transforming into an eagle and flying off in a dramatic, if emotionally fraught, retreat."
+    },
+    {
+      "id": "sent_32",
+      "description": "The table laughs at the image, but the danger is still very real."
+    },
+    {
+      "id": "sent_33",
+      "description": "Finally, Scanlan steps up and turns the tide."
+    },
+    {
+      "id": "sent_34",
+      "description": "He inspires himself, then unleashes Lightning Bolt down the tunnel in a straight line through the monster."
+    },
+    {
+      "id": "sent_35",
+      "description": "The spell tears through the stitched-together body, crawling up its torso in a horrifying display as the lightning destroys each suture and head in sequence."
+    },
+    {
+      "id": "sent_36",
+      "description": "Scanlan\u2019s spell becomes the finishing blow, and Matt delivers the iconic \u201cHow do you want to do this?\u201d The party and the audience celebrate as Scanlan describes the lightning climbing through the creature\u2019s body, and the DM embellishes the kill into a spectacular, grotesque execution."
+    },
+    {
+      "id": "sent_37",
+      "description": "The beast collapses, dead, and the dwarves finally lower their crossbows in relief."
+    },
+    {
+      "id": "sent_38",
+      "description": "With the immediate threat destroyed, the dwarves acknowledge that this is indeed the kind of horror that has been coming from deeper in the mine."
+    },
+    {
+      "id": "sent_39",
+      "description": "The party has survived the encounter, but only just, and the revelation of stitched-together abominations suggests something far worse still lurks below."
+    },
+    {
+      "id": "sent_40",
+      "description": "The session ends there, with the cast celebrating the first Critical Role episode and Matt thanking everyone for coming before the stream wraps up."
+    }
+  ],
+  "causal_links": [
+    {
+      "cause": "sent_1",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_40",
+      "strength": "direct"
+    }
+  ],
+  "reasons": {
+    "sent_1|sent_2": "Tiberius opening efficiently leads directly to his choice to switch spells and target the clustered enemies.",
+    "sent_1|sent_3": "His Fireball causes the goblins to be wiped out and the ogres to be badly damaged.",
+    "sent_1|sent_4": "After the Fireball, he immediately follows up with Telekinesis on the wounded ogre.",
+    "sent_1|sent_5": "His Telekinesis throw causes the ogres to collide, fall prone, and take extra damage.",
+    "sent_1|sent_6": "Tiberius\u2019s strong opening creates the opening for Vex and Grog to capitalize.",
+    "sent_1|sent_7": "The weakened ogre from Tiberius\u2019s attack is the target Vex marks and shoots.",
+    "sent_1|sent_8": "The ogre\u2019s prior damage from Tiberius\u2019s Fireball makes Vex\u2019s Lightning Arrow lethal.",
+    "sent_1|sent_9": "Tiberius\u2019s earlier setup leaves the second ogre close enough for the lightning to arc and shock it.",
+    "sent_1|sent_10": "Tiberius\u2019s opening attack clears and weakens the battlefield, enabling Grog to charge in and cut down goblins.",
+    "sent_1|sent_11": "The goblins being devastated in the opening exchange makes the fight feel one-sided.",
+    "sent_4|sent_5": "Hurling the wounded ogre into the other causes both ogres to be knocked prone and take extra impact damage.",
+    "sent_4|sent_6": "By leaving both ogres reeling and exposed, Tiberius creates the opening that Vex and Grog immediately exploit.",
+    "sent_4|sent_7": "The telekinetic slam leaves one ogre vulnerable, enabling Vex to mark and attack it at point-blank range.",
+    "sent_4|sent_8": "The ogre being hurled into the other is part of the setup that lets Vex\u2019s follow-up Lightning Arrow kill the wounded ogre outright.",
+    "sent_4|sent_9": "The same attack sequence leaves the second ogre in position to be shocked by the lightning arc.",
+    "sent_5|sent_6": "Knocking the ogres prone and exposing them enables Vex and Grog to capitalize immediately.",
+    "sent_5|sent_7": "The ogres being reeling and exposed creates the opening for Vex to mark and attack the injured ogre.",
+    "sent_5|sent_8": "Vex\u2019s point-blank Lightning Arrow follows from the ogre being knocked prone and exposed, leading to its death.",
+    "sent_5|sent_9": "The Lightning Arrow that kills the first ogre also arcs to the second ogre, shocking it.",
+    "sent_5|sent_10": "With the goblins and ogres disrupted, Grog is able to charge in and cut down the remaining goblins.",
+    "sent_5|sent_11": "Grog\u2019s slaughter of the goblins directly results in the battle becoming one-sided.",
+    "sent_3|sent_4": "The fireball leaves the ogres wounded, enabling Tiberius to immediately follow up by telekinesis.",
+    "sent_3|sent_5": "Hurling one ogre into the other causes both to be knocked prone and take extra damage.",
+    "sent_3|sent_6": "The ogres being left reeling and exposed enables Vex and Grog to capitalize.",
+    "sent_3|sent_7": "The wounded ogre from the fireball is the one Vex marks and targets with Lightning Arrow.",
+    "sent_3|sent_8": "Vex\u2019s Lightning Arrow directly kills the already badly wounded ogre.",
+    "sent_3|sent_9": "The Lightning Arrow\u2019s effect arcs from the killed ogre to the second ogre, shocking it.",
+    "sent_3|sent_10": "With the goblins still moving after the fireball, Grog charges in and cuts them down.",
+    "sent_3|sent_11": "Grog\u2019s slaughter of the goblins makes the fight one-sided.",
+    "sent_6|sent_7": "Vex and Grog capitalize on Tiberius leaving the ogres exposed, enabling Vex to mark and attack one.",
+    "sent_6|sent_8": "Vex\u2019s point-blank Lightning Arrow directly kills the injured ogre.",
+    "sent_6|sent_9": "The Lightning Arrow\u2019s arc from the first ogre shocks the second ogre.",
+    "sent_6|sent_10": "Grog\u2019s immediate follow-up is to charge the remaining goblins and cut them down.",
+    "sent_6|sent_11": "Grog\u2019s attack so thoroughly kills the goblins that the battlefield becomes one-sided.",
+    "sent_7|sent_8": "Vex\u2019s Lightning Arrow directly kills the wounded ogre.",
+    "sent_7|sent_9": "The Lightning Arrow\u2019s chain effect arcs from the first ogre to the second, shocking it.",
+    "sent_0|sent_1": "The battle erupting leads directly into Tiberius taking the first action.",
+    "sent_0|sent_2": "The opening of the fight enables Tiberius to choose and cast Fireball at the clustered enemies.",
+    "sent_0|sent_3": "Tiberius's Fireball causes the goblins to be wiped out and the ogres to be badly damaged.",
+    "sent_0|sent_4": "After the Fireball, Tiberius immediately follows up with Telekinesis.",
+    "sent_0|sent_5": "Tiberius hurling one ogre into the other causes both to be knocked prone and damaged.",
+    "sent_0|sent_6": "The initial slaughter creates the opening for Vex and Grog to capitalize.",
+    "sent_0|sent_7": "Vex capitalizes on the weakened ogre by marking it and firing Lightning Arrow.",
+    "sent_0|sent_8": "Vex's Lightning Arrow kills the marked ogre outright.",
+    "sent_0|sent_9": "The Lightning Arrow's effect arcs to the second ogre, shocking it.",
+    "sent_0|sent_10": "The ongoing battle leaves goblins still moving, which Grog charges and cuts down.",
+    "sent_0|sent_11": "Grog's killing of the goblins makes the fight look one-sided.",
+    "sent_2|sent_3": "Dropping the Fireball into the enemy formation directly causes the goblins to be incinerated and the ogres to be badly wounded.",
+    "sent_2|sent_4": "After the Fireball damages the ogres, Tiberius follows up by using Telekinesis on the wounded ogre.",
+    "sent_2|sent_5": "Hurling one ogre into the other directly causes both to be knocked prone and take extra damage.",
+    "sent_2|sent_6": "The Fireball and Telekinesis leave the ogres exposed, enabling Vex and Grog to capitalize immediately.",
+    "sent_2|sent_7": "The wounded ogre created by the Fireball is the target Vex marks and attacks.",
+    "sent_2|sent_8": "Vex\u2019s Lightning Arrow shot at the injured ogre directly kills it.",
+    "sent_2|sent_9": "The Lightning Arrow\u2019s electricity arcs from the killed ogre to the second ogre, shocking it.",
+    "sent_2|sent_10": "The Fireball wipes out the goblins and leaves others moving, enabling Grog to charge in and cut them down.",
+    "sent_2|sent_11": "Grog\u2019s slaughter of the goblins makes the battlefield one-sided.",
+    "sent_10|sent_11": "Grog\u2019s attack on the remaining goblins directly causes them to be cut down so thoroughly that the fight becomes one-sided.",
+    "sent_10|sent_12": "By attacking the goblins, Grog is part of the battle that prompts the party to reassess the goblins\u2019 behavior and notice they may not be attacking.",
+    "sent_10|sent_13": "The goblins Grog is fighting are revealed to be fleeing rather than attacking, so his action occurs in the context of that fleeing group.",
+    "sent_10|sent_14": "The goblins being cut down and the realization of their fear shifts the mood of the scene.",
+    "sent_10|sent_15": "Grog\u2019s slaughter of the goblins contributes to the party understanding that the goblins are desperate and running from something worse.",
+    "sent_10|sent_16": "The goblins\u2019 defeat and revealed panic help set up the arrival of the deeper threat.",
+    "sent_8|sent_9": "Vex\u2019s Lightning Arrow killing the first ogre causes the lightning to arc to the second ogre and shock it.",
+    "sent_8|sent_6": "The ogre\u2019s death is part of the immediate opening that lets Vex and Grog capitalize on the weakened enemies.",
+    "sent_8|sent_10": "With the ogres dealt with and the battlefield opened up, Grog charges the remaining goblins and cuts them down.",
+    "sent_8|sent_11": "The killing of the goblins by Grog directly results in the scene becoming one-sided.",
+    "sent_13|sent_15": "Their fleeing in terror implies the goblins are running from a greater threat, which the party then understands.",
+    "sent_13|sent_16": "Once the party realizes the goblins are fleeing from something deeper in the mine, that threat is said to arrive soon after.",
+    "sent_13|sent_17": "The realization that a greater threat is coming prompts Keyleth to seal the tunnel.",
+    "sent_13|sent_19": "The goblins fleeing from something deeper leads Keyleth to press the guards for information about what is down there.",
+    "sent_13|sent_20": "The approaching threat causes the wall to shudder again and the party to brace for impact.",
+    "sent_13|sent_21": "The threat coming from deeper in the mine is what eventually breaks through the wall and is revealed as the stitched monstrosity.",
+    "sent_13|sent_22": "Once the creature is revealed, it bursts through the rubble and attacks immediately.",
+    "sent_13|sent_38": "The revelation that the goblins were fleeing a horror from deeper in the mine is confirmed when the dwarves acknowledge the same threat after the creature is destroyed.",
+    "sent_13|sent_39": "The fact that the goblins were fleeing from a deeper horror supports the later conclusion that something worse still lurks below.",
+    "sent_14|sent_15": "Realizing the goblins are fleeing from a deeper threat directly leads the party to understand there is a greater danger and that the ogre is desperate too.",
+    "sent_14|sent_16": "That realization sets up the arrival of the deeper threat soon after.",
+    "sent_14|sent_17": "Knowing a greater threat is coming prompts Keyleth to seal the tunnel with Wall of Stone.",
+    "sent_14|sent_19": "The new understanding of a deeper threat leads Keyleth to question the guards about what is coming.",
+    "sent_14|sent_20": "The realization that something dangerous is approaching makes the party brace for the wall to break.",
+    "sent_14|sent_21": "The threat being identified and approaching culminates in the stone giving way and revealing the monstrosity.",
+    "sent_14|sent_22": "Once the horror is revealed, it bursts through the rubble and attacks immediately.",
+    "sent_14|sent_23": "The creature\u2019s emergence and attack force the party to scramble into position.",
+    "sent_14|sent_39": "The revelation that the goblins were fleeing from a greater horror supports the later conclusion that something worse still lurks below.",
+    "sent_12|sent_13": "The Insight check reveals the goblins are not attacking but fleeing in terror.",
+    "sent_12|sent_14": "Realizing the goblins are fleeing changes the party\u2019s mood.",
+    "sent_12|sent_15": "The revelation that they are fleeing leads the party to understand a greater threat is coming.",
+    "sent_12|sent_16": "That understanding sets up the arrival of the threat soon after.",
+    "sent_15|sent_16": "Realizing the goblins are fleeing from something deeper in the mine directly sets up the arrival of that greater threat.",
+    "sent_15|sent_17": "Knowing a larger danger is coming prompts Keyleth to seal the tunnel and prepare the party.",
+    "sent_15|sent_19": "The party\u2019s realization that the goblins are fleeing a deeper threat leads Keyleth to question the guards about what is down there.",
+    "sent_15|sent_20": "The understanding that a greater threat is approaching causes the party to brace as the wall keeps shaking.",
+    "sent_15|sent_21": "The discovery that something worse is coming from deeper in the mine leads to the reveal of the stitched-together monstrosity.",
+    "sent_15|sent_38": "Once the immediate threat is destroyed, the dwarves can acknowledge that this is the horror coming from deeper in the mine.",
+    "sent_15|sent_39": "The realization that the goblins were fleeing a greater threat contributes to the broader conclusion that something worse still lurks below.",
+    "sent_9|sent_8": "The lightning arcing to the second ogre directly shocks it, which is what leaves it staggered and sets up its death.",
+    "sent_9|sent_6": "The second ogre being staggered creates the opening that Vex and Grog capitalize on immediately.",
+    "sent_11|sent_12": "The goblins being cut down so thoroughly sets up the mistaken impression that they are just more attackers, prompting the later Insight check.",
+    "sent_11|sent_13": "The one-sided slaughter leads to the realization that the goblins were actually fleeing in terror rather than fighting.",
+    "sent_11|sent_14": "Learning the goblins are fleeing changes the mood immediately.",
+    "sent_11|sent_15": "The revelation that the goblins are fleeing helps the party understand a greater threat is coming.",
+    "sent_11|sent_16": "Recognizing the goblins are fleeing from something deeper in the mine leads directly to the arrival of that threat.",
+    "sent_20|sent_21": "The wall cracking and giving way directly leads to the monster being revealed.",
+    "sent_20|sent_22": "Once the wall breaks, the creature bursts through the rubble and attacks.",
+    "sent_20|sent_23": "The creature\u2019s emergence and attack force the party to scramble into position.",
+    "sent_20|sent_24": "The party bracing for the breach leads into Tiberius immediately attacking the revealed threat.",
+    "sent_20|sent_25": "The imminent breakthrough prompts the party\u2019s follow-up attacks once the monster appears.",
+    "sent_20|sent_26": "The monster breaking through and attacking directly leads to its assault on Keyleth and Tiberius.",
+    "sent_20|sent_27": "The creature\u2019s attack causes Keyleth to take poison damage and be badly hurt.",
+    "sent_20|sent_28": "Tiberius being attacked and resisting the poison leads to his defiant reaction.",
+    "sent_20|sent_29": "The ongoing fight and the opening created by allies lead Vax to dart in.",
+    "sent_20|sent_30": "Vax\u2019s move is enabled by the opening created during the party bracing for and engaging the monster.",
+    "sent_20|sent_31": "The threat breaking through and the party\u2019s scramble lead Keyleth to retaliate and retreat.",
+    "sent_20|sent_33": "The wall giving way and the monster\u2019s arrival set up Scanlan stepping in to turn the tide.",
+    "sent_20|sent_34": "Bracing for the breach and the ensuing fight lead Scanlan to cast Lightning Bolt through the monster.",
+    "sent_20|sent_35": "Scanlan\u2019s Lightning Bolt directly causes the creature\u2019s body to be torn apart.",
+    "sent_20|sent_36": "The spell\u2019s destructive effect leads to the finishing blow and the dramatic kill narration.",
+    "sent_20|sent_37": "Scanlan\u2019s finishing blow causes the beast to collapse dead.",
+    "sent_20|sent_38": "The beast\u2019s death leads the dwarves to acknowledge the horror coming from deeper in the mine.",
+    "sent_20|sent_39": "The immediate threat being revealed and then destroyed leads to the realization that worse still lurks below.",
+    "sent_19|sent_20": "Keyleth\u2019s attempt to get information leads into the wall continuing to shudder as the threat presses closer, prompting the party to brace.",
+    "sent_19|sent_21": "The guards\u2019 admission that stitched-together abominations are coming out explains the reveal of the stitched naga-like monstrosity.",
+    "sent_19|sent_22": "Learning what is down there sets up the creature\u2019s emergence from the tunnel.",
+    "sent_19|sent_38": "The guards\u2019 explanation about horrors coming from deeper in the mine is confirmed once the immediate threat is destroyed.",
+    "sent_19|sent_39": "The revelation from the guards that abominations are coming from below supports the conclusion that something worse still lurks deeper in the mine.",
+    "sent_21|sent_22": "The creature\u2019s emergence from the broken wall directly causes it to burst through the rubble and attack.",
+    "sent_21|sent_23": "Revealing the monstrosity forces the party to scramble into combat positions.",
+    "sent_21|sent_24": "Once the creature appears, Tiberius immediately attacks it with Scorching Rays.",
+    "sent_21|sent_25": "The reveal of the monster prompts Vex and Grog to attack it as well.",
+    "sent_21|sent_26": "The creature\u2019s appearance leads directly to its multi-headed assault on the party.",
+    "sent_21|sent_38": "Revealing the stitched-together horror explains why the dwarves later recognize it as the kind of threat coming from deeper in the mine.",
+    "sent_21|sent_39": "The revelation of the abomination contributes to the party realizing something worse still lurks below.",
+    "sent_17|sent_18": "Sealing the tunnel causes the dwarves to watch the wall crack under impacts from the other side.",
+    "sent_17|sent_20": "The wall barrier Keyleth raises is what shudders again, prompting the party to brace for the breakthrough.",
+    "sent_17|sent_21": "Holding the tunnel only delays the threat until the stone finally gives way and reveals the monster.",
+    "sent_17|sent_22": "Once the wall breaks, the creature bursts through the rubble and attacks.",
+    "sent_17|sent_23": "The appearance of the monster forces the party to scramble into position.",
+    "sent_17|sent_24": "The creature breaking through leads Tiberius to attack it with Scorching Rays.",
+    "sent_17|sent_25": "After the wall falls and the monster appears, Vex and Grog join the fight with their attacks.",
+    "sent_17|sent_26": "The party's defensive setup and attacks lead the creature to respond with its multi-headed assault.",
+    "sent_17|sent_29": "Keyleth's retreat and the ongoing fight create the opening for Vax to dart in.",
+    "sent_17|sent_30": "The opening created by allies enables Vax's sneak attack on the creature.",
+    "sent_17|sent_31": "Keyleth being badly wounded and the monster still threatening her lead to her Thunderwave and retreat.",
+    "sent_17|sent_33": "The ongoing danger and the party needing a decisive answer lead Scanlan to step up.",
+    "sent_17|sent_34": "Scanlan stepping up leads him to cast Lightning Bolt through the monster.",
+    "sent_17|sent_35": "The Lightning Bolt spell tears through the creature's stitched body.",
+    "sent_17|sent_36": "The spell's destructive effect makes it the finishing blow and triggers the iconic kill moment.",
+    "sent_17|sent_37": "Scanlan's finishing blow causes the beast to collapse dead.",
+    "sent_17|sent_38": "The monster's death leads the dwarves to lower their crossbows and acknowledge the horror.",
+    "sent_17|sent_39": "Surviving the encounter and learning about stitched abominations leads to the conclusion that something worse still lurks below.",
+    "sent_23|sent_24": "Once the party is in position, Tiberius can attack the monster with Scorching Rays.",
+    "sent_23|sent_25": "Scrambling into position enables Vex and Grog to make their attacks on the creature.",
+    "sent_23|sent_26": "The party\u2019s positioning and attacks prompt the creature\u2019s retaliatory assault.",
+    "sent_23|sent_29": "The party getting into position creates the opening for Vax to dart in.",
+    "sent_23|sent_33": "After the party is set in place, Scanlan steps up to take his turn and turn the tide.",
+    "sent_22|sent_23": "The creature\u2019s emergence and attack force the party to scramble into position.",
+    "sent_22|sent_24": "Its attack prompts Tiberius to retaliate with Scorching Rays.",
+    "sent_22|sent_25": "The creature\u2019s arrival leads Vex and Grog to attack it as part of the party\u2019s response.",
+    "sent_22|sent_26": "After it bursts out and attacks, the creature then makes its own multi-headed assault.",
+    "sent_22|sent_29": "The creature\u2019s attack creates the opening that Vax exploits by darting in.",
+    "sent_22|sent_31": "The creature\u2019s assault leaves Keyleth badly wounded, prompting her Thunderwave and retreat.",
+    "sent_22|sent_33": "The ongoing threat from the creature sets up Scanlan stepping in to finish the fight.",
+    "sent_22|sent_34": "Its continued presence leads Scanlan to cast Lightning Bolt through it.",
+    "sent_22|sent_35": "Scanlan\u2019s Lightning Bolt is directed through the creature and tears through its body.",
+    "sent_22|sent_36": "The creature being struck by Scanlan\u2019s spell results in the finishing blow and kill narration.",
+    "sent_22|sent_37": "Once the creature is killed, it collapses and the dwarves lower their crossbows.",
+    "sent_22|sent_38": "The creature\u2019s defeat confirms the dwarves\u2019 belief that horrors have been coming from deeper in the mine.",
+    "sent_22|sent_39": "The creature\u2019s emergence and the revelation of stitched abominations imply that something worse still lurks below.",
+    "sent_18|sent_20": "The wall cracking under repeated impacts causes the party to brace for it to break through.",
+    "sent_18|sent_21": "As the wall gives way, the creature on the other side is revealed.",
+    "sent_18|sent_22": "Once the stone breaks, the monster bursts through and attacks.",
+    "sent_18|sent_23": "The creature\u2019s emergence and attack force the party to scramble into position.",
+    "sent_16|sent_17": "The arrival of the deeper threat prompts Keyleth to seal the tunnel with Wall of Stone.",
+    "sent_16|sent_18": "Once the threat is arriving and the tunnel is sealed, the guards watch the wall crack under impacts from the other side.",
+    "sent_16|sent_19": "The party\u2019s need to know what is coming leads Keyleth to question the guards.",
+    "sent_16|sent_20": "The approaching threat causes the wall to shudder again and the party to brace for impact.",
+    "sent_16|sent_21": "When the wall gives way, the arriving threat is revealed as the stitched-together monstrosity.",
+    "sent_16|sent_22": "The revealed creature bursting through the rubble directly follows its arrival.",
+    "sent_16|sent_23": "The creature\u2019s sudden attack forces the party to scramble into position.",
+    "sent_16|sent_24": "The monster\u2019s arrival and attack lead Tiberius to retaliate with Scorching Rays.",
+    "sent_16|sent_25": "The threat\u2019s appearance prompts Vex and Grog to attack it as well.",
+    "sent_16|sent_26": "The party\u2019s attacks and the creature\u2019s presence lead to its counterattack on Keyleth and Tiberius.",
+    "sent_16|sent_27": "The creature\u2019s assault causes Keyleth to take poison damage and be badly hurt.",
+    "sent_16|sent_28": "Tiberius being attacked and resisting the poison leads to his defiant reaction.",
+    "sent_16|sent_29": "The ongoing fight creates the opening for Vax to dart in.",
+    "sent_16|sent_30": "Vax\u2019s entry into the fight leads to his sneak attack on the creature.",
+    "sent_16|sent_31": "Keyleth being badly wounded by the creature leads her to blast it back and retreat as an eagle.",
+    "sent_16|sent_33": "As the battle continues and the creature remains dangerous, Scanlan steps up to finish it.",
+    "sent_16|sent_34": "Scanlan stepping up leads directly to him casting Lightning Bolt through the monster.",
+    "sent_16|sent_35": "The Lightning Bolt spell tears through the creature\u2019s stitched body.",
+    "sent_16|sent_36": "The spell\u2019s destructive effect becomes the finishing blow and triggers the kill narration.",
+    "sent_16|sent_37": "Scanlan\u2019s finishing blow causes the beast to collapse dead.",
+    "sent_16|sent_38": "The creature\u2019s death leads the dwarves to acknowledge the horror coming from deeper in the mine.",
+    "sent_16|sent_39": "Surviving the encounter and learning about the stitched abominations leads to the conclusion that worse still lurks below.",
+    "sent_25|sent_26": "Vex and Grog\u2019s attacks on the beast prompt the creature to retaliate with its multi-headed assault.",
+    "sent_25|sent_29": "Their attacks help create the opening that allows Vax to dart in next.",
+    "sent_25|sent_30": "Vex and Grog\u2019s pressure on the monster creates the opening Vax uses for his sneak attack.",
+    "sent_25|sent_31": "The damage dealt by Vex and Grog contributes to the party\u2019s coordinated assault that sets up Keyleth\u2019s follow-up.",
+    "sent_25|sent_33": "Their attacks are part of the sequence of blows that weakens the creature before Scanlan steps up to finish it.",
+    "sent_25|sent_34": "Vex and Grog\u2019s damage helps bring the monster low enough for Scanlan to follow with Lightning Bolt.",
+    "sent_25|sent_35": "The creature being struck by the party\u2019s attacks leads into the lightning tearing through its stitched body.",
+    "sent_25|sent_36": "Their attacks contribute to the cumulative damage that allows Scanlan\u2019s spell to become the finishing blow.",
+    "sent_25|sent_37": "The combined assault, including Vex and Grog\u2019s hits, leads to the beast collapsing dead.",
+    "sent_25|sent_38": "The beast\u2019s defeat causes the dwarves to lower their crossbows and acknowledge the horror below.",
+    "sent_25|sent_39": "The monster\u2019s defeat and the revelation of its nature lead the party to realize something worse may still lurk deeper in the mine.",
+    "sent_28|sent_29": "Tiberius resisting the poison and defiant display help set up the party\u2019s continued combat momentum, leading into Vax\u2019s follow-up attack.",
+    "sent_28|sent_30": "His successful resistance and defiant stance are part of the ongoing exchange that creates the opening Vax exploits to attack the creature.",
+    "sent_28|sent_31": "Tiberius\u2019s survival of the poison contributes to the party still being in the fight, which continues into Keyleth\u2019s retaliatory spell and retreat.",
+    "sent_28|sent_32": "The dramatic defiance is part of the combat beat that the table reacts to with laughter.",
+    "sent_28|sent_33": "By enduring the poison and staying in the fight, Tiberius helps keep the battle going until Scanlan can step up and turn the tide.",
+    "sent_28|sent_34": "His resistance is one of the ongoing combat actions that precede Scanlan\u2019s decisive Lightning Bolt.",
+    "sent_28|sent_35": "Tiberius\u2019s continued participation in the fight is part of the sequence leading to the monster being finished off by Scanlan\u2019s spell.",
+    "sent_28|sent_36": "His defiant survival is part of the broader battle context that culminates in Scanlan\u2019s finishing blow.",
+    "sent_28|sent_37": "Tiberius resisting the poison helps the party remain effective until the beast is ultimately killed and collapses.",
+    "sent_28|sent_38": "His survival contributes to the party defeating the immediate threat, which leads the dwarves to acknowledge the horror below.",
+    "sent_28|sent_39": "By staying alive through the poison and continuing the fight, Tiberius is part of the party surviving the encounter and learning there is worse below.",
+    "sent_27|sent_31": "Keyleth\u2019s severe venom damage directly motivates her furious Thunderwave and retreat.",
+    "sent_27|sent_32": "Her wounded, dramatic retreat leads to the table laughing at the image.",
+    "sent_27|sent_39": "Being badly hurt in the fight contributes to the party barely surviving and underscores the lingering threat below.",
+    "sent_26|sent_27": "The creature\u2019s attack directly causes Keyleth to take poison damage and be badly hurt.",
+    "sent_26|sent_28": "The same assault also targets Tiberius, leading to his resistance and reaction.",
+    "sent_29|sent_30": "Vax darting in with speed and precision directly enables his sneak attack on the creature.",
+    "sent_29|sent_31": "His quick move creates the opening for Keyleth to respond with Thunderwave and retreat.",
+    "sent_29|sent_32": "Keyleth\u2019s dramatic retreat leads to the table\u2019s reaction and the note that the danger remains.",
+    "sent_29|sent_33": "Vax\u2019s attack contributes to weakening the monster, helping set up Scanlan stepping in to turn the tide.",
+    "sent_29|sent_34": "Vax\u2019s opening on the creature gives Scanlan a better chance to line up and cast Lightning Bolt through it.",
+    "sent_29|sent_35": "Scanlan\u2019s Lightning Bolt follows from the opening in the monster\u2019s defenses created by the party\u2019s attacks, including Vax\u2019s.",
+    "sent_29|sent_36": "The damage from Vax\u2019s sneak attack helps lead into Scanlan\u2019s finishing blow sequence.",
+    "sent_29|sent_37": "Vax\u2019s attack contributes to the creature being weakened enough for the later finishing blow and collapse.",
+    "sent_29|sent_38": "The creature\u2019s defeat, which Vax helped bring about, leads the dwarves to recognize the horror from deeper in the mine.",
+    "sent_29|sent_39": "Vax\u2019s attack is part of the chain of actions that helps the party survive the encounter and reveals the larger threat below.",
+    "sent_24|sent_25": "Tiberius\u2019s successful Scorching Rays help damage the monster, enabling Vex and Grog to follow up with their attacks.",
+    "sent_24|sent_26": "His hits contribute to the party\u2019s pressure on the creature, after which it retaliates with its multi-headed assault.",
+    "sent_24|sent_27": "The creature\u2019s attack on Keyleth and Tiberius directly results in Keyleth taking poison damage and being badly hurt.",
+    "sent_24|sent_28": "Tiberius being attacked and resisting the poison leads to his defiant reaction.",
+    "sent_24|sent_29": "The opening created by the party\u2019s earlier damage, including Tiberius\u2019s hits, allows Vax to dart in.",
+    "sent_24|sent_30": "Tiberius\u2019s damage helps create the opening Vax uses for his sneak attack.",
+    "sent_24|sent_31": "The party\u2019s ongoing assault on the creature, including Tiberius\u2019s spell damage, contributes to the opening that lets Keyleth respond with Thunderwave.",
+    "sent_24|sent_33": "Tiberius\u2019s attack is part of the sequence of damage that weakens the monster enough for Scanlan to step up and finish it.",
+    "sent_24|sent_34": "The monster being weakened by prior attacks, including Tiberius\u2019s, enables Scanlan to cast Lightning Bolt through it.",
+    "sent_24|sent_35": "Tiberius\u2019s earlier damage contributes to the creature being vulnerable to the lightning tearing through its stitched body.",
+    "sent_24|sent_36": "Tiberius\u2019s attack is one of the cumulative blows that set up Scanlan\u2019s finishing blow.",
+    "sent_24|sent_37": "The damage from Tiberius\u2019s spell is part of the chain of attacks that leads to the beast collapsing dead.",
+    "sent_24|sent_38": "The creature\u2019s defeat, to which Tiberius contributed, causes the dwarves to lower their crossbows and acknowledge the threat.",
+    "sent_24|sent_39": "Tiberius\u2019s damage is part of the encounter that ends with the party surviving and learning about the deeper horror.",
+    "sent_30|sent_36": "Vax\u2019s sneak attack weakens the stitched monster, contributing to Scanlan\u2019s later finishing blow and the ensuing kill narration.",
+    "sent_30|sent_37": "By tearing through one of the naga heads and leaving the abomination falling apart, Vax\u2019s attack helps bring the creature to the brink of collapse, leading to its death.",
+    "sent_30|sent_38": "The damage from Vax\u2019s attack is part of the sequence that results in the beast being destroyed, which prompts the dwarves to acknowledge the horror from below.",
+    "sent_30|sent_39": "Vax\u2019s attack contributes to the party surviving the encounter and to the revelation that the stitched-together abomination is only a sign of worse threats deeper in the mine.",
+    "sent_31|sent_32": "Keyleth\u2019s retreat after blasting the creature backward leads directly to the table laughing at the dramatic image.",
+    "sent_31|sent_33": "Her retreat and the ongoing danger create the opening for Scanlan to step up and take over.",
+    "sent_31|sent_34": "Scanlan stepping up directly leads to him casting Lightning Bolt.",
+    "sent_31|sent_35": "His Lightning Bolt spell causes the creature\u2019s body to be torn apart along its stitched seams.",
+    "sent_31|sent_36": "The damage from Keyleth\u2019s action contributes to the creature being close enough for Scanlan\u2019s spell to finish it, leading to the kill scene.",
+    "sent_31|sent_37": "Keyleth\u2019s attack helps weaken and push back the creature, contributing to its eventual collapse after Scanlan\u2019s finishing blow.",
+    "sent_31|sent_38": "The creature\u2019s collapse and death lead the dwarves to acknowledge the horror coming from deeper in the mine.",
+    "sent_31|sent_39": "Keyleth\u2019s retreat is part of the broader fight that ends with the party surviving but realizing worse threats remain below.",
+    "sent_35|sent_36": "The lightning tearing through the creature is the direct setup for Scanlan\u2019s spell becoming the finishing blow.",
+    "sent_35|sent_37": "The spell\u2019s lethal damage causes the beast to collapse dead.",
+    "sent_35|sent_38": "The monster\u2019s defeat leads the dwarves to acknowledge the horror coming from deeper in the mine.",
+    "sent_35|sent_39": "The creature\u2019s destruction and the revealed stitched-together nature of the abominations support the conclusion that something worse still lurks below.",
+    "sent_38|sent_39": "Once the dwarves recognize the horror as the kind coming from deeper in the mine, it supports the conclusion that the party survived but that worse threats still remain below.",
+    "sent_32|sent_39": "The ongoing danger after the humorous moment contributes to the party surviving only just and realizing something worse still lurks below.",
+    "sent_36|sent_37": "Scanlan\u2019s finishing blow kills the monster, causing it to collapse dead and the dwarves to lower their crossbows.",
+    "sent_36|sent_38": "The monster\u2019s death and the threat being destroyed lead the dwarves to acknowledge the horror coming from deeper in the mine.",
+    "sent_36|sent_39": "The successful kill and the revealed stitched-together nature of the creature contribute to the party surviving and suspecting something worse below.",
+    "sent_36|sent_40": "The encounter\u2019s resolution and the session\u2019s end-of-episode wrap-up follow after the kill sequence concludes.",
+    "sent_34|sent_35": "Scanlan\u2019s Lightning Bolt directly causes the monster to be torn apart as the spell crawls through its stitched body.",
+    "sent_34|sent_36": "The spell\u2019s devastating effect leads to it becoming the finishing blow and triggering the \u201cHow do you want to do this?\u201d kill narration.",
+    "sent_34|sent_37": "Scanlan\u2019s finishing blow kills the beast, causing it to collapse dead.",
+    "sent_34|sent_38": "The monster\u2019s death and the immediate threat being removed lead the dwarves to acknowledge the horror coming from deeper in the mine.",
+    "sent_34|sent_39": "Defeating the creature and surviving the encounter leads to the realization that worse abominations may still be below.",
+    "sent_33|sent_34": "Scanlan stepping up directly leads into him inspiring himself and casting Lightning Bolt.",
+    "sent_33|sent_35": "His Lightning Bolt spell causes the lightning to tear through the monster\u2019s stitched body.",
+    "sent_33|sent_36": "The spell\u2019s damage becomes the finishing blow, prompting the kill narration and celebration.",
+    "sent_33|sent_37": "Scanlan\u2019s finishing spell kills the beast, causing it to collapse and the dwarves to lower their crossbows.",
+    "sent_33|sent_38": "The beast\u2019s defeat leads the dwarves to acknowledge the horror coming from deeper in the mine.",
+    "sent_33|sent_39": "Defeating the immediate threat and revealing the abomination leads to the conclusion that something worse still lurks below.",
+    "sent_37|sent_38": "The beast\u2019s death directly causes the dwarves to lower their weapons and acknowledge the horror coming from deeper in the mine.",
+    "sent_37|sent_39": "Killing the creature resolves the immediate fight, leading to the party surviving the encounter and realizing something worse may still be below.",
+    "sent_37|sent_40": "The encounter\u2019s end leads into the session wrap-up and celebration.",
+    "sent_39|sent_40": "The party surviving the encounter and learning about the abominations leads directly into the session ending and the cast celebrating."
+  }
+}

@@ -52,6 +52,8 @@ flowchart TD
 
 ### The 4-Phase Construction Pipeline
 
+The construction process is a **sequential pipeline** (a series of execution steps) rather than a list of examples. **Phase A** must execute first to establish the event nodes, which then act as the input for the parallel linking mechanisms in **Phases B', C, and D**:
+
 #### Phase A: Narrative Event Extraction
 * **Goal**: Chunk the raw transcript chronologically into discrete narrative events.
 * **Output**: A series of event nodes, each possessing:
@@ -60,17 +62,23 @@ flowchart TD
   * Chronological start and end turn indices.
   * Detailed event description.
 
-#### Phase B': Forward Direct Causal Mapping (`fwd20`)
-* **Goal**: Propose immediate causal connections within a local sliding window of $20$ turns.
+#### Phase B': Forward Direct Causal Mapping (`fwd20`) — Local Scope
+* **Goal**: Propose causal connections within a medium-range local sliding window of $20$ turns.
+* **Scope**: Focuses on narrative event sequencing within a single conversation thread or scene.
 * **Execution**: The LLM reviews a window of events and proposes directed edges where one event directly enables, triggers, or causes a subsequent event. Crucially, the LLM must write an explicit **causal rationale/reason** explaining *why* the causation exists.
+* **Example**: A character draws a map $\rightarrow$ another character reads the map to locate a trapdoor $15$ turns later.
 
-#### Phase C: Adjacent Turn Causal Analysis
-* **Goal**: Capture rapid back-and-forth dialogue dynamics.
-* **Execution**: Focuses on immediate turns within a small window ($\pm 3$ turns) to capture conversational actions like questions leading directly to answers, or offers leading to decisions.
+#### Phase C: Adjacent Turn Causal Analysis — Adjacent Scope
+* **Goal**: Capture rapid, immediate back-and-forth dialogue dynamics.
+* **Scope**: Restricts analysis to a very tight window of $\pm 3$ turns.
+* **Execution**: Focuses on immediate verbal speech acts (e.g., question-and-answer pairs, commands followed by compliance, offers followed by decisions).
+* **Example**: Character A asks "Where is the treasure?" $\rightarrow$ Character B answers "In the chest" $2$ turns later.
 
-#### Phase D: Same-Character Dialogue Thread Tracking
-* **Goal**: Capture long-range indirect causal links that span across different scenes.
-* **Execution**: Dialogues are grouped by speaker. The system traces historical spans of the same character across thousands of turns, allowing the model to link a character's late-stage actions to decisions or events established much earlier in the transcript.
+#### Phase D: Same-Character Dialogue Thread Tracking — Long-Range Scope
+* **Goal**: Capture long-range causal links that span across different scenes and hours of conversation.
+* **Scope**: Infinite/full-episode turn window (hundreds or thousands of turns apart).
+* **Execution**: Dialogue is grouped by speaker. The system traces the conversational footprint of a single character across the entire transcript, identifying links where a character references, returns to, or acts upon an event or decision made much earlier.
+* **Example**: Early in the episode, the DM tells a player they found a brass key $\rightarrow$ $1,800$ turns later in a different cavern, that player pulls out the brass key to unlock a door.
 
 ---
 
@@ -95,12 +103,27 @@ During filtering:
 
 ## 4. Causal-Aware Summarization Experiment Integration
 
-The newly introduced **Causal-Aware Summarization** script (`pipeline_v2/run_causal_aware.py`) directly leverages this infrastructure:
+The newly introduced **Causal-Aware Summarization** script (`pipeline_v2/run_causal_aware.py`) directly leverages this dialogue graph and caching infrastructure to run the experiment. The process runs through four distinct stages:
 
-1. **Subgraph Extraction**: For a given turn count $N$, it extracts the dialogue event subgraph covering turns $[0, N]$.
-2. **Context Injection**: Takes the filtered causal JSON links in that range and formats them as compact edge representations:
-   ```text
-   Turn 24 ("Vex fires arrows...") -> Turn 28 ("Naga attacks Vex...")
-   ```
-3. **Narrative Summarization**: Feeds this structured causal skeleton alongside the raw transcript to the LLM, guiding the model to write an abstractive narrative summary that respects the validated causal relationships.
-4. **Metrics Evaluation**: Extracts the causal graph from the summary and compares it against the dialogue graph using **BFS-3** sequence alignment, computing the final structural precision, recall, and F1 metrics.
+### Step 1: Subgraph Extraction
+For a target turn count $N$ (e.g., $N=1000$ turns), the pipeline extracts a sub-slice of the ground-truth dialogue graph:
+* Event nodes are selected only if their start turn index is strictly less than $N$.
+* Causal links are retained only if both the cause and effect event nodes fall within this $[0, N-1]$ range.
+
+### Step 2: Causal Skeleton Context Injection
+To feed the graph structure into the LLM without exceeding the prompt length limits, the sub-graph is formatted as a compact textual edge list:
+* Each link is represented as: `Turn X ("Stated Cause Description") -> Turn Y ("Stated Effect Description")`.
+* This acts as a **causal skeleton**—a structured blueprint of the narrative flow that the LLM must follow.
+
+### Step 3: Causal-Constrained One-Shot Summarization
+The raw transcript of the first $N$ turns is fed to the LLM alongside the causal skeleton. The model is given strict instructions:
+1. Base the narrative summary strictly on the provided transcript.
+2. Causal chains from the causal skeleton **must be preserved** (if Event A causes Event B in the graph, the summary must narratively describe this cause-and-effect).
+3. Do not invent false causal bridges or represent parallel, concurrent actions as sequential chains.
+
+### Step 4: Summary Graph Extraction & Alignment Evaluation
+To verify if the model successfully preserved the causal chain:
+1. **Summary Event Graph Extraction (`step4b`)**: The generated summary is parsed by an LLM to extract a summary causal graph (nodes = summary sentences, edges = causal connections between sentences).
+2. **Prose Filtering (`step4c`)**: Filters out summary graph noise using the speech-act criteria.
+3. **Graph Alignment & Matching (`step5c`)**: Summary sentences are mapped back to their original turns in the dialogue transcript using semantic embeddings and a turn proximity index.
+4. **BFS-3 Path Verification**: If the summary graph asserts that Summary Sentence A caused Summary Sentence B, the system checks if the dialogue events mapped to A and B are reachable within **3 steps (hops)** in the ground-truth dialogue graph. Precision, recall, and F1 metrics are then computed based on this reachability check.

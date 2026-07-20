@@ -1,3 +1,2560 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:5a6b4328211c331aa339f596552b12d954c3cc2f0a8d037ae24dc5281c3406e2
-size 94699
+{
+  "events": [
+    {
+      "id": "sent_0",
+      "description": "The episode opens with the cast settling back into the game after the usual playful character introductions and announcements."
+    },
+    {
+      "id": "sent_1",
+      "description": "Ashley Johnson returns as Pike, though her video is delayed, and the table warmly welcomes her back after her BAFTA-related absence."
+    },
+    {
+      "id": "sent_2",
+      "description": "The cast shares a few lighthearted shout-outs\u2014Ashley\u2019s mother\u2019s birthday, Matt\u2019s Hearthstone voice work, and various gaming updates\u2014before Matt recaps the story so far."
+    },
+    {
+      "id": "sent_3",
+      "description": "The party has been sent to Kraghammer by Arcanist Allura Vysoren to investigate the disappearance of Lady Kima of Vord, a halfling paladin of Bahamut who vanished during a vision quest beneath the city."
+    },
+    {
+      "id": "sent_4",
+      "description": "Their search led them into the mines, where they encountered strange mutated creatures, goblin ruins, and a duergar war camp."
+    },
+    {
+      "id": "sent_5",
+      "description": "There, they discovered evidence of a mind flayer presence and used a clever illusion to devastate an advancing force."
+    },
+    {
+      "id": "sent_6",
+      "description": "During the chaos, Vax nearly fell to his death but was saved by Tiberius, and the party narrowly recovered their magic carpet."
+    },
+    {
+      "id": "sent_7",
+      "description": "Keyleth and Vex then took matters into their own hands, flying down into the chasm and finding a hidden, outcast mind flayer living behind a waterfall."
+    },
+    {
+      "id": "sent_8",
+      "description": "After a tense exchange, they struck an uneasy alliance with him."
+    },
+    {
+      "id": "sent_9",
+      "description": "That mind flayer is Clarota, and the scene resumes with the party following him into an abandoned goblin village to rest out of sight."
+    },
+    {
+      "id": "sent_10",
+      "description": "Clarota moves eerily, hovering rather than walking, and leads them into a tent where he can speak more privately."
+    },
+    {
+      "id": "sent_11",
+      "description": "As the group follows, Scanlan\u2019s humming nearly gives them away, prompting Vax to physically silence him while they investigate a suspicious light in the distance."
+    },
+    {
+      "id": "sent_12",
+      "description": "The source turns out to be Pike, finally rejoining the party after making her own way through the mines."
+    },
+    {
+      "id": "sent_13",
+      "description": "Pike\u2019s return is a joyful reunion."
+    },
+    {
+      "id": "sent_14",
+      "description": "She appears battered, armored, and exhausted, having fought her way down through the front of the mines after realizing the others had gone below without her."
+    },
+    {
+      "id": "sent_15",
+      "description": "She explains that she had a vision while on the tower and felt compelled to leave."
+    },
+    {
+      "id": "sent_16",
+      "description": "While investigating the abandoned campsite, she noticed a carved symbol of Bahamut on the stone wall."
+    },
+    {
+      "id": "sent_17",
+      "description": "When she touches it, Sarenrae\u2019s presence gives her a vision of Lady Kima herself carving the symbol there, confirming that Kima had indeed passed through this place."
+    },
+    {
+      "id": "sent_18",
+      "description": "The party is relieved to have a fresh clue, and Pike is quickly brought up to speed on the bizarre situation they\u2019ve stumbled into."
+    },
+    {
+      "id": "sent_19",
+      "description": "The others explain the war camp, the mind flayers, and the strange outcast they\u2019ve allied with."
+    },
+    {
+      "id": "sent_20",
+      "description": "Pike is introduced to Clarota, whose appearance is deeply unsettling: tall, gaunt, hooded, with bluish-purple skin and tentacles where a mouth should be."
+    },
+    {
+      "id": "sent_21",
+      "description": "Clarota communicates telepathically, asking whether Pike will also be an ally."
+    },
+    {
+      "id": "sent_22",
+      "description": "She agrees, and he permits her to stay."
+    },
+    {
+      "id": "sent_23",
+      "description": "Keyleth then pulls Pike aside for a quick explanation: Clarota is a mind flayer, but an exiled one, and he claims to want revenge against the forces that have taken over his people."
+    },
+    {
+      "id": "sent_24",
+      "description": "Clarota then reveals his history in full."
+    },
+    {
+      "id": "sent_25",
+      "description": "Seven years earlier, he discovered that he had been marked by the \u201cArcane,\u201d a curse or stigma that made him different from the rest of his kind."
+    },
+    {
+      "id": "sent_26",
+      "description": "His people, the illithids, cast him out from their hive mind and hunted him."
+    },
+    {
+      "id": "sent_27",
+      "description": "He survived by scavenging in the tunnels until he found a duergar stronghold and fed there for a time."
+    },
+    {
+      "id": "sent_28",
+      "description": "Eventually, a powerful entity named K\u2019varn seized control of the duergar and then infiltrated Clarota\u2019s own colony, taking over the Elder Brain\u2014the psychic center of the illithid hive mind."
+    },
+    {
+      "id": "sent_29",
+      "description": "Under K\u2019varn\u2019s influence, the duergar and mind flayers were merged into a terrifying army."
+    },
+    {
+      "id": "sent_30",
+      "description": "Clarota fled upward and built a crude metal headpiece to shield himself from the Elder Brain\u2019s psychic control."
+    },
+    {
+      "id": "sent_31",
+      "description": "He believes that if K\u2019varn can be defeated and the hive mind freed, his people may accept him back."
+    },
+    {
+      "id": "sent_32",
+      "description": "The party begins probing Clarota\u2019s nature and the mechanics of his people\u2019s collective consciousness."
+    },
+    {
+      "id": "sent_33",
+      "description": "He explains that the illithids think as individuals, but the hive mind connects them all, sharing knowledge, history, and direction."
+    },
+    {
+      "id": "sent_34",
+      "description": "Their faith lies not in magic but in the arts of the mind: understanding, manipulating, controlling, and devouring."
+    },
+    {
+      "id": "sent_35",
+      "description": "The group quickly realizes how dangerous such a network could be if left unchecked."
+    },
+    {
+      "id": "sent_36",
+      "description": "They ask about Clarota\u2019s headgear, hoping to replicate it, but he says it would take weeks to build another."
+    },
+    {
+      "id": "sent_37",
+      "description": "The party starts brainstorming alternatives\u2014jerry-rigged helmets, bronze pots, anything that might shield them from psychic intrusion."
+    },
+    {
+      "id": "sent_38",
+      "description": "As the conversation continues, Clarota confirms that his people have no interest in the surface world."
+    },
+    {
+      "id": "sent_39",
+      "description": "Their goal is to reclaim their city, Yug\u2019Voril, and continue their dominion below."
+    },
+    {
+      "id": "sent_40",
+      "description": "This opens the door to a possible bargain: if the party helps free the illithids from K\u2019varn\u2019s control, Clarota may grant them safe passage and assistance in return."
+    },
+    {
+      "id": "sent_41",
+      "description": "The group, especially Percy and Keyleth, begins to see the potential for an alliance."
+    },
+    {
+      "id": "sent_42",
+      "description": "Percy frames it as a mutual arrangement, asking for safe passage for themselves and for the friend they came to rescue."
+    },
+    {
+      "id": "sent_43",
+      "description": "Clarota responds to the promise of freeing his people, and the party\u2019s uneasy partnership with the mind flayer solidifies as they prepare to move deeper into the darkness together."
+    }
+  ],
+  "causal_links": [
+    {
+      "cause": "sent_0",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_37",
+      "strength": "direct"
+    }
+  ],
+  "reasons": {
+    "sent_0|sent_2": "The opening settles into introductions and announcements, which leads directly into the cast\u2019s shout-outs and Matt\u2019s recap.",
+    "sent_1|sent_13": "Ashley\u2019s return directly prompts the table\u2019s joyful reunion and welcome back.",
+    "sent_1|sent_14": "Her rejoining the game leads into the explanation that she had fought her way down through the mines to catch up.",
+    "sent_1|sent_15": "Her absence and return are explained by the vision that compelled her to leave the tower.",
+    "sent_1|sent_18": "Pike\u2019s return causes the party to be relieved and to bring her up to speed.",
+    "sent_1|sent_19": "Once Pike is back, the others explain the situation to her.",
+    "sent_1|sent_20": "Her rejoining the party leads to her being introduced to Clarota.",
+    "sent_1|sent_21": "Pike\u2019s introduction to Clarota prompts his telepathic question about whether she will be an ally.",
+    "sent_1|sent_22": "Her agreement directly leads Clarota to permit her to stay.",
+    "sent_1|sent_23": "After Pike meets Clarota, Keyleth explains who he is and why he is with them.",
+    "sent_1|sent_41": "Pike\u2019s return and acceptance into the group helps the party begin seeing the possibility of an alliance.",
+    "sent_1|sent_42": "With Pike present, Percy can frame the situation as a mutual arrangement including the friend they came to rescue.",
+    "sent_1|sent_43": "Pike\u2019s arrival and the resulting discussion help solidify the party\u2019s partnership with Clarota.",
+    "sent_3|sent_4": "Being sent to Kraghammer to investigate Kima\u2019s disappearance leads directly to the party searching the mines.",
+    "sent_3|sent_7": "The investigation/search in the mines leads Keyleth and Vex to fly down into the chasm and find Clarota.",
+    "sent_3|sent_12": "The ongoing search for Kima and the party\u2019s movement through the mines leads to Pike rejoining them there.",
+    "sent_3|sent_17": "Pike\u2019s investigation of the campsite and Bahamut symbol leads to the vision confirming Kima passed through.",
+    "sent_3|sent_18": "The fresh clue about Kima\u2019s passage leads the party to feel relieved and bring Pike up to speed.",
+    "sent_3|sent_42": "The mission to find Kima motivates Percy to frame the discussion as a mutual arrangement for safe passage and rescue.",
+    "sent_3|sent_43": "The bargain and Percy\u2019s request help solidify the alliance, leading the party to prepare to move deeper together.",
+    "sent_4|sent_5": "Encountering the duergar war camp leads directly to discovering mind flayer evidence and using the illusion against the advancing force.",
+    "sent_4|sent_6": "The chaos at the war camp results in Vax nearly falling and the party recovering the magic carpet.",
+    "sent_4|sent_7": "The events in the mines and war camp set up Keyleth and Vex flying down into the chasm to search further.",
+    "sent_4|sent_8": "Finding the hidden mind flayer leads to the tense exchange and uneasy alliance.",
+    "sent_4|sent_9": "The alliance with Clarota leads to the party following him into the abandoned goblin village.",
+    "sent_4|sent_10": "Following Clarota causes him to lead them into a tent for a more private conversation.",
+    "sent_4|sent_11": "As the group follows Clarota, Scanlan\u2019s humming nearly exposes them and Vax silences him.",
+    "sent_4|sent_12": "While investigating the suspicious light during this sequence, they discover it is Pike rejoining them.",
+    "sent_4|sent_13": "Pike\u2019s arrival directly produces the joyful reunion.",
+    "sent_4|sent_14": "Her having fought down through the mines explains why she appears battered and exhausted.",
+    "sent_4|sent_15": "Her vision on the tower is the reason she left and made her way down to the party.",
+    "sent_4|sent_16": "While investigating the campsite, she notices the Bahamut symbol on the wall.",
+    "sent_4|sent_17": "Touching the symbol triggers the vision confirming Kima passed through there.",
+    "sent_4|sent_18": "The fresh clue and Pike\u2019s return lead the party to bring her up to speed.",
+    "sent_4|sent_19": "Bringing Pike up to speed requires explaining the war camp, mind flayers, and Clarota.",
+    "sent_4|sent_20": "Explaining Clarota leads to Pike being introduced to him.",
+    "sent_4|sent_21": "Introducing Pike to Clarota leads him to ask whether she will be an ally.",
+    "sent_4|sent_22": "Pike agreeing causes Clarota to permit her to stay.",
+    "sent_4|sent_23": "After Pike meets Clarota, Keyleth explains who he is and his motives.",
+    "sent_4|sent_24": "That explanation leads into Clarota revealing his history in full.",
+    "sent_4|sent_25": "Clarota\u2019s full history includes the revelation that he was marked by the Arcane.",
+    "sent_4|sent_26": "Being marked by the Arcane caused his people to cast him out and hunt him.",
+    "sent_4|sent_27": "After being hunted, he survives by scavenging in the tunnels and feeding at a duergar stronghold.",
+    "sent_4|sent_28": "His survival and later circumstances lead into K\u2019varn seizing control of the duergar and his colony.",
+    "sent_4|sent_29": "K\u2019varn taking over the Elder Brain results in the duergar and mind flayers being merged into an army.",
+    "sent_4|sent_30": "K\u2019varn\u2019s psychic control forces Clarota to flee upward and build a headpiece to resist it.",
+    "sent_4|sent_31": "Clarota\u2019s history and exile lead him to believe defeating K\u2019varn could win him acceptance back.",
+    "sent_4|sent_32": "Clarota\u2019s revelations prompt the party to probe his nature and hive mind.",
+    "sent_4|sent_33": "The probing leads to Clarota explaining how the illithid hive mind works.",
+    "sent_4|sent_34": "The discussion of illithid nature leads him to describe their mind-based faith and methods.",
+    "sent_4|sent_35": "Learning about the hive mind causes the group to realize how dangerous it is.",
+    "sent_4|sent_36": "Realizing the danger leads them to ask about his headgear so they can replicate it.",
+    "sent_4|sent_37": "Learning replication would take weeks leads the party to brainstorm alternatives.",
+    "sent_4|sent_38": "As the conversation continues, Clarota confirms his people have no interest in the surface world.",
+    "sent_4|sent_39": "That confirmation leads to the explanation that their goal is to reclaim Yug\u2019Voril and dominate below.",
+    "sent_4|sent_40": "Clarota\u2019s goals and the party\u2019s needs open the possibility of a bargain for safe passage and assistance.",
+    "sent_4|sent_41": "The possible bargain leads the group to see the potential for an alliance.",
+    "sent_4|sent_42": "Seeing the alliance potential leads Percy to frame it as a mutual arrangement.",
+    "sent_4|sent_43": "Percy\u2019s proposal and the promise to free his people lead Clarota to solidify the uneasy partnership.",
+    "sent_5|sent_6": "The devastating illusion triggers the chaos that nearly causes Vax to fall and leads to the party recovering the carpet.",
+    "sent_5|sent_7": "After the battle and discovery of mind flayer evidence, Keyleth and Vex decide to investigate further and find Clarota.",
+    "sent_5|sent_8": "Finding the hidden mind flayer and confronting him directly leads to the uneasy alliance.",
+    "sent_5|sent_9": "The alliance with the mind flayer results in the party following him to a hidden resting place.",
+    "sent_5|sent_10": "Once they follow Clarota, he leads them into a tent to speak privately.",
+    "sent_5|sent_11": "While following after the battle, the group\u2019s movement and caution set up the moment where Scanlan nearly gives them away.",
+    "sent_5|sent_19": "The discovery of mind flayer presence is part of what the others later explain to Pike.",
+    "sent_5|sent_20": "The mind flayer evidence leads to Pike being introduced to Clarota.",
+    "sent_5|sent_23": "The encounter with the mind flayer prompts Keyleth to explain who Clarota is and why he matters.",
+    "sent_5|sent_24": "Once the party is discussing the mind flayer, Clarota begins revealing his history in full.",
+    "sent_5|sent_32": "Discovering mind flayer activity leads the party to probe Clarota\u2019s nature and how his people\u2019s hive mind works.",
+    "sent_5|sent_35": "Learning about the mind flayer presence and hive mind causes the group to realize how dangerous it is.",
+    "sent_5|sent_36": "Their concern about psychic danger leads them to ask about Clarota\u2019s headgear.",
+    "sent_5|sent_37": "Because Clarota\u2019s headgear is hard to replicate, the party starts brainstorming other protective options.",
+    "sent_5|sent_40": "Clarota\u2019s explanation of his people and the mind flayer threat opens the possibility of a bargain with the party.",
+    "sent_5|sent_41": "The bargain and Clarota\u2019s revelations make the group begin to see the potential for an alliance.",
+    "sent_5|sent_43": "The alliance discussion and bargain ultimately solidify the party\u2019s partnership with Clarota.",
+    "sent_2|sent_3": "Matt\u2019s recap of the story so far naturally leads into the mission setup in Kraghammer.",
+    "sent_2|sent_4": "The recap of the party\u2019s mission leads into the details of their search through the mines.",
+    "sent_2|sent_5": "Describing their search in the mines leads to the discovery of the mind flayer presence and the battle.",
+    "sent_2|sent_6": "The chaotic fight described in the recap leads to Vax nearly falling and the party recovering the carpet.",
+    "sent_2|sent_7": "The recap of the earlier mine events leads into Keyleth and Vex\u2019s descent to find the hidden mind flayer.",
+    "sent_2|sent_8": "Finding the hidden mind flayer and exchanging words leads to the uneasy alliance.",
+    "sent_2|sent_9": "The alliance with the mind flayer leads to the party following him to a hidden resting place.",
+    "sent_2|sent_10": "Following Clarota into the village leads to him guiding them into a tent for privacy.",
+    "sent_2|sent_11": "Once inside and following Clarota, Scanlan\u2019s humming nearly exposes them, prompting Vax to silence him.",
+    "sent_2|sent_12": "The suspicious light they investigate turns out to be Pike rejoining the party.",
+    "sent_2|sent_13": "Pike\u2019s arrival directly causes the joyful reunion.",
+    "sent_2|sent_14": "Pike\u2019s return prompts the explanation of how she fought her way down through the mines.",
+    "sent_2|sent_15": "Her account of being separated from the party leads to her explaining the vision that compelled her to leave.",
+    "sent_2|sent_16": "Her explanation leads into what she noticed while investigating the campsite.",
+    "sent_2|sent_17": "Touching the Bahamut symbol leads to the vision confirming Kima passed through.",
+    "sent_2|sent_18": "The new clue and Pike\u2019s return lead the party to feel relieved and brief her on the situation.",
+    "sent_2|sent_19": "Bringing Pike up to speed leads to the explanation of the war camp, mind flayers, and Clarota.",
+    "sent_2|sent_20": "Explaining Clarota leads to Pike being introduced to him.",
+    "sent_2|sent_21": "Pike\u2019s introduction to Clarota leads him to ask whether she will be an ally.",
+    "sent_2|sent_22": "Clarota\u2019s question leads Pike to agree, allowing her to stay.",
+    "sent_2|sent_23": "After Pike agrees to stay, Keyleth explains Clarota\u2019s identity and motives.",
+    "sent_2|sent_24": "That explanation leads into Clarota revealing his full history.",
+    "sent_2|sent_25": "Clarota\u2019s history begins with the revelation that he was marked by the Arcane.",
+    "sent_2|sent_26": "Being marked by the Arcane leads to his people casting him out and hunting him.",
+    "sent_2|sent_27": "Being hunted leads to his survival in the tunnels and eventual feeding at a duergar stronghold.",
+    "sent_2|sent_28": "His time surviving underground leads into K\u2019varn seizing control of the duergar and his colony.",
+    "sent_2|sent_29": "K\u2019varn taking over the Elder Brain leads to the duergar and mind flayers being merged into an army.",
+    "sent_2|sent_30": "K\u2019varn\u2019s psychic control leads Clarota to flee upward and build a headpiece for protection.",
+    "sent_2|sent_31": "Clarota\u2019s situation and goals lead him to believe defeating K\u2019varn could win him acceptance back.",
+    "sent_2|sent_32": "Clarota\u2019s revelations prompt the party to probe his nature and hive mind.",
+    "sent_2|sent_33": "Their probing leads Clarota to explain how the illithid hive mind works.",
+    "sent_2|sent_34": "The explanation of illithid consciousness leads into his description of their mental arts and faith.",
+    "sent_2|sent_35": "Learning about the hive mind leads the group to realize how dangerous it is.",
+    "sent_2|sent_36": "Recognizing the danger leads them to ask about replicating Clarota\u2019s headgear.",
+    "sent_2|sent_37": "Learning the headgear cannot be quickly replicated leads the party to brainstorm alternatives.",
+    "sent_2|sent_38": "The ongoing conversation leads Clarota to clarify that his people have no interest in the surface world.",
+    "sent_2|sent_39": "His lack of interest in the surface leads to the statement that their goal is reclaiming Yug\u2019Voril.",
+    "sent_2|sent_40": "Clarota\u2019s stated goals open the possibility of a bargain for safe passage and assistance.",
+    "sent_2|sent_41": "The possible bargain leads the group to see the potential for an alliance.",
+    "sent_2|sent_42": "Seeing the alliance potential leads Percy to frame the arrangement as mutual and ask for safe passage.",
+    "sent_2|sent_43": "Percy\u2019s proposal and the promise to free his people lead Clarota to respond and solidify the partnership.",
+    "sent_9|sent_10": "Following Clarota into the abandoned goblin village directly leads to him guiding the party into a tent for privacy.",
+    "sent_9|sent_11": "Because the party is following Clarota through the village, Scanlan\u2019s humming nearly exposes them during that movement.",
+    "sent_9|sent_18": "Arriving at the hidden village and meeting Pike there leads to the party being relieved and bringing her up to speed.",
+    "sent_9|sent_19": "Pike\u2019s arrival and the ongoing regrouping prompt the others to explain their recent discoveries.",
+    "sent_9|sent_20": "Since the party is now with Clarota, Pike is introduced to him.",
+    "sent_9|sent_21": "Introducing Pike to Clarota leads him to ask whether she will be an ally.",
+    "sent_9|sent_22": "Clarota\u2019s question about alliance leads Pike to agree, and he allows her to stay.",
+    "sent_9|sent_23": "Once Pike is accepted, Keyleth explains who Clarota is and why he is with them.",
+    "sent_9|sent_32": "Being with Clarota in private leads the party to start probing his nature and how his hive mind works.",
+    "sent_9|sent_40": "Clarota leading them into hiding and speaking privately sets up the possibility of bargaining for safe passage and assistance.",
+    "sent_9|sent_41": "The emerging bargain and Clarota\u2019s explanation of his situation lead the group to see alliance potential.",
+    "sent_9|sent_42": "Seeing the alliance potential leads Percy to frame the arrangement as mutual and ask for safe passage.",
+    "sent_9|sent_43": "Percy\u2019s mutual-arrangement proposal and Clarota\u2019s interest in freeing his people lead to the partnership solidifying.",
+    "sent_6|sent_7": "Vax nearly falling and the chaos around the fight set up the party's next move, which leads into Keyleth and Vex flying down to investigate the chasm.",
+    "sent_6|sent_8": "The rescue and recovery from the chaos directly precede the tense encounter that results in an uneasy alliance with the mind flayer.",
+    "sent_6|sent_9": "Recovering the magic carpet enables the party to continue traveling with Clarota, leading to them following him into the goblin village.",
+    "sent_6|sent_11": "The party's precarious movement after the chaos leads to Scanlan nearly giving them away while they follow Clarota.",
+    "sent_6|sent_12": "The suspicious light they investigate turns out to be Pike rejoining the party.",
+    "sent_6|sent_13": "Pike's arrival naturally causes the joyful reunion.",
+    "sent_6|sent_14": "Her reappearance is explained by her having fought her way through the mines to catch up after the earlier separation.",
+    "sent_6|sent_18": "Pike's return and the clue she brings relieve the party and prompt them to bring her up to speed.",
+    "sent_6|sent_19": "Bringing Pike up to speed requires the others to explain the war camp, mind flayers, and Clarota.",
+    "sent_6|sent_20": "Once the others explain Clarota, Pike is introduced to him.",
+    "sent_6|sent_21": "Introducing Pike to Clarota leads him to ask whether she will also be an ally.",
+    "sent_6|sent_22": "Clarota's request for allegiance leads Pike to agree, allowing her to stay.",
+    "sent_6|sent_23": "After Pike agrees to stay, Keyleth explains Clarota's identity and motives to her.",
+    "sent_6|sent_24": "The explanation of Clarota's background leads into him revealing his history in full.",
+    "sent_6|sent_25": "Clarota's full history begins with the revelation that he was marked by the Arcane.",
+    "sent_6|sent_26": "Being marked by the Arcane caused his people to cast him out and hunt him.",
+    "sent_6|sent_27": "After being hunted, he survived by scavenging in the tunnels and feeding at a duergar stronghold.",
+    "sent_6|sent_28": "His survival in the tunnels leads to the later event where K'varn takes over the duergar and Clarota's colony.",
+    "sent_6|sent_29": "K'varn's takeover directly results in the duergar and mind flayers being merged into an army.",
+    "sent_6|sent_30": "K'varn's psychic control forces Clarota to flee upward and build a headpiece for protection.",
+    "sent_6|sent_31": "Clarota's escape and resentment lead him to believe defeating K'varn could win him acceptance back.",
+    "sent_6|sent_32": "Clarota's revelations prompt the party to probe his nature and how his hive mind works.",
+    "sent_6|sent_33": "The probing questions lead Clarota to explain the illithid hive mind.",
+    "sent_6|sent_34": "His explanation of the hive mind leads him to describe their mental arts and methods.",
+    "sent_6|sent_35": "Learning how the hive mind works causes the group to realize how dangerous it is.",
+    "sent_6|sent_36": "Their concern about psychic danger leads them to ask about his headgear.",
+    "sent_6|sent_37": "Learning the headgear is hard to replicate causes the party to brainstorm alternatives.",
+    "sent_6|sent_38": "The ongoing conversation leads Clarota to confirm his people have no interest in the surface world.",
+    "sent_6|sent_39": "His statement about their lack of interest in the surface leads to the clarification that their goal is to reclaim Yug'Voril and dominate below.",
+    "sent_6|sent_40": "Clarota's goals and the party's needs create the opening for a bargain of safe passage in exchange for helping free the illithids.",
+    "sent_6|sent_41": "The possibility of that bargain makes Percy and Keyleth see the potential for an alliance.",
+    "sent_6|sent_42": "Seeing the alliance potential leads Percy to frame the arrangement as mutual and ask for safe passage.",
+    "sent_6|sent_43": "Percy's proposal and the promise to free his people lead Clarota to solidify the uneasy partnership.",
+    "sent_11|sent_12": "Scanlan\u2019s humming nearly exposes the group, and the distraction leads them to investigate the suspicious light, which turns out to be Pike.",
+    "sent_11|sent_13": "The suspicious light is Pike\u2019s arrival, so the investigation prompted by Scanlan\u2019s noise leads directly to her joyful reunion with the party.",
+    "sent_11|sent_18": "Pike\u2019s arrival and reunion cause the party to be relieved and to bring her up to speed on their situation.",
+    "sent_11|sent_19": "Once Pike rejoins them, the others explain the war camp, mind flayers, and Clarota to her.",
+    "sent_11|sent_20": "The explanation to Pike leads into her being introduced to Clarota.",
+    "sent_11|sent_21": "After Pike is introduced to Clarota, he telepathically asks whether she will be an ally.",
+    "sent_11|sent_22": "Clarota\u2019s question prompts Pike to agree, and he then permits her to stay.",
+    "sent_11|sent_23": "Pike\u2019s introduction and agreement to ally lead Keyleth to pull her aside and explain Clarota\u2019s true nature.",
+    "sent_11|sent_32": "The group\u2019s interaction with Clarota and Pike\u2019s arrival lead them to start probing Clarota\u2019s nature and his people\u2019s collective consciousness.",
+    "sent_11|sent_33": "Their probing directly causes Clarota to explain how the illithid hive mind works.",
+    "sent_11|sent_35": "Clarota\u2019s explanation of the hive mind leads the group to realize how dangerous such a network could be.",
+    "sent_11|sent_36": "Their concern about psychic danger leads them to ask about Clarota\u2019s headgear.",
+    "sent_11|sent_37": "Learning the headgear is hard to replicate causes the party to brainstorm alternative ways to shield themselves.",
+    "sent_11|sent_40": "Clarota\u2019s statements about his people\u2019s goals and the party\u2019s discussion of K\u2019varn create the possibility of a bargain for safe passage and assistance.",
+    "sent_11|sent_41": "The emerging bargain makes the group begin to see the potential for an alliance.",
+    "sent_11|sent_42": "Seeing the alliance potential leads Percy to frame the arrangement as mutual and ask for safe passage for their rescue target.",
+    "sent_11|sent_43": "Percy\u2019s mutual-arrangement proposal and the promise to free Clarota\u2019s people help solidify the uneasy partnership.",
+    "sent_13|sent_18": "Pike\u2019s joyful return leads directly to the party being relieved and bringing her up to speed.",
+    "sent_13|sent_19": "Her reunion prompts the others to explain the war camp, mind flayers, and Clarota to her.",
+    "sent_13|sent_20": "After Pike rejoins, she is introduced to Clarota.",
+    "sent_13|sent_21": "The reunion and introduction lead Clarota to ask Pike if she will be an ally.",
+    "sent_13|sent_22": "Pike\u2019s agreement follows from Clarota\u2019s request and allows him to let her stay.",
+    "sent_13|sent_23": "Once Pike joins the group, Keyleth pulls her aside to explain Clarota.",
+    "sent_12|sent_13": "Pike rejoining the party directly leads to the joyful reunion.",
+    "sent_12|sent_14": "Her return is explained by her having fought her way down through the mines to catch up with the group.",
+    "sent_12|sent_15": "Her earlier vision is the reason she left the tower and came looking for the party.",
+    "sent_12|sent_18": "Pike\u2019s arrival prompts the party to bring her up to speed on what has happened.",
+    "sent_12|sent_19": "Once Pike rejoins, the others explain the war camp, mind flayers, and Clarota to her.",
+    "sent_12|sent_20": "After Pike arrives, she is introduced to Clarota.",
+    "sent_12|sent_21": "Pike\u2019s introduction to Clarota leads him to ask whether she will be an ally.",
+    "sent_12|sent_22": "Her agreement directly results in Clarota permitting her to stay.",
+    "sent_7|sent_8": "Finding Clarota leads directly to the tense exchange and the party striking an uneasy alliance with him.",
+    "sent_7|sent_9": "Discovering the hidden mind flayer is what allows the scene to resume with the party following Clarota.",
+    "sent_7|sent_10": "After finding Clarota, he leads them into a tent to speak more privately.",
+    "sent_7|sent_11": "Following Clarota into the village sets up the moment where Scanlan\u2019s humming nearly gives them away.",
+    "sent_10|sent_11": "Clarota leading the group into the tent puts them in motion, which is why Scanlan\u2019s humming nearly gives them away as they follow.",
+    "sent_10|sent_12": "The suspicious light they investigate while following Clarota turns out to be Pike.",
+    "sent_10|sent_13": "Finding Pike as the source of the light directly leads to the joyful reunion.",
+    "sent_10|sent_20": "Clarota leading them into the tent sets up Pike being introduced to him.",
+    "sent_10|sent_21": "Once Pike is introduced to Clarota, he asks whether she will also be an ally.",
+    "sent_10|sent_22": "Clarota\u2019s question prompts Pike\u2019s agreement, after which he permits her to stay.",
+    "sent_10|sent_23": "After Pike agrees to stay, Keyleth pulls her aside to explain who Clarota is.",
+    "sent_10|sent_24": "The private introduction and explanation lead into Clarota revealing his history in full.",
+    "sent_10|sent_32": "Being led into the tent for private conversation leads the party to start probing Clarota\u2019s nature.",
+    "sent_10|sent_33": "Their probing of Clarota\u2019s nature leads him to explain how the illithid hive mind works.",
+    "sent_10|sent_35": "Clarota\u2019s explanation of the hive mind leads the group to realize how dangerous it could be.",
+    "sent_10|sent_36": "Their concern about psychic danger leads them to ask about Clarota\u2019s headgear.",
+    "sent_10|sent_37": "Learning the headgear is hard to replicate leads the party to brainstorm other protective alternatives.",
+    "sent_10|sent_40": "Clarota\u2019s confirmation of his people\u2019s goals opens the possibility of a bargain for safe passage and assistance.",
+    "sent_10|sent_41": "The possible bargain leads the group, especially Percy and Keyleth, to see alliance potential.",
+    "sent_10|sent_42": "Seeing the alliance potential leads Percy to frame the arrangement as mutual and ask for safe passage.",
+    "sent_10|sent_43": "Percy\u2019s proposal and the promise of freeing his people lead Clarota to accept the partnership and move onward with the party.",
+    "sent_16|sent_17": "Noticing the Bahamut symbol leads Pike to touch it, which triggers the vision confirming Kima passed through.",
+    "sent_16|sent_18": "The clue from the symbol and vision relieves the party and prompts them to bring Pike up to speed.",
+    "sent_16|sent_19": "Pike being brought up to speed leads the others to explain the war camp, mind flayers, and Clarota.",
+    "sent_16|sent_20": "The explanation of the situation leads to Pike being introduced to Clarota.",
+    "sent_21|sent_22": "Clarota\u2019s telepathic question prompts Pike\u2019s agreement, which leads him to permit her to stay.",
+    "sent_15|sent_16": "Her vision and compulsion to leave led her to investigate the campsite, where she noticed the Bahamut symbol.",
+    "sent_15|sent_17": "Because she was compelled to leave and investigate, touching the symbol triggered the vision confirming Kima had passed through.",
+    "sent_15|sent_18": "Her explanation of the vision and departure gives the party a fresh clue and prompts them to bring Pike up to speed.",
+    "sent_15|sent_19": "Pike\u2019s explanation of why she left leads into the others filling her in on the war camp, mind flayers, and Clarota.",
+    "sent_8|sent_9": "Striking an uneasy alliance with Clarota directly leads to the party following him to rest out of sight.",
+    "sent_8|sent_10": "The alliance enables Clarota to lead the group more privately into the tent.",
+    "sent_8|sent_11": "Following Clarota after the alliance puts the group in the situation where Scanlan nearly gives them away.",
+    "sent_8|sent_23": "The uneasy alliance prompts Keyleth to explain Clarota\u2019s true nature and motives to Pike.",
+    "sent_8|sent_32": "Once allied with Clarota, the party begins questioning him about his nature and hive mind.",
+    "sent_8|sent_40": "The alliance opens the possibility of a bargain with Clarota for mutual benefit.",
+    "sent_8|sent_41": "The tentative alliance causes the group to start seeing the potential for a broader partnership.",
+    "sent_8|sent_43": "The uneasy alliance is what solidifies into the deeper partnership as they prepare to continue together.",
+    "sent_14|sent_18": "Pike\u2019s difficult journey and arrival lead directly to the party being relieved and bringing her up to speed.",
+    "sent_14|sent_19": "Her return prompts the others to explain the war camp, mind flayers, and Clarota.",
+    "sent_14|sent_20": "Once Pike rejoins, she is introduced to Clarota.",
+    "sent_14|sent_21": "Pike\u2019s introduction to Clarota leads him to ask if she will be an ally.",
+    "sent_14|sent_22": "Her agreeing to ally with him causes Clarota to permit her to stay.",
+    "sent_14|sent_23": "After Pike meets Clarota, Keyleth pulls her aside to explain who he is.",
+    "sent_14|sent_24": "The explanation about Clarota sets up his fuller backstory being revealed.",
+    "sent_18|sent_19": "Pike being brought up to speed directly leads to the others explaining the war camp, mind flayers, and Clarota.",
+    "sent_18|sent_20": "Once Pike is briefed, she is introduced to Clarota.",
+    "sent_18|sent_21": "Introducing Pike to Clarota leads him to ask whether she will be an ally.",
+    "sent_18|sent_22": "Pike\u2019s agreement follows from Clarota asking if she will be an ally.",
+    "sent_18|sent_23": "After Pike agrees to stay, Keyleth explains who Clarota is and why he is exiled.",
+    "sent_18|sent_24": "That explanation leads into Clarota revealing his full history.",
+    "sent_18|sent_32": "Being brought up to speed on the situation prompts the party to start probing Clarota\u2019s nature and hive mind.",
+    "sent_18|sent_41": "Learning the details of Clarota and the situation makes the group begin to see the potential for an alliance.",
+    "sent_18|sent_42": "The new understanding of the situation leads Percy to frame the relationship as a mutual arrangement.",
+    "sent_18|sent_43": "Percy\u2019s proposal and the broader discussion of alliance culminate in Clarota responding and the partnership solidifying.",
+    "sent_19|sent_20": "Explaining the war camp and allied mind flayer leads directly into Pike being introduced to Clarota.",
+    "sent_19|sent_21": "Once Clarota is introduced, he asks Pike whether she will also be an ally.",
+    "sent_19|sent_22": "Clarota\u2019s question prompts Pike to agree, and he then permits her to stay.",
+    "sent_19|sent_23": "After the introduction and agreement, Keyleth explains to Pike who Clarota is and why he is with them.",
+    "sent_19|sent_24": "The explanation about Clarota leads into him revealing his history in full.",
+    "sent_19|sent_32": "The discussion of the allied mind flayer naturally prompts the party to probe Clarota\u2019s nature and his people\u2019s collective consciousness.",
+    "sent_19|sent_35": "Learning about the mind flayers\u2019 hive mind and methods leads the group to realize how dangerous the network is.",
+    "sent_19|sent_36": "Their concern about psychic danger leads them to ask about Clarota\u2019s headgear.",
+    "sent_19|sent_37": "When they learn the headgear cannot be easily replicated, the party starts brainstorming alternatives.",
+    "sent_19|sent_40": "Clarota\u2019s explanation of his people\u2019s goals and the party\u2019s discussion of K\u2019varn open the possibility of a bargain for safe passage and assistance.",
+    "sent_19|sent_41": "The possible bargain makes the group begin to see the potential for an alliance.",
+    "sent_19|sent_42": "Seeing the alliance potential leads Percy to frame the arrangement as mutual and ask for safe passage.",
+    "sent_19|sent_43": "Percy\u2019s proposal and the promise to free Clarota\u2019s people lead Clarota to respond positively and the partnership to solidify.",
+    "sent_20|sent_21": "Introducing Clarota to Pike leads him to ask whether she will also be an ally.",
+    "sent_20|sent_22": "Pike being introduced and asked for allegiance leads to her agreeing, which lets Clarota permit her to stay.",
+    "sent_20|sent_23": "After Pike meets Clarota, Keyleth explains who he is and why he is with them.",
+    "sent_20|sent_24": "The introduction prompts Clarota to begin revealing his history in full.",
+    "sent_20|sent_32": "Seeing Clarota\u2019s unsettling appearance leads the party to probe his nature and how his people work.",
+    "sent_20|sent_35": "Learning what Clarota looks like and what he is causes the group to realize how dangerous his network could be.",
+    "sent_20|sent_36": "Their concern about Clarota leads them to ask about his headgear.",
+    "sent_20|sent_37": "When they learn the headgear is hard to replicate, the party starts brainstorming alternatives.",
+    "sent_17|sent_18": "Kima\u2019s vision confirms she passed through, giving the party a fresh clue and prompting them to brief Pike on the situation.",
+    "sent_17|sent_19": "The new clue leads the others to explain the war camp, mind flayers, and Clarota to Pike.",
+    "sent_17|sent_20": "Pike being brought up to speed leads directly to her introduction to Clarota.",
+    "sent_17|sent_21": "Once Pike meets Clarota, he asks whether she will also be an ally.",
+    "sent_17|sent_22": "Clarota\u2019s question prompts Pike to agree, and he allows her to stay.",
+    "sent_17|sent_23": "After Pike agrees to ally with Clarota, Keyleth explains who Clarota is and why he is exiled.",
+    "sent_17|sent_24": "That explanation leads into Clarota revealing his full history.",
+    "sent_17|sent_31": "Clarota\u2019s history and situation explain why he hopes defeating K\u2019varn will earn him acceptance back from his people.",
+    "sent_17|sent_32": "Clarota\u2019s revelation about the hive mind and his background prompts the party to probe further into his nature.",
+    "sent_17|sent_33": "The probing leads Clarota to explain how the illithid hive mind works.",
+    "sent_17|sent_35": "His explanation of the hive mind\u2019s abilities causes the group to realize how dangerous it could be.",
+    "sent_17|sent_36": "Realizing the danger leads them to ask about his headgear and whether they can replicate it.",
+    "sent_17|sent_37": "Clarota saying it would take weeks to make another headpiece causes the party to brainstorm alternatives.",
+    "sent_17|sent_40": "Clarota\u2019s confirmation of his people\u2019s goals opens the possibility of a bargain for safe passage and assistance.",
+    "sent_17|sent_41": "The possible bargain makes Percy and Keyleth start seeing the potential for an alliance.",
+    "sent_17|sent_42": "Seeing the alliance potential leads Percy to frame the arrangement as mutual and ask for safe passage and help rescuing their friend.",
+    "sent_17|sent_43": "Percy\u2019s mutual-arrangement proposal and Clarota\u2019s interest in freeing his people solidify the partnership.",
+    "sent_24|sent_25": "Revealing his history naturally follows from Clarota revealing it in full.",
+    "sent_24|sent_26": "His history includes being cast out by his people after being marked by the Arcane.",
+    "sent_24|sent_27": "After being hunted, he survived by scavenging in the tunnels.",
+    "sent_24|sent_28": "His backstory continues with K'varn taking over the duergar and his colony.",
+    "sent_24|sent_29": "K'varn's takeover leads directly to the duergar and mind flayers being merged into an army.",
+    "sent_24|sent_30": "Because of the Elder Brain's control, Clarota fled upward and made a headpiece to resist it.",
+    "sent_24|sent_31": "His backstory and exile explain why he hopes defeating K'varn will earn him acceptance back.",
+    "sent_23|sent_24": "Keyleth\u2019s explanation to Pike about Clarota being an exiled mind flayer leads directly into Clarota revealing his full history.",
+    "sent_23|sent_25": "Clarota\u2019s decision to explain himself in full causes the details of his past to be recounted.",
+    "sent_23|sent_26": "His revelation about being marked by the Arcane leads to the explanation that his people cast him out and hunted him.",
+    "sent_23|sent_27": "Being cast out and hunted leads to the account of how he survived in the tunnels.",
+    "sent_23|sent_28": "His survival story leads into the later event where K\u2019varn takes over the duergar and Clarota\u2019s colony.",
+    "sent_23|sent_29": "K\u2019varn\u2019s takeover of the Elder Brain leads to the merging of duergar and mind flayers into an army.",
+    "sent_23|sent_30": "The Elder Brain\u2019s psychic control causes Clarota to flee upward and build a headpiece to shield himself.",
+    "sent_23|sent_31": "Clarota\u2019s history and exile lead to his belief that defeating K\u2019varn could win him acceptance back.",
+    "sent_23|sent_32": "Clarota\u2019s revelation prompts the party to start probing his nature and hive-mind mechanics.",
+    "sent_23|sent_33": "The probing question leads Clarota to explain how the illithid hive mind works.",
+    "sent_23|sent_34": "The discussion of illithid consciousness leads him to describe their mental powers and beliefs.",
+    "sent_23|sent_35": "Learning how the hive mind works leads the group to realize how dangerous it would be if unchecked.",
+    "sent_23|sent_36": "Their concern about psychic danger leads them to ask about his headgear and whether they can replicate it.",
+    "sent_23|sent_37": "His answer that another headpiece would take weeks leads the party to brainstorm improvised alternatives.",
+    "sent_23|sent_38": "As the conversation continues, Clarota\u2019s explanation leads to his confirmation that his people have no interest in the surface world.",
+    "sent_23|sent_39": "His statement about no interest in the surface world leads to the clarification that their goal is to reclaim Yug\u2019Voril and dominate below.",
+    "sent_23|sent_40": "Clarota\u2019s goals and the party\u2019s discussion of K\u2019varn open the possibility of a bargain for safe passage and assistance.",
+    "sent_23|sent_41": "The possibility of a bargain leads the group to see the potential for an alliance.",
+    "sent_23|sent_42": "Seeing alliance potential leads Percy to frame the arrangement as mutual and ask for safe passage.",
+    "sent_23|sent_43": "Percy\u2019s mutual-arrangement pitch and Clarota\u2019s response to freeing his people lead to the partnership solidifying.",
+    "sent_28|sent_29": "K\u2019varn taking over the Elder Brain directly leads to the duergar and mind flayers being merged into one army.",
+    "sent_28|sent_30": "Because K\u2019varn seized control of the hive mind, Clarota fled upward and built a headpiece to resist that psychic control.",
+    "sent_28|sent_31": "K\u2019varn\u2019s takeover sets up Clarota\u2019s hope that defeating him and freeing the hive mind will let his people accept him back.",
+    "sent_28|sent_35": "Learning that K\u2019varn controls the Elder Brain and the hive mind makes the party realize how dangerous that network is.",
+    "sent_28|sent_40": "K\u2019varn\u2019s control creates the possibility of a bargain to help free the illithids in exchange for safe passage and aid.",
+    "sent_28|sent_41": "The revelation about K\u2019varn and the hive mind makes the group begin to see the potential for an alliance.",
+    "sent_28|sent_43": "The prospect of freeing Clarota\u2019s people from K\u2019varn\u2019s control helps solidify the party\u2019s uneasy partnership.",
+    "sent_26|sent_27": "Being cast out and hunted forced Clarota to survive on his own in the tunnels.",
+    "sent_26|sent_30": "Because his people hunted him and he needed protection from their psychic control, he fled upward and built the headpiece.",
+    "sent_26|sent_31": "His exile and rejection motivate his hope that defeating K'varn and freeing the hive mind will earn him acceptance back.",
+    "sent_26|sent_35": "Learning that the illithids were cast out and hunted helps the party see how threatening and hostile this hive mind can be.",
+    "sent_25|sent_26": "Being marked by the Arcane leads directly to his people casting him out and hunting him.",
+    "sent_25|sent_27": "After being cast out, he survives by scavenging in the tunnels and feeding at a duergar stronghold.",
+    "sent_25|sent_28": "His survival and exile set up the later events where K\u2019varn takes over the duergar and Clarota\u2019s colony.",
+    "sent_25|sent_30": "The psychic stigma and danger from his people/Elder Brain lead him to flee upward and build a headpiece for protection.",
+    "sent_25|sent_31": "Being marked and rejected motivates his hope that defeating K\u2019varn will earn him acceptance back.",
+    "sent_30|sent_31": "Fleeing upward and building the headpiece is what lets Clarota resist the Elder Brain long enough to survive and hope his people may accept him back if K\u2019varn is defeated.",
+    "sent_30|sent_36": "Because Clarota built a protective headpiece, the party asks about it and whether they can replicate it.",
+    "sent_30|sent_37": "Clarota\u2019s headpiece prompts the party to brainstorm makeshift alternatives for psychic protection.",
+    "sent_27|sent_28": "Surviving in the tunnels led Clarota to later encounter the duergar stronghold and the larger chain of events involving K\u2019varn.",
+    "sent_27|sent_30": "After feeding at the duergar stronghold, Clarota eventually fled upward and made the headpiece to protect himself from psychic control.",
+    "sent_27|sent_31": "His survival and later experiences set up his belief that defeating K\u2019varn could free his people and earn him acceptance.",
+    "sent_32|sent_33": "Probing Clarota\u2019s nature leads directly to his explanation of how the illithid hive mind works.",
+    "sent_32|sent_34": "The discussion of his people\u2019s consciousness continues into Clarota describing their mental powers and beliefs.",
+    "sent_32|sent_35": "Learning about the hive mind\u2019s structure causes the party to realize how dangerous it could be.",
+    "sent_32|sent_36": "Their questions about Clarota\u2019s nature lead them to ask about his headgear as a possible defense.",
+    "sent_32|sent_37": "Hearing that the headgear is hard to replicate prompts the party to brainstorm other protective alternatives.",
+    "sent_22|sent_23": "Pike agreeing to stay leads Keyleth to explain who Clarota is and why he can be trusted enough to talk to.",
+    "sent_22|sent_24": "Once Pike is accepted, Clarota is able to reveal his backstory to the party.",
+    "sent_22|sent_32": "Pike\u2019s acceptance and Clarota\u2019s introduction prompt the party to start probing his nature and how his people work.",
+    "sent_22|sent_40": "The discussion of Clarota\u2019s history and goals opens the possibility of a bargain for safe passage and help.",
+    "sent_22|sent_41": "That possible bargain makes the group begin to see an alliance as worthwhile.",
+    "sent_22|sent_42": "Seeing the alliance potential leads Percy to frame the arrangement as mutual and ask for safe passage.",
+    "sent_22|sent_43": "Percy\u2019s proposal and Clarota\u2019s interest in freeing his people lead to the partnership solidifying.",
+    "sent_29|sent_40": "K\u2019varn\u2019s takeover of the duergar and illithid hive mind creates the conflict that makes freeing the illithids a possible bargain for the party.",
+    "sent_29|sent_41": "The merged army under K\u2019varn makes Clarota\u2019s offer of alliance strategically appealing, leading the group to consider partnering with him.",
+    "sent_29|sent_43": "The existence of K\u2019varn\u2019s controlled army motivates the party\u2019s deal with Clarota, which solidifies their uneasy partnership.",
+    "sent_31|sent_30": "Clarota\u2019s belief that defeating K\u2019varn and freeing the hive mind could earn him acceptance follows from his backstory of being cast out and wanting to return to his people.",
+    "sent_31|sent_40": "His hope of being accepted back creates the basis for a bargain: helping free the illithids from K\u2019varn in exchange for safe passage and assistance.",
+    "sent_31|sent_41": "Clarota\u2019s stated hope for reconciliation makes the party begin to see the alliance potential.",
+    "sent_31|sent_42": "The possibility of a bargain leads Percy to frame the relationship as a mutual arrangement.",
+    "sent_31|sent_43": "The promise of freeing his people and the emerging bargain help solidify the uneasy partnership.",
+    "sent_39|sent_40": "Clarota\u2019s goal to reclaim Yug\u2019Voril and dominate below makes a bargain possible: the party can help free his people in exchange for passage and aid.",
+    "sent_39|sent_41": "His stated goal and the potential bargain lead the party to see him as a possible ally.",
+    "sent_39|sent_42": "The idea of a mutual bargain prompts Percy to formalize the arrangement by asking for safe passage and rescue assistance.",
+    "sent_39|sent_43": "The bargain based on freeing Clarota\u2019s people leads to his response and the solidification of the uneasy partnership.",
+    "sent_40|sent_41": "The proposed bargain makes the party start seeing Clarota as a potential ally.",
+    "sent_40|sent_42": "Once the bargain is on the table, Percy reframes it as a mutual arrangement and asks for safe passage.",
+    "sent_40|sent_43": "The bargain leads Clarota to respond positively, solidifying the uneasy partnership.",
+    "sent_36|sent_37": "Clarota\u2019s headpiece is too slow to replicate, so the party starts brainstorming other ways to protect themselves from psychic intrusion.",
+    "sent_36|sent_40": "Learning the headpiece is impractical pushes the party toward a bargain where they help free the illithids in exchange for protection and passage.",
+    "sent_36|sent_41": "The discussion of possible protection and a bargain makes the group begin to see alliance potential.",
+    "sent_36|sent_42": "The idea of needing a workable arrangement leads Percy to frame the deal as mutual safe passage for the party and their rescue target.",
+    "sent_36|sent_43": "The bargaining over protection and passage leads Clarota and the party to solidify their uneasy partnership.",
+    "sent_35|sent_37": "Realizing the hive mind is dangerous prompts the party to brainstorm ways to protect themselves from psychic intrusion.",
+    "sent_35|sent_40": "Seeing how dangerous the network is leads the party to consider a bargain to free the illithids in exchange for help and safe passage.",
+    "sent_35|sent_41": "Their realization about the threat and the possible bargain makes Percy and Keyleth start seeing alliance potential.",
+    "sent_35|sent_42": "The perceived danger of the hive mind and the emerging alliance lead Percy to negotiate terms for safe passage and rescue.",
+    "sent_35|sent_43": "The party's recognition of the danger and the resulting negotiations help solidify their uneasy partnership with Clarota.",
+    "sent_38|sent_39": "Clarota\u2019s statement that his people have no interest in the surface world leads directly to the clarification that their goal is to reclaim Yug\u2019Voril and remain below.",
+    "sent_38|sent_40": "Knowing the illithids want to stay below and reclaim their city opens the possibility of a bargain for safe passage and assistance.",
+    "sent_38|sent_41": "The possibility of that bargain makes the party start seeing an alliance as worthwhile.",
+    "sent_38|sent_42": "Once the alliance seems possible, Percy frames it as a mutual arrangement and asks for safe passage and help rescuing their friend.",
+    "sent_38|sent_43": "Clarota\u2019s interest in the bargain and the party\u2019s mutual arrangement lead to the partnership solidifying as they prepare to continue together.",
+    "sent_37|sent_36": "Brainstorming alternatives is prompted by Clarota saying his headgear would take weeks to replicate.",
+    "sent_37|sent_40": "Considering ways to protect themselves from psychic intrusion helps open the possibility of bargaining with Clarota for assistance and safe passage.",
+    "sent_37|sent_41": "The idea of possible protective alternatives and a bargain makes the group more open to seeing Clarota as a potential ally.",
+    "sent_37|sent_42": "Their brainstorming and emerging alliance discussion lead Percy to frame the relationship as a mutual arrangement.",
+    "sent_37|sent_43": "The alliance-minded bargaining that follows the brainstorming culminates in Clarota accepting the promise and the partnership solidifying.",
+    "sent_33|sent_35": "Learning that the hive mind shares knowledge and direction makes the party realize how dangerous it could be if unchecked.",
+    "sent_33|sent_37": "Understanding the hive mind\u2019s psychic network prompts the party to brainstorm ways to shield themselves from psychic intrusion.",
+    "sent_42|sent_40": "Percy\u2019s request for safe passage and rescue frames the interaction as a bargain, leading to the possibility of Clarota trading assistance for help freeing his people.",
+    "sent_42|sent_41": "By proposing the arrangement as mutual, Percy helps the group start viewing Clarota as a potential ally.",
+    "sent_42|sent_43": "The mutual bargain and request for safe passage set up Clarota\u2019s response and the solidifying of the uneasy partnership.",
+    "sent_41|sent_42": "Seeing the alliance as possible leads Percy to formalize it as a mutual bargain for safe passage and Kima's rescue.",
+    "sent_41|sent_43": "The group's recognition of alliance potential leads directly to the partnership being solidified once Clarota responds.",
+    "sent_43|sent_40": "Clarota\u2019s response to the promise of freeing his people directly enables the proposed bargain for safe passage and assistance.",
+    "sent_43|sent_41": "His response makes the alliance seem viable, leading the group to see the potential for partnership.",
+    "sent_43|sent_42": "The emerging alliance prompts Percy to frame the relationship as a mutual arrangement.",
+    "sent_34|sent_35": "Learning that illithids rely on a shared hive mind makes the group realize how dangerous such a network could be if left unchecked.",
+    "sent_34|sent_36": "His explanation of illithid mental powers leads them to ask about his headgear as a possible defense.",
+    "sent_34|sent_37": "Because Clarota describes psychic control and hive-mind influence, the party starts brainstorming ways to shield themselves from it."
+  }
+}

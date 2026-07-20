@@ -1,3 +1,2634 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:f8fa1c6d647b1c1fb4e8c1d5544d08b76203afbbd5c55e3d048839266749a7ca
-size 99689
+{
+  "events": [
+    {
+      "id": "sent_0",
+      "description": "The episode opens with the cast introducing their characters through playful, over-the-top backstory montages."
+    },
+    {
+      "id": "sent_1",
+      "description": "Grog is framed as a brutal but surprisingly simple-minded goliath barbarian whose life was changed when he spared an elderly gnome and was later saved by Pike."
+    },
+    {
+      "id": "sent_2",
+      "description": "Keyleth\u2019s story establishes her as a sheltered but powerful half-elven druid on the Aramente, struggling with the weight of leadership and self-doubt."
+    },
+    {
+      "id": "sent_3",
+      "description": "Percy\u2019s tragic Whitestone past is recounted: the Briarwoods\u2019 coup, his sister\u2019s death, his escape, and the vengeful dream that inspired his first gun."
+    },
+    {
+      "id": "sent_4",
+      "description": "Scanlan is introduced as a vain, charming bard with a painful history of loss and a deep love of performance, while Tiberius presents himself as a proud Draconian prodigy obsessed with arcane mysteries and lost artifacts."
+    },
+    {
+      "id": "sent_5",
+      "description": "Vax and Vex\u2019s shared history as half-elven outsiders is also revisited, emphasizing their bond, their exile, and the skills they developed on the road."
+    },
+    {
+      "id": "sent_6",
+      "description": "Matt then recaps the previous session: the party had been hired by Allura Vysoren to find Lady Kima of Vord, who vanished while investigating dark forces beneath Kraghammer."
+    },
+    {
+      "id": "sent_7",
+      "description": "After arriving in the dwarven city, they had navigated its social and political layers, fought a strange multi-headed abomination emerging from the mines, and now stood at the aftermath of that battle."
+    },
+    {
+      "id": "sent_8",
+      "description": "Lord Nostoc Greyspine, impressed by their combat prowess, summoned them to his office and offered a contract: investigate the source of the creatures, eliminate them, and receive a substantial reward."
+    },
+    {
+      "id": "sent_9",
+      "description": "The party negotiated for more information and a ceremonial drink to seal the deal, eventually securing a sip of ale and learning that the mine foreman, Hieris, had more practical knowledge of the incursions."
+    },
+    {
+      "id": "sent_10",
+      "description": "After a short rest and some healing, the group sought out Hieris, a genial dwarf foreman who explained that the mine had been plagued for weeks by increasingly bizarre creatures: stitched-together goblins, unstable slimes and oozes, a duergar warped into a grotesque form, and other surface creatures inexplicably drawn underground."
+    },
+    {
+      "id": "sent_11",
+      "description": "He confirmed that the attacks seemed to originate from deeper within the mine and handed over a rough map."
+    },
+    {
+      "id": "sent_12",
+      "description": "The party learned there were no secret entrances, only collapsed tunnels and a subterranean elevator leading deeper."
+    },
+    {
+      "id": "sent_13",
+      "description": "They also asked about the mine\u2019s security, the nature of the attacks, and whether Lady Kima might still be alive below."
+    },
+    {
+      "id": "sent_14",
+      "description": "Hieris, friendly and helpful, even offered them dried fruit and a place to sit, though the party declined and headed back to town."
+    },
+    {
+      "id": "sent_15",
+      "description": "Before descending, they stopped at House Thunderbrand, an arcane establishment hidden behind magical wards and a suspiciously pristine lawn."
+    },
+    {
+      "id": "sent_16",
+      "description": "Their first attempt to approach triggered a lightning trap, shocking Vax badly."
+    },
+    {
+      "id": "sent_17",
+      "description": "Tiberius tried and failed to dispel the enchantment, and the group resorted to trickery: Scanlan summoned an unseen servant to knock, and the elderly proprietor emerged."
+    },
+    {
+      "id": "sent_18",
+      "description": "He was a proud, dismissive dwarf mage who refused to deal with non-dwarves and was deeply unimpressed by Tiberius\u2019s attempts at diplomacy."
+    },
+    {
+      "id": "sent_19",
+      "description": "Tiberius tried to disguise Keyleth as a dwarf with Alter Self, but the old mage saw through it immediately and ended the conversation."
+    },
+    {
+      "id": "sent_20",
+      "description": "Still, he hinted that if they brought him arcane artifacts from the mines, he might be willing to talk later."
+    },
+    {
+      "id": "sent_21",
+      "description": "The party left frustrated but with the knowledge that the House of Valor\u2014misheard and repeatedly joked about as the \u201cHouse of Vulva\u201d\u2014was the place to buy supplies."
+    },
+    {
+      "id": "sent_22",
+      "description": "At the Value of Valor, an elven shop in the dwarven city, they stocked up heavily."
+    },
+    {
+      "id": "sent_23",
+      "description": "The elven proprietor, Tremaine, sold them superior and greater healing potions, sleep arrows, waterbreathing potions, and other adventuring supplies."
+    },
+    {
+      "id": "sent_24",
+      "description": "The party haggled, joked, and traded in the usual chaotic fashion, with Vex and Tiberius trying to leverage future arcane finds for discounts."
+    },
+    {
+      "id": "sent_25",
+      "description": "They also discussed the possibility of buying elven chain, dragon parts, and other curiosities, though not everything was purchased."
+    },
+    {
+      "id": "sent_26",
+      "description": "Afterward, they returned to the Iron Hearth Tavern, where Keyleth tucked Trinket into the storage area with grain sacks and food, and Percy spent hours attempting to craft a bolo arrow."
+    },
+    {
+      "id": "sent_27",
+      "description": "The crafting failed, but the party rested for the night and woke fully healed and restored."
+    },
+    {
+      "id": "sent_28",
+      "description": "The next day, they returned to the mines and descended deeper using the elevator."
+    },
+    {
+      "id": "sent_29",
+      "description": "Following tracks and drag marks, Vex tracked the movement of bodies and discovered that some were being dragged by dwarven feet, while others seemed to be moved without footprints at all."
+    },
+    {
+      "id": "sent_30",
+      "description": "The tunnel led far beneath the mine, winding for hours through stagnant darkness until it opened into a vast cavern with an underground river and waterfall."
+    },
+    {
+      "id": "sent_31",
+      "description": "The party stealthed forward, sensing movement above them."
+    },
+    {
+      "id": "sent_32",
+      "description": "Keyleth transformed into a cave bear, and the group realized they were surrounded by umber hulks dropping from the ceiling."
+    },
+    {
+      "id": "sent_33",
+      "description": "The battle began badly: the hulks\u2019 gaze inflicted confusion, causing Vex to freeze, Percy\u2019s gun to jam, and Grog to become enraged and then mentally scrambled."
+    },
+    {
+      "id": "sent_34",
+      "description": "Scanlan\u2019s counter-charm did not help against the confusion, but he did heal Percy and later used polymorph to turn one umber hulk into a snail, removing it from the fight temporarily."
+    },
+    {
+      "id": "sent_35",
+      "description": "The combat became a chaotic, tactical mess of darkness, water, and gaze attacks."
+    },
+    {
+      "id": "sent_36",
+      "description": "Percy managed to shoot one hulk with an ice shot, while Keyleth, in bear form, tore into another and grappled it, dragging it into the water."
+    },
+    {
+      "id": "sent_37",
+      "description": "Grog, after being hit hard, raged and then frenzied, but the umber hulk\u2019s psychic gaze reduced his intelligence to zero, leaving him catatonic and drooling on the ground."
+    },
+    {
+      "id": "sent_38",
+      "description": "Tiberius dispelled the confusion on Grog and then used a glacial blast to shatter the polymorphed snail-form hulk into pieces."
+    },
+    {
+      "id": "sent_39",
+      "description": "Vex and Scanlan continued to attack from range, with Scanlan\u2019s lightning bolt devastating the wet creature and Percy landing critical shots."
+    },
+    {
+      "id": "sent_40",
+      "description": "Keyleth then summoned call lightning, striking the hulk again."
+    },
+    {
+      "id": "sent_41",
+      "description": "Eventually Vax leapt in, stabbed the creature from behind, and delivered the killing blow in a gruesome flourish, spilling its innards over Scanlan."
+    },
+    {
+      "id": "sent_42",
+      "description": "Keyleth healed Scanlan, and the party pressed onward."
+    },
+    {
+      "id": "sent_43",
+      "description": "Beyond the waterfall, they found a campsite and were ambushed by duergar and a strange brain-like creature with claws."
+    },
+    {
+      "id": "sent_44",
+      "description": "Scanlan cast stinking cloud, filling the area with a foul green haze that forced the enemies to retch and cough."
+    },
+    {
+      "id": "sent_45",
+      "description": "Percy shot one duergar dead and left another badly wounded, while Keyleth blasted the remaining foe with lightning."
+    },
+    {
+      "id": "sent_46",
+      "description": "Vax attempted to grapple one in the stinking cloud but nearly vomited from the fumes."
+    },
+    {
+      "id": "sent_47",
+      "description": "Grog, still brain-dead, remained helpless."
+    },
+    {
+      "id": "sent_48",
+      "description": "Tiberius then fired a glacial blast that obliterated the brain creature\u2014nicknamed \u201cJeff Lobey\u201d by the table\u2014freezing it solid and shattering it into fragments."
+    },
+    {
+      "id": "sent_49",
+      "description": "Vex then shot the last duergar, and after hearing it call out in Undercommon about retreating to \u201cthe master,\u201d she shouted for surrender in the same language."
+    },
+    {
+      "id": "sent_50",
+      "description": "The final surviving duergar dropped its weapons and knelt, yielding to the party."
+    },
+    {
+      "id": "sent_51",
+      "description": "The episode ends on that cliffhanger: the party has captured one enemy, learned that there is a \u201cmaster\u201d deeper in the mines, and still has to deal with Grog\u2019s catatonic state."
+    },
+    {
+      "id": "sent_52",
+      "description": "Matt rules that healing Grog\u2019s body won\u2019t restore his mind, leaving the barbarian effectively brain-dead until next session."
+    },
+    {
+      "id": "sent_53",
+      "description": "The cast then breaks character to celebrate reaching 1,000 subscribers, announce the giveaway winner, and thank the audience."
+    },
+    {
+      "id": "sent_54",
+      "description": "The episode closes with the promise of more dungeon delving, more chaos, and the unresolved mystery of what lies beneath Kraghammer."
+    }
+  ],
+  "causal_links": [
+    {
+      "cause": "sent_2",
+      "effect": "sent_0",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_0",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_0",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_53",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_0",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_50",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_52",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_0",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_50",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_52",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_50",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_52",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_52",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_50",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_52",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_52",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_52",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_52",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_52",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_50",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_52",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_50",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_52",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_50",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_52",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_50",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_52",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_46",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_46",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_46",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_46",
+      "effect": "sent_50",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_46",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_50",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_45",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_45",
+      "effect": "sent_50",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_45",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_45",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_47",
+      "effect": "sent_52",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_47",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_47",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_48",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_48",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_53",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_49",
+      "effect": "sent_50",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_49",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_49",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_54",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_52",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_52",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_51",
+      "effect": "sent_52",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_51",
+      "effect": "sent_54",
+      "strength": "direct"
+    }
+  ],
+  "reasons": {
+    "sent_2|sent_0": "Keyleth\u2019s backstory is part of the episode\u2019s opening character introductions.",
+    "sent_0|sent_1": "The opening montage introduces Grog\u2019s backstory.",
+    "sent_0|sent_2": "The opening montage introduces Keyleth\u2019s backstory.",
+    "sent_0|sent_3": "The opening montage introduces Percy\u2019s backstory.",
+    "sent_0|sent_4": "The opening montage introduces Scanlan and Tiberius\u2019s backstories.",
+    "sent_0|sent_5": "The opening montage revisits Vax and Vex\u2019s shared history.",
+    "sent_1|sent_0": "sent_1 is part of the opening character-introduction montage described in sent_0.",
+    "sent_4|sent_0": "This character introduction is the broader setup that includes Scanlan and Tiberius's backstories.",
+    "sent_4|sent_53": "After the episode\u2019s narrative concludes, the cast breaks character to celebrate the subscriber milestone and thank the audience.",
+    "sent_4|sent_54": "The episode\u2019s character introductions and ensuing recap contribute to the episode ending with a teaser for more dungeon delving and unresolved mystery.",
+    "sent_3|sent_0": "Percy\u2019s backstory is part of the episode\u2019s opening character introductions, so his recounting follows from that setup.",
+    "sent_3|sent_6": "The backstory montage leads into Matt recapping the previous session and shifting from introductions to the adventure context.",
+    "sent_7|sent_8": "The aftermath of the battle led Lord Nostoc to summon the party and offer a contract.",
+    "sent_7|sent_9": "Being offered the contract led the party to negotiate for more information and a ceremonial drink.",
+    "sent_7|sent_10": "After negotiating, they sought out Hieris for the practical information he had about the mine.",
+    "sent_7|sent_11": "Hieris\u2019s explanation of the creatures led him to confirm they came from deeper in the mine and provide a map.",
+    "sent_7|sent_12": "Their investigation with Hieris led them to learn the mine had no secret entrances, only collapsed tunnels and an elevator deeper.",
+    "sent_7|sent_13": "While questioning Hieris about the mine, they also asked whether Lady Kima might still be alive below.",
+    "sent_7|sent_14": "After speaking with Hieris, the party declined his offer and headed back to town.",
+    "sent_7|sent_15": "Returning to town before descending led them to stop at House Thunderbrand.",
+    "sent_7|sent_16": "Their attempt to approach House Thunderbrand triggered the lightning trap.",
+    "sent_7|sent_17": "After the trap and failed dispel attempt, they resorted to trickery to get the proprietor to emerge.",
+    "sent_7|sent_18": "The proprietor emerging led to the reveal that he was dismissive and refused to deal with non-dwarves.",
+    "sent_7|sent_19": "His refusal and distrust led Tiberius to try disguising Keyleth as a dwarf.",
+    "sent_7|sent_20": "Their failed attempt to bargain with him led him to hint he might talk later if they brought arcane artifacts.",
+    "sent_7|sent_21": "Leaving House Thunderbrand frustrated led them to learn where to buy supplies.",
+    "sent_7|sent_22": "Learning the supply shop\u2019s location led them to go there and stock up.",
+    "sent_7|sent_23": "At the shop, the proprietor sold them healing potions and other supplies.",
+    "sent_7|sent_24": "The shopping trip led to haggling, joking, and trading for discounts.",
+    "sent_7|sent_25": "While shopping, they discussed buying additional curiosities like elven chain and dragon parts.",
+    "sent_7|sent_26": "After shopping, they returned to the tavern and settled in for the night.",
+    "sent_7|sent_27": "Resting at the tavern led to the failed crafting attempt and then a full night\u2019s rest.",
+    "sent_7|sent_28": "After resting and waking restored, they returned to the mines and descended deeper.",
+    "sent_7|sent_29": "Descending into the mine led Vex to track the bodies and notice the unusual movement patterns.",
+    "sent_7|sent_30": "Following the tracks led the party through the tunnel to the vast cavern.",
+    "sent_7|sent_31": "Arriving in the cavern led the party to stealth forward while sensing movement above.",
+    "sent_7|sent_32": "Stealthing forward led to the reveal that umber hulks were dropping from the ceiling.",
+    "sent_7|sent_33": "The umber hulks\u2019 appearance led directly to the badly confused opening of the battle.",
+    "sent_7|sent_34": "The confusion in battle led Scanlan to heal Percy and later polymorph one hulk into a snail.",
+    "sent_7|sent_35": "The ongoing fight with the hulks led to the chaotic tactical mess of darkness, water, and gaze attacks.",
+    "sent_7|sent_36": "The battle conditions led Percy and Keyleth to land attacks and grapple a hulk into the water.",
+    "sent_7|sent_37": "Being hit hard in the battle led Grog to rage, frenzy, and then become catatonic from the psychic gaze.",
+    "sent_7|sent_38": "Grog\u2019s confusion and the polymorphed snail-form hulk led Tiberius to dispel and shatter it.",
+    "sent_7|sent_39": "The continuing fight led Vex, Scanlan, and Percy to keep attacking from range.",
+    "sent_7|sent_40": "The ongoing combat led Keyleth to summon call lightning.",
+    "sent_7|sent_41": "The weakened hulk led Vax to leap in and deliver the killing blow.",
+    "sent_7|sent_42": "After the hulk was killed, Keyleth healed Scanlan and the party pressed onward.",
+    "sent_7|sent_43": "Pressing onward beyond the waterfall led them to the campsite where they were ambushed.",
+    "sent_7|sent_44": "The ambush led Scanlan to cast stinking cloud to hinder the enemies.",
+    "sent_7|sent_45": "The stinking cloud and ambush led Percy and Keyleth to finish off the duergar.",
+    "sent_7|sent_46": "The stinking cloud caused Vax\u2019s grapple attempt to nearly make him vomit.",
+    "sent_7|sent_47": "Grog\u2019s earlier catatonic state left him helpless during the ambush.",
+    "sent_7|sent_48": "The fight with the brain creature led Tiberius to obliterate it with glacial blast.",
+    "sent_7|sent_49": "After the brain creature died, the last duergar\u2019s retreat call led Vex to demand surrender.",
+    "sent_7|sent_50": "Vex\u2019s surrender demand led the final duergar to drop its weapons and kneel.",
+    "sent_7|sent_51": "Capturing one enemy and learning about the master led to the cliffhanger ending.",
+    "sent_7|sent_52": "Grog\u2019s catatonic state led Matt to rule that healing his body would not restore his mind.",
+    "sent_7|sent_54": "The unresolved cliffhanger and Grog\u2019s condition led into the promise of more dungeon delving and mystery at the close.",
+    "sent_9|sent_10": "Negotiating with Hieris leads directly to meeting him and learning about the mine\u2019s creatures.",
+    "sent_9|sent_11": "The discussion with Hieris results in him confirming the attacks come from deeper in the mine and giving a map.",
+    "sent_9|sent_12": "Their conversation with Hieris leads to learning the mine\u2019s layout and that the elevator goes deeper.",
+    "sent_9|sent_13": "Because they are speaking with Hieris, they ask him about security, the attacks, and Lady Kima.",
+    "sent_9|sent_14": "After getting information from Hieris, the party declines his offer and heads back to town.",
+    "sent_12|sent_28": "Learning the mine has only a deeper elevator gives the party the means and direction to descend further into the mines.",
+    "sent_12|sent_30": "Using the elevator and deeper route leads directly to the long tunnel that opens into the cavern.",
+    "sent_12|sent_31": "Reaching the deeper cavern prompts the party to stealth forward and sense movement above them.",
+    "sent_12|sent_32": "The deeper descent leads to the encounter where the umber hulks drop from the ceiling.",
+    "sent_5|sent_0": "The source is part of the episode\u2019s opening character-introduction montage, so it follows from that opening structure.",
+    "sent_8|sent_9": "Greyspine\u2019s offer prompts the party to negotiate for more information and a ceremonial drink.",
+    "sent_8|sent_10": "The contract leads them to seek out Hieris for the practical details about the mine incursions.",
+    "sent_8|sent_11": "Hieris\u2019s explanation naturally leads to his confirmation that the attacks originate deeper in the mine and his giving them a map.",
+    "sent_8|sent_12": "The investigation into the mine\u2019s source leads to learning there are no secret entrances, only collapsed tunnels and the elevator.",
+    "sent_8|sent_13": "The contract to investigate the creatures leads them to ask follow-up questions about security, the attacks, and Lady Kima.",
+    "sent_8|sent_14": "After getting the needed information, they head back to town.",
+    "sent_8|sent_15": "Returning to town before descending leads them to stop at House Thunderbrand.",
+    "sent_8|sent_21": "Their failed attempt to deal with House Thunderbrand leaves them with the knowledge of where to buy supplies.",
+    "sent_8|sent_22": "Knowing the supply shop\u2019s location leads them to stock up at the Value of Valor.",
+    "sent_8|sent_23": "Arriving at the shop leads to Tremaine selling them adventuring supplies.",
+    "sent_8|sent_24": "Shopping at the store leads to haggling, joking, and trading for discounts.",
+    "sent_8|sent_25": "While stocking up, they discuss additional items they might buy.",
+    "sent_8|sent_26": "After shopping, they return to the tavern to rest and prepare.",
+    "sent_8|sent_27": "Their rest at the tavern leads to a failed crafting attempt, then a full night\u2019s rest.",
+    "sent_8|sent_28": "After resting and preparing, they return to the mines and descend deeper.",
+    "sent_8|sent_29": "Descending into the mine leads to tracking the bodies and drag marks.",
+    "sent_8|sent_30": "Following the tracks leads them through the tunnel to the vast cavern.",
+    "sent_8|sent_31": "Reaching the cavern leads the party to stealth forward while sensing movement.",
+    "sent_8|sent_32": "Stealthing forward leads to Keyleth transforming and the party discovering the umber hulks.",
+    "sent_8|sent_33": "Encountering the umber hulks leads directly to the confused opening of the battle.",
+    "sent_8|sent_34": "The bad opening of the battle leads Scanlan to heal Percy and polymorph one hulk.",
+    "sent_8|sent_35": "The ongoing fight becomes a chaotic tactical mess because of the battle conditions.",
+    "sent_8|sent_36": "The continuing combat leads Percy and Keyleth to attack and grapple the hulks.",
+    "sent_8|sent_37": "The hulks\u2019 attacks and Grog\u2019s earlier damage lead to him becoming catatonic.",
+    "sent_8|sent_38": "Grog\u2019s confusion and the polymorphed hulk lead Tiberius to dispel and destroy it.",
+    "sent_8|sent_39": "The fight continuing leads Vex, Scanlan, and Percy to keep attacking from range.",
+    "sent_8|sent_40": "The ongoing battle leads Keyleth to summon call lightning.",
+    "sent_8|sent_41": "The sustained fight leads Vax to finish the hulk with a killing blow.",
+    "sent_8|sent_42": "After the hulk is defeated, Keyleth heals Scanlan and the party moves on.",
+    "sent_8|sent_43": "Pressing onward after the first battle leads them to the campsite and the duergar ambush.",
+    "sent_8|sent_44": "The ambush leads Scanlan to cast stinking cloud.",
+    "sent_8|sent_45": "The stinking cloud and ambush lead Percy and Keyleth to finish off the duergar.",
+    "sent_8|sent_46": "The clouded battlefield leads Vax to attempt a grapple and nearly vomit.",
+    "sent_8|sent_47": "Grog\u2019s earlier brain damage leaves him helpless during this fight.",
+    "sent_8|sent_48": "The ambush leads Tiberius to destroy the brain creature with glacial blast.",
+    "sent_8|sent_49": "With the last duergar still alive, Vex shoots it and then uses its retreat call to demand surrender.",
+    "sent_8|sent_50": "Vex\u2019s surrender demand causes the final duergar to drop its weapons and kneel.",
+    "sent_8|sent_51": "Capturing the enemy and learning about the 'master' creates the cliffhanger ending, along with Grog\u2019s condition.",
+    "sent_8|sent_52": "Grog\u2019s catatonic state leads Matt to rule that healing his body will not restore his mind.",
+    "sent_8|sent_54": "The unresolved mine investigation and cliffhanger lead into the promise of more dungeon delving and mystery.",
+    "sent_6|sent_7": "The recap of being hired to find Kima follows from the prior session setup and leads into the current mission in Kraghammer.",
+    "sent_6|sent_8": "Being hired to find Kima and investigate the dark forces leads directly to Lord Greyspine summoning the party and offering a contract.",
+    "sent_6|sent_9": "Greyspine\u2019s contract offer prompts the party to negotiate for more information and a ceremonial drink.",
+    "sent_6|sent_10": "Learning that Hieris has practical knowledge leads the party to seek him out after the negotiation.",
+    "sent_6|sent_11": "Hieris explaining the mine\u2019s problems leads to his confirmation that the attacks originate deeper and to him handing over a map.",
+    "sent_6|sent_12": "His explanation about the mine\u2019s layout leads to the party learning there are no secret entrances, only collapsed tunnels and an elevator.",
+    "sent_6|sent_13": "While speaking with Hieris, the party asks these follow-up questions about security, the attacks, and Kima\u2019s survival.",
+    "sent_6|sent_14": "After getting Hieris\u2019s information, the party declines his offer and heads back to town.",
+    "sent_6|sent_15": "Returning to town before descending leads them to stop at House Thunderbrand.",
+    "sent_6|sent_16": "Their attempt to approach House Thunderbrand triggers the lightning trap.",
+    "sent_6|sent_17": "After the trap and failed dispel attempt, the group resorts to trickery to get the proprietor to emerge.",
+    "sent_6|sent_18": "The proprietor emerging reveals his dismissive attitude toward non-dwarves and Tiberius\u2019s diplomacy.",
+    "sent_6|sent_19": "His refusal to deal with them leads Tiberius to try disguising Keyleth, which fails and ends the conversation.",
+    "sent_6|sent_20": "The failed interaction causes the mage to only hint at future willingness if they bring arcane artifacts.",
+    "sent_6|sent_21": "Leaving House Thunderbrand frustrated and with supply information leads them to the House of Valor.",
+    "sent_6|sent_22": "Knowing where to buy supplies leads the party to stock up at the Value of Valor.",
+    "sent_6|sent_23": "At the shop, the proprietor sells them the listed adventuring supplies.",
+    "sent_6|sent_24": "The shopping trip naturally leads to haggling, joking, and trading for discounts.",
+    "sent_6|sent_25": "While shopping, they discuss additional possible purchases like elven chain and dragon parts.",
+    "sent_6|sent_26": "After shopping, they return to the tavern, where Keyleth stores Trinket and Percy works on crafting.",
+    "sent_6|sent_27": "Percy\u2019s failed crafting and the tavern rest lead to the party waking fully healed the next day.",
+    "sent_6|sent_28": "After resting and healing, they return to the mines and descend deeper.",
+    "sent_6|sent_29": "Descending into the mine leads Vex to track the bodies and notice the drag marks.",
+    "sent_6|sent_30": "Following the tracks and descending deeper leads the tunnel to open into the cavern.",
+    "sent_6|sent_31": "Arriving in the cavern leads the party to stealth forward while sensing movement above.",
+    "sent_6|sent_32": "Stealthing forward and sensing movement leads to Keyleth transforming and the reveal of the umber hulks.",
+    "sent_6|sent_33": "The umber hulks\u2019 surprise attack and gaze cause the confusion and bad opening to the battle.",
+    "sent_6|sent_34": "The confusion in battle leads Scanlan to try counter-charm, heal Percy, and polymorph one hulk.",
+    "sent_6|sent_35": "The ongoing fight with darkness, water, and gaze attacks turns the combat into a chaotic tactical mess.",
+    "sent_6|sent_36": "Once the battle is underway, Percy and Keyleth attack the hulks directly.",
+    "sent_6|sent_37": "Being hit hard and exposed to the psychic gaze causes Grog to rage, frenzy, and become catatonic.",
+    "sent_6|sent_38": "Grog\u2019s confusion and the polymorphed hulk\u2019s presence lead Tiberius to dispel and then shatter the snail-form hulk.",
+    "sent_6|sent_39": "As the fight continues, Vex, Scanlan, and Percy keep attacking from range.",
+    "sent_6|sent_40": "The continued combat leads Keyleth to summon call lightning on the hulk.",
+    "sent_6|sent_41": "After the hulk is weakened by the party\u2019s attacks, Vax leaps in and delivers the killing blow.",
+    "sent_6|sent_42": "With the hulk defeated and Scanlan healed, the party is able to press onward.",
+    "sent_6|sent_43": "Pressing onward beyond the waterfall leads them to the campsite and the duergar ambush.",
+    "sent_6|sent_44": "The ambush prompts Scanlan to cast stinking cloud to hinder the enemies.",
+    "sent_6|sent_45": "The stinking cloud and ongoing fight lead Percy and Keyleth to finish off the duergar.",
+    "sent_6|sent_46": "The cloud-filled battlefield causes Vax\u2019s grapple attempt to nearly make him vomit.",
+    "sent_6|sent_47": "Grog\u2019s earlier catatonic state leaves him helpless during this ambush.",
+    "sent_6|sent_48": "The brain creature being present in the ambush leads Tiberius to target and destroy it with glacial blast.",
+    "sent_6|sent_49": "After the last duergar calls for retreat to 'the master,' Vex uses that information to demand surrender.",
+    "sent_6|sent_50": "Vex\u2019s surrender demand causes the final duergar to drop its weapons and kneel.",
+    "sent_6|sent_51": "Capturing one enemy, learning about the master, and Grog\u2019s condition create the cliffhanger ending.",
+    "sent_6|sent_52": "Grog\u2019s catatonic state leads Matt to rule that healing his body will not restore his mind.",
+    "sent_6|sent_54": "The unresolved cliffhanger and dungeon mystery lead into the closing promise of more delving and unanswered questions.",
+    "sent_11|sent_12": "Learning the attacks come from deeper in the mine leads the party to investigate deeper routes, including checking for entrances and access deeper below.",
+    "sent_11|sent_13": "His confirmation about the source being deeper prompts the party to ask follow-up questions about security, the attacks, and Kima's possible survival below.",
+    "sent_11|sent_14": "After getting the map and information, the party leaves Hieris and heads back to town.",
+    "sent_11|sent_28": "The map and confirmation that the source is deeper in the mine motivate the party to return the next day and descend further.",
+    "sent_11|sent_29": "Descending deeper into the mine leads directly to tracking the bodies and drag marks in the tunnels.",
+    "sent_11|sent_30": "Following the rough map and deeper route leads them through the long tunnel to the cavern.",
+    "sent_11|sent_31": "Reaching the cavern and continuing deeper causes the party to stealth forward while sensing movement above.",
+    "sent_11|sent_43": "Pressing onward after the umber hulk fight leads them beyond the waterfall to the campsite where they are ambushed.",
+    "sent_11|sent_51": "The information that the attacks originate deeper in the mine contributes to the cliffhanger that there is a 'master' deeper below.",
+    "sent_11|sent_54": "The discovery of a deeper source and unresolved mystery supports the closing promise of more dungeon delving and mystery beneath Kraghammer.",
+    "sent_13|sent_14": "Asking Hieris about the mine leads to his friendly response and offer of dried fruit and a place to sit.",
+    "sent_13|sent_11": "Their questions prompt Hieris to explain that the attacks originate deeper in the mine and to hand over a rough map.",
+    "sent_13|sent_12": "By asking about security and the attacks, they learn there are no secret entrances, only collapsed tunnels and an elevator deeper.",
+    "sent_10|sent_11": "Hieris explaining the mine\u2019s problems directly leads to him confirming the attacks come from deeper in the mine and providing a map.",
+    "sent_10|sent_12": "His explanation about the mine\u2019s layout and incursions leads to the party learning there are no secret entrances, only collapsed tunnels and an elevator deeper.",
+    "sent_10|sent_13": "Once the party is speaking with Hieris about the strange creatures, they ask him about security, the attacks, and Lady Kima\u2019s possible survival.",
+    "sent_10|sent_14": "After the conversation with Hieris, the party declines his offer and heads back to town.",
+    "sent_15|sent_17": "Approaching House Thunderbrand led the party to try knocking and then use trickery when the warded entrance resisted them.",
+    "sent_15|sent_18": "The proprietor emerging from the house resulted from their attempt to get past the wards and knock at the door.",
+    "sent_15|sent_19": "The mage\u2019s refusal to deal with them prompted Tiberius to try disguising Keyleth as a dwarf.",
+    "sent_15|sent_20": "After rejecting them, the mage still offered a conditional future conversation if they brought arcane artifacts.",
+    "sent_15|sent_21": "The failed visit left the party frustrated and informed them where to buy supplies instead.",
+    "sent_16|sent_17": "The lightning trap shocks Vax, which directly prompts the group to change tactics and use trickery to get the proprietor to come out.",
+    "sent_17|sent_18": "The failed dispel and knock attempt led to the proprietor emerging, which is then described as the proud dwarf mage in the next sentence.",
+    "sent_17|sent_19": "Once the proprietor emerged and refused to deal with non-dwarves, Tiberius tried Alter Self to pass Keyleth off as a dwarf.",
+    "sent_17|sent_20": "The failed disguise and ended conversation prompted the proprietor to give a conditional hint about arcane artifacts.",
+    "sent_14|sent_15": "After declining Hieris\u2019s offer, the party heads back to town, which leads into their stop at House Thunderbrand before descending.",
+    "sent_14|sent_26": "Heading back to town after speaking with Hieris leads to their return to the tavern, where they rest and prepare.",
+    "sent_14|sent_28": "The information from Hieris and the decision to head back to town set up their later return to the mines and descent deeper.",
+    "sent_18|sent_19": "His refusal to deal with non-dwarves directly prompts Tiberius to try disguising Keyleth as a dwarf.",
+    "sent_18|sent_20": "Because he ends the conversation, he then leaves a hint that arcane artifacts from the mines might earn a later audience.",
+    "sent_20|sent_21": "His hint about arcane artifacts from the mines gives the party a reason to leave and later seek supplies elsewhere.",
+    "sent_20|sent_22": "After being told they might need to bring artifacts to continue the conversation, the party goes to buy supplies at the Value of Valor.",
+    "sent_20|sent_23": "The need to prepare for the mines and possible artifact retrieval leads them to purchase healing potions and other gear.",
+    "sent_20|sent_24": "Their shopping trip naturally includes haggling and trading over future arcane finds as part of the supply run.",
+    "sent_20|sent_25": "The prospect of finding arcane artifacts in the mines prompts discussion of buying additional curiosities like elven chain and dragon parts.",
+    "sent_19|sent_20": "His refusal to talk after the disguise attempt directly leads to him hinting they should return with arcane artifacts later.",
+    "sent_19|sent_21": "Because the mage ended the conversation, the party left frustrated and learned where to buy supplies instead.",
+    "sent_21|sent_22": "Learning that the House of Valor was the place to buy supplies led them to go there and stock up.",
+    "sent_21|sent_23": "Going to the supply shop resulted in Tremaine selling them adventuring gear and potions.",
+    "sent_21|sent_24": "Their shopping trip led to haggling, joking, and trading over prices and future finds.",
+    "sent_21|sent_25": "Being at the shop led them to discuss additional items they might buy.",
+    "sent_21|sent_26": "After finishing supplies, they returned to the tavern to rest and prepare for the next day.",
+    "sent_21|sent_27": "Their return to the tavern and downtime led to failed crafting, then a full night's rest and healing.",
+    "sent_21|sent_28": "Resting and preparing overnight led them to return to the mines the next day.",
+    "sent_25|sent_26": "Discussing and considering purchases leads directly to the party returning afterward to rest and continue preparations.",
+    "sent_25|sent_27": "The shopping and return to the tavern set up the later rest and overnight recovery.",
+    "sent_25|sent_28": "After stocking up on supplies, the party is prepared to go back to the mines the next day.",
+    "sent_22|sent_23": "Buying supplies at the shop directly leads to Tremaine selling the party potions and other adventuring gear.",
+    "sent_22|sent_24": "Once at the shop, the party\u2019s stocking up naturally involves haggling and trading for discounts.",
+    "sent_22|sent_25": "Their shopping trip leads them to discuss additional items like elven chain and dragon parts.",
+    "sent_22|sent_26": "After stocking up, they return to the tavern to store gear and rest.",
+    "sent_22|sent_27": "Returning to the tavern and settling in leads to the failed crafting attempt and then the overnight rest.",
+    "sent_22|sent_28": "After resting and resupplying, they are ready to return to the mines the next day.",
+    "sent_23|sent_24": "Buying supplies led directly to the party haggling and trading with the shopkeeper.",
+    "sent_23|sent_25": "The shopping trip prompted discussion of additional items they might buy, like elven chain and dragon parts.",
+    "sent_23|sent_26": "After stocking up, they returned to the tavern to store Trinket and spend time crafting.",
+    "sent_23|sent_27": "Returning to the tavern after shopping led to resting for the night and waking healed.",
+    "sent_23|sent_28": "Resting and resupplying enabled them to go back to the mines the next day.",
+    "sent_29|sent_30": "Tracking the drag marks and body movement leads directly to the tunnel route deeper into the mine.",
+    "sent_29|sent_31": "Following the tracks into the deeper tunnel puts the party in stealth mode as they sense movement ahead.",
+    "sent_29|sent_32": "Sensing movement above them leads to Keyleth transforming and the realization that umber hulks are ambushing them.",
+    "sent_29|sent_33": "Discovering the umber hulks causes the ensuing battle and its opening confusion effects.",
+    "sent_29|sent_35": "The ambush and confusion from the hulks escalate the fight into a chaotic tactical mess.",
+    "sent_29|sent_36": "Once the battle is underway, the party\u2019s positioning from the tracked tunnel encounter leads to Percy and Keyleth attacking the hulks.",
+    "sent_29|sent_37": "The ongoing fight and the hulks\u2019 psychic gaze result in Grog being reduced to a catatonic state.",
+    "sent_29|sent_38": "Grog\u2019s confusion and the polymorphed hulk in the fight prompt Tiberius to dispel and destroy it.",
+    "sent_29|sent_39": "The battle continues after the tracking-led ambush, leading Vex and Scanlan to keep attacking from range.",
+    "sent_29|sent_40": "The continued combat leads Keyleth to cast call lightning on the hulk.",
+    "sent_29|sent_41": "The sustained fight culminates in Vax leaping in to deliver the killing blow.",
+    "sent_29|sent_42": "Killing the hulk and ending that combat allows Keyleth to heal Scanlan and the party to move on.",
+    "sent_29|sent_43": "Pressing onward after the hulk fight leads the party to the campsite and the next ambush.",
+    "sent_29|sent_47": "Grog\u2019s earlier brain damage from the hulk fight leaves him helpless during the later ambush as well.",
+    "sent_29|sent_51": "The tracking and descent into the mine ultimately lead to the cliffhanger where the party has learned about the deeper 'master' and Grog\u2019s condition.",
+    "sent_29|sent_52": "The catatonic state discovered during the fight leads to the ruling that healing his body will not restore his mind.",
+    "sent_29|sent_54": "The deeper tracking into Kraghammer and the unresolved mine mystery set up the promise of more dungeon delving and unanswered questions.",
+    "sent_27|sent_28": "Resting for the night and waking healed directly enables the party to return to the mines the next day.",
+    "sent_28|sent_29": "Descending deeper into the mines enables the party to follow tracks and drag marks further underground.",
+    "sent_28|sent_30": "Using the elevator to descend deeper directly leads them into the long tunnel and cavern below.",
+    "sent_28|sent_31": "Reaching the cavern after descending causes the party to stealth forward and sense movement above them.",
+    "sent_28|sent_32": "Their stealthy advance in the cavern leads to Keyleth transforming and the discovery of the umber hulks.",
+    "sent_28|sent_33": "Encountering the umber hulks triggers the battle and its opening confusion effects.",
+    "sent_28|sent_35": "The descent into the deeper cavern leads directly into the chaotic combat environment.",
+    "sent_28|sent_36": "The ongoing fight after descending results in Percy and Keyleth attacking the hulks.",
+    "sent_28|sent_37": "The battle with the umber hulks leads to Grog being hit by the psychic gaze and becoming catatonic.",
+    "sent_28|sent_38": "Grog's confusion and the polymorphed snail-form hulk in the fight prompt Tiberius to dispel and shatter it.",
+    "sent_28|sent_39": "Continuing the battle after descending leads Vex, Scanlan, and Percy to keep attacking from range.",
+    "sent_28|sent_40": "The ongoing combat against the hulks leads Keyleth to cast call lightning.",
+    "sent_28|sent_41": "The fight culminates in Vax leaping in to deliver the killing blow.",
+    "sent_28|sent_42": "Defeating the hulk allows Keyleth to heal Scanlan and the party to press onward.",
+    "sent_28|sent_43": "Pressing onward deeper into the mine leads them to the campsite and the duergar ambush.",
+    "sent_28|sent_44": "The ambush prompts Scanlan to cast stinking cloud.",
+    "sent_28|sent_45": "The duergar ambush and stinking cloud set up Percy and Keyleth's attacks on the enemies.",
+    "sent_28|sent_46": "The stinking cloud created during the ambush causes Vax to nearly vomit when he tries to grapple.",
+    "sent_28|sent_47": "Grog's earlier catatonic state leaves him helpless during the later ambush.",
+    "sent_28|sent_48": "The fight with the brain creature leads Tiberius to destroy it with glacial blast.",
+    "sent_28|sent_49": "After the enemies are weakened in the ambush, Vex shoots the last duergar and hears its warning about 'the master'.",
+    "sent_28|sent_50": "Vex's demand for surrender causes the final duergar to drop its weapons and kneel.",
+    "sent_28|sent_51": "Descending deeper sets up the cliffhanger by bringing the party to the point where they capture an enemy and uncover the deeper threat.",
+    "sent_28|sent_52": "The descent into the deeper mine leads to the umber hulk fight that leaves Grog brain-dead, which Matt later rules cannot be fixed by healing.",
+    "sent_28|sent_54": "Going deeper into the mines advances the dungeon delve and unresolved mystery that the episode closes on.",
+    "sent_26|sent_27": "After returning to the tavern, Percy\u2019s crafting attempt failed and the party then rested for the night, waking healed.",
+    "sent_26|sent_28": "The night\u2019s rest and recovery enabled the party to head back to the mines the next day.",
+    "sent_24|sent_22": "Their haggling and discussion of discounts leads directly to going to the Value of Valor to buy supplies.",
+    "sent_24|sent_23": "The negotiation at the shop results in Tremaine selling them healing potions and other supplies.",
+    "sent_24|sent_25": "Their bargaining about future arcane finds leads to discussion of additional items they might buy.",
+    "sent_24|sent_26": "After finishing the shopping, they return to the tavern, which follows from the supply run.",
+    "sent_24|sent_27": "Their return to the tavern leads to resting for the night and waking healed.",
+    "sent_24|sent_28": "Resting and preparing overnight leads to the next day\u2019s return to the mines.",
+    "sent_30|sent_31": "Reaching the cavern prompts the party to stealth forward and investigate movement above them.",
+    "sent_30|sent_32": "The cavern with the river and waterfall is where the party discovers the umber hulks dropping from the ceiling.",
+    "sent_30|sent_33": "Encountering the umber hulks leads directly to the opening of the battle and its confusion effects.",
+    "sent_30|sent_35": "The cavern battlefield with water and vertical terrain contributes to the chaotic combat conditions.",
+    "sent_30|sent_43": "Moving beyond the waterfall in this cavern leads to finding the campsite and the next ambush.",
+    "sent_37|sent_51": "Grog being rendered catatonic contributes directly to the cliffhanger noting the party still has to deal with his state.",
+    "sent_37|sent_52": "His psychic brain damage leads to Matt ruling that healing his body will not restore his mind.",
+    "sent_37|sent_54": "Grog\u2019s unresolved catatonic condition is part of the episode\u2019s unresolved state that carries into the closing promise of more dungeon delving and chaos.",
+    "sent_33|sent_37": "The umber hulk\u2019s confusion and psychic gaze directly escalates Grog\u2019s condition from enraged to mentally scrambled and catatonic.",
+    "sent_33|sent_38": "Grog being confused and mentally scrambled prompts Tiberius to dispel the effect on him.",
+    "sent_33|sent_51": "Grog\u2019s catatonic state is one of the unresolved conditions that the episode ends on.",
+    "sent_33|sent_52": "Grog\u2019s mental collapse leads to Matt ruling that healing his body will not restore his mind, leaving him brain-dead.",
+    "sent_32|sent_33": "Being surrounded by umber hulks directly triggers the combat and confusion effects that follow.",
+    "sent_32|sent_35": "The ambush by the hulks leads into the chaotic battle described here.",
+    "sent_32|sent_36": "Once the fight starts, Keyleth\u2019s bear form and the party\u2019s responses produce these attacks and grapples.",
+    "sent_32|sent_37": "The umber hulks\u2019 presence and gaze in this battle directly cause Grog\u2019s mental collapse.",
+    "sent_32|sent_38": "The ongoing fight against the hulks leads Tiberius to dispel confusion and destroy the snail-form hulk.",
+    "sent_32|sent_39": "After the ambush begins, Vex, Scanlan, and Percy continue attacking the hulks from range.",
+    "sent_32|sent_40": "The battle with the hulks prompts Keyleth to cast call lightning.",
+    "sent_32|sent_41": "The fight against the hulks culminates in Vax delivering the killing blow.",
+    "sent_32|sent_42": "Once the hulks are defeated, Keyleth heals Scanlan and the party moves on.",
+    "sent_32|sent_43": "Defeating the hulks and advancing through the cavern leads the party beyond the waterfall to the campsite ambush.",
+    "sent_32|sent_51": "This ambush is part of the sequence that leaves the party with a captured enemy and Grog still catatonic at the cliffhanger.",
+    "sent_32|sent_52": "Grog\u2019s catatonic state from the hulks\u2019 psychic attack is what leads Matt to rule that healing his body won\u2019t restore his mind.",
+    "sent_32|sent_54": "The unresolved battle and deeper dungeon threat contribute to the episode ending with more dungeon delving and mystery ahead.",
+    "sent_36|sent_37": "Percy and Keyleth\u2019s attacks are part of the same combat sequence that leads into Grog being hit and mentally scrambled by the umber hulk.",
+    "sent_36|sent_38": "The ongoing fight in which Percy and Keyleth damage the hulk sets up Tiberius\u2019s follow-up spell that shatters the polymorphed hulk.",
+    "sent_36|sent_39": "Their attacks continue the battle after Percy and Keyleth\u2019s strikes, directly contributing to the hulk being worn down.",
+    "sent_36|sent_40": "Keyleth\u2019s bear-form assault on the hulk leads into her later casting call lightning on the same target.",
+    "sent_36|sent_41": "The damage dealt by Percy and Keyleth helps bring the hulk to the point where Vax can finish it off.",
+    "sent_36|sent_42": "Once Percy and Keyleth help defeat the hulk, the party is able to heal Scanlan and move onward.",
+    "sent_31|sent_32": "Stealthing forward while sensing movement above directly leads to discovering the umber hulks overhead.",
+    "sent_31|sent_33": "Realizing they are surrounded by umber hulks leads into the opening of the battle and its confusion effects.",
+    "sent_31|sent_35": "The ambush and confusion from the hulks cause the fight to become a chaotic tactical mess.",
+    "sent_31|sent_36": "Once the battle is underway, the party\u2019s positioning and actions lead to Percy and Keyleth attacking the hulks.",
+    "sent_31|sent_37": "The hulks\u2019 attacks during this battle cause Grog to be hit hard and reduced to a catatonic state.",
+    "sent_31|sent_38": "The ongoing fight and Grog\u2019s confusion prompt Tiberius to dispel the effect and destroy the snail-form hulk.",
+    "sent_31|sent_39": "After the ambush begins, Vex and Scanlan continue ranged attacks as part of the same combat sequence.",
+    "sent_31|sent_40": "The continued battle against the hulks leads Keyleth to cast call lightning.",
+    "sent_31|sent_41": "The sustained combat pressure culminates in Vax leaping in to deliver the killing blow.",
+    "sent_31|sent_42": "Defeating the hulk and healing Scanlan allows the party to press onward.",
+    "sent_31|sent_43": "Pressing onward beyond the waterfall directly leads to finding the campsite and being ambushed by the next enemies.",
+    "sent_35|sent_36": "The chaotic battle directly enables Percy and Keyleth to attack specific umber hulks amid the darkness and water.",
+    "sent_35|sent_37": "The ongoing gaze-attack chaos leads to Grog being hit hard and mentally scrambled.",
+    "sent_35|sent_38": "Because the fight is a tactical mess with confusion and gaze attacks, Tiberius responds by dispelling confusion and destroying the snail-form hulk.",
+    "sent_35|sent_39": "The messy combat continues, allowing Vex, Scanlan, and Percy to keep attacking from range.",
+    "sent_35|sent_40": "The battle\u2019s chaotic state leads Keyleth to use call lightning against the hulk.",
+    "sent_35|sent_41": "The prolonged chaotic fight culminates in Vax leaping in to finish the creature.",
+    "sent_35|sent_42": "Once the combat is resolved, the party can heal Scanlan and move onward.",
+    "sent_34|sent_37": "Scanlan\u2019s polymorph and healing occur during the same combat sequence and directly contribute to the fight\u2019s outcome, including Grog\u2019s later state being addressed by the party.",
+    "sent_34|sent_38": "After Scanlan turns the umber hulk into a snail, Tiberius shatters that snail-form hulk.",
+    "sent_34|sent_39": "Removing one hulk from the fight helps the party continue attacking the remaining enemy from range.",
+    "sent_34|sent_40": "The ongoing combat set up Keyleth\u2019s follow-up call lightning strike on the hulk.",
+    "sent_34|sent_41": "Scanlan\u2019s polymorph helped weaken the battle, contributing to the party eventually finishing the umber hulk and allowing Vax to land the killing blow.",
+    "sent_34|sent_42": "Once the hulk was defeated and Scanlan was healed, the party was able to press onward.",
+    "sent_34|sent_43": "Defeating the umber hulk encounter led the party deeper into the mine, where they found the campsite and were ambushed.",
+    "sent_34|sent_51": "The combat actions in this source are part of the sequence that ends with the party having captured an enemy and still dealing with Grog\u2019s condition.",
+    "sent_34|sent_52": "Grog\u2019s catatonic state from the combat is what prompts Matt\u2019s ruling that healing his body won\u2019t restore his mind.",
+    "sent_34|sent_54": "The unresolved combat and Grog\u2019s condition contribute to the episode\u2019s closing promise of more dungeon delving and unresolved mystery.",
+    "sent_39|sent_41": "The continued ranged attacks help wear down the umber hulk, enabling Vax to finish it off.",
+    "sent_39|sent_42": "After the successful attacks, the party is able to heal Scanlan and move on.",
+    "sent_43|sent_44": "The ambush immediately prompts Scanlan to cast stinking cloud against the enemies.",
+    "sent_43|sent_45": "Once the ambush begins, the party responds by attacking the duergar and the creature.",
+    "sent_43|sent_46": "The stinking cloud created in the ambush causes Vax to nearly vomit while trying to grapple.",
+    "sent_43|sent_47": "The ambush includes the brain-like creature, which later leaves Grog brain-dead and helpless in the fight.",
+    "sent_43|sent_48": "The ambush introduces the brain-like creature that Tiberius then destroys with glacial blast.",
+    "sent_43|sent_49": "The duergar ambush leads to the last duergar calling for retreat to 'the master,' which Vex hears and responds to.",
+    "sent_43|sent_50": "Vex\u2019s surrender demand during the ambush causes the final surviving duergar to drop its weapons and kneel.",
+    "sent_43|sent_51": "The ambush sets up the cliffhanger by leaving the party with a captured enemy and the mystery of the 'master' deeper in the mines.",
+    "sent_43|sent_52": "The brain-like creature in the ambush contributes to Grog\u2019s catatonic state, which Matt later rules cannot be fixed by healing.",
+    "sent_43|sent_54": "The ambush and its unresolved aftermath feed directly into the episode\u2019s closing promise of more dungeon delving and the mystery beneath Kraghammer.",
+    "sent_40|sent_41": "Keyleth\u2019s lightning strike weakens the umber hulk, enabling Vax to finish it off.",
+    "sent_40|sent_42": "After the lightning attack contributes to defeating the hulk, the party is able to move on.",
+    "sent_38|sent_41": "Shattering the snail-form hulk directly enables the fight to end with Vax delivering the finishing blow to the remaining hulk.",
+    "sent_38|sent_42": "Once the hulk is destroyed, the party can heal up and move onward.",
+    "sent_38|sent_43": "Pressing onward after the hulk fight leads them to the campsite beyond the waterfall where the next ambush occurs.",
+    "sent_38|sent_44": "The new ambush prompts Scanlan to cast stinking cloud to hinder the enemies.",
+    "sent_38|sent_45": "Disabling one hulk and continuing the battle contributes to the party\u2019s ability to finish off the duergar and creature in the later fight.",
+    "sent_38|sent_48": "The source action is part of the combat sequence that leads to Tiberius later using a glacial blast on the brain creature.",
+    "sent_38|sent_49": "Removing the hulk and advancing deeper eventually leads to the encounter where the last duergar calls out about 'the master'.",
+    "sent_38|sent_50": "The combat actions help reduce the enemies to the point where the final duergar surrenders.",
+    "sent_38|sent_51": "The hulk being destroyed is one of the events that leaves the party able to continue, but the cliffhanger is mainly caused by the later capture and Grog's state.",
+    "sent_38|sent_52": "The source directly follows from Grog's confusion being dispelled and his condition remaining unresolved, which contributes to the later ruling about his mind not being restored by healing.",
+    "sent_38|sent_54": "Clearing the hulk fight allows the episode to continue toward the unresolved deeper mystery that the closing promise references.",
+    "sent_42|sent_43": "After healing Scanlan, the party continues deeper into the mine, which leads directly to finding the campsite and being ambushed.",
+    "sent_42|sent_44": "The ambush prompts Scanlan to cast stinking cloud.",
+    "sent_42|sent_45": "Once the enemies are hindered by the cloud, the party attacks them, leading to Percy and Keyleth damaging the foes.",
+    "sent_42|sent_46": "The ongoing fight in the stinking cloud causes Vax to attempt a grapple and nearly vomit.",
+    "sent_42|sent_47": "Because Grog is still brain-dead from the earlier battle, he remains helpless in this encounter.",
+    "sent_42|sent_48": "The combat sequence leads Tiberius to finish off the brain creature with a glacial blast.",
+    "sent_42|sent_49": "After the brain creature is destroyed and the last duergar is still standing, Vex shoots it and demands surrender.",
+    "sent_42|sent_50": "Vex's surrender demand causes the final surviving duergar to drop its weapons and kneel.",
+    "sent_42|sent_51": "The party pressing onward leads into the later cliffhanger state described at the episode's end.",
+    "sent_42|sent_52": "The unresolved catatonic state of Grog from the earlier battle carries into Matt's ruling that healing his body will not restore his mind.",
+    "sent_42|sent_54": "The party continuing deeper after healing Scanlan contributes to the episode's closing promise of more dungeon delving and unresolved mystery.",
+    "sent_41|sent_42": "Vax\u2019s killing blow ends the umber hulk fight, allowing Keyleth to heal Scanlan and the party to move on.",
+    "sent_41|sent_43": "After the hulk battle is over, the party continues deeper and reaches the campsite beyond the waterfall.",
+    "sent_41|sent_44": "The ambush at the campsite prompts Scanlan to cast stinking cloud.",
+    "sent_41|sent_45": "Once the fight starts, the party\u2019s offensive actions follow, including Percy and Keyleth attacking the duergar.",
+    "sent_41|sent_46": "The ongoing combat and stinking cloud lead Vax to attempt a grapple in the haze.",
+    "sent_41|sent_47": "Grog\u2019s earlier catatonic state persists into the next encounter, leaving him helpless.",
+    "sent_41|sent_48": "The battle sequence leads Tiberius to finish off the brain creature with a glacial blast.",
+    "sent_41|sent_49": "After the brain creature is destroyed, the remaining duergar is still present for Vex to shoot and interrogate.",
+    "sent_41|sent_50": "Vex\u2019s surrender demand causes the last surviving duergar to drop its weapons and kneel.",
+    "sent_41|sent_51": "The killing blow contributes to the fight\u2019s resolution, which is part of the cliffhanger ending.",
+    "sent_41|sent_52": "The umber hulk\u2019s psychic attack had already left Grog catatonic, and that condition carries into the ruling about his mind not being restored.",
+    "sent_41|sent_54": "The cleared fight and unresolved deeper threat set up the episode\u2019s closing promise of more dungeon delving and mystery.",
+    "sent_46|sent_47": "Vax\u2019s failed grapple in the stinking cloud is part of the same combat sequence that leaves Grog still brain-dead and helpless.",
+    "sent_46|sent_48": "The stinking cloud and melee pressure set up the party\u2019s continued assault, leading into Tiberius\u2019s finishing blast on the brain creature.",
+    "sent_46|sent_49": "Vax\u2019s attempt to grapple keeps the enemy pinned in the cloud, helping create the opening for the last duergar to be confronted and surrender.",
+    "sent_46|sent_50": "Vax\u2019s grapple attempt contributes to the ongoing fight that ends with the final duergar dropping its weapons and kneeling.",
+    "sent_46|sent_51": "Vax\u2019s grapple attempt is one step in the battle that concludes with the party capturing an enemy and learning about the master deeper in the mines.",
+    "sent_44|sent_46": "The stinking cloud created by Scanlan directly causes Vax to nearly vomit from the fumes while grappling.",
+    "sent_44|sent_48": "The cloud weakens and disorients the enemies, helping set up Tiberius\u2019s follow-up glacial blast that destroys the brain creature.",
+    "sent_44|sent_49": "By forcing the enemies to cough and retch, the stinking cloud contributes to the party\u2019s advantage, leading into Vex\u2019s final shot and surrender demand.",
+    "sent_44|sent_50": "The enemies being incapacitated by the stinking cloud helps the party finish the fight, resulting in the last duergar surrendering.",
+    "sent_44|sent_51": "The stinking cloud is part of the combat sequence that ends with the party capturing an enemy and learning about the master deeper in the mines.",
+    "sent_45|sent_49": "Percy and Keyleth\u2019s attacks help weaken the duergar, setting up Vex\u2019s final shot and surrender demand.",
+    "sent_45|sent_50": "The duergar being shot and then ordered to surrender directly causes the last surviving duergar to kneel and yield.",
+    "sent_45|sent_51": "The combat outcome in the source contributes to the cliffhanger state of having captured an enemy and learning about the 'master' deeper in the mines.",
+    "sent_45|sent_54": "The battle\u2019s unresolved aftermath feeds into the episode\u2019s closing promise of continued dungeon delving and mystery.",
+    "sent_50|sent_51": "The duergar\u2019s surrender leaves the party with a captured enemy, which is part of the cliffhanger ending.",
+    "sent_50|sent_54": "Capturing the duergar and learning about a deeper 'master' advances the unresolved dungeon mystery that the episode closes on.",
+    "sent_47|sent_52": "Grog being brain-dead and helpless leads directly to Matt ruling that healing his body will not restore his mind, leaving him effectively brain-dead.",
+    "sent_47|sent_51": "Grog\u2019s helpless catatonic state contributes to the episode ending with the party still needing to deal with his condition.",
+    "sent_47|sent_54": "The unresolved state of Grog and the ongoing dungeon situation help set up the episode\u2019s closing promise of more chaos and unanswered mystery.",
+    "sent_48|sent_51": "Destroying the brain creature is part of the battle outcome that leads into the cliffhanger summary of what the party learned and the unresolved situation.",
+    "sent_48|sent_54": "The defeat of the brain creature contributes to the episode\u2019s unresolved dungeon-delving cliffhanger and the promise of more mystery beneath Kraghammer.",
+    "sent_53|sent_54": "The celebration and wrap-up directly lead into the episode\u2019s closing promise of more dungeon delving and unresolved mystery.",
+    "sent_49|sent_50": "Vex\u2019s call for surrender in Undercommon directly causes the last duergar to drop its weapons and kneel.",
+    "sent_49|sent_51": "The duergar\u2019s surrender and mention of 'the master' create the cliffhanger state described in the ending.",
+    "sent_49|sent_54": "The captured enemy and revealed deeper mystery set up the promise of further dungeon delving and unresolved questions.",
+    "sent_54|sent_51": "The closing promise of more dungeon delving and unresolved mystery directly leads into the cliffhanger state described in the next sentence.",
+    "sent_52|sent_51": "Matt\u2019s ruling leaves Grog brain-dead, which directly contributes to the episode\u2019s cliffhanger about dealing with his catatonic state.",
+    "sent_52|sent_54": "Grog remaining effectively brain-dead is part of the unresolved situation that carries into the episode\u2019s closing promise of more dungeon delving and unanswered mysteries.",
+    "sent_51|sent_52": "The cliffhanger about Grog\u2019s catatonic state directly leads to Matt clarifying that healing his body will not restore his mind.",
+    "sent_51|sent_54": "The unresolved cliffhanger sets up the episode\u2019s closing promise of more dungeon delving and the mystery beneath Kraghammer."
+  }
+}

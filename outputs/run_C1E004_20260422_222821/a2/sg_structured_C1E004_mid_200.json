@@ -1,3 +1,752 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:6636712b9c540433b98e3dce9bd3beb4bcedc032a79138de605f412b6d7fc0e6
-size 28452
+{
+  "events": [
+    {
+      "id": "sent_0",
+      "description": "The battle in the cavern turns brutally chaotic as the enormous burrowing monster\u2014revealed to be a bulette\u2014erupts from the ground and clamps its massive jaws around Percy\u2019s torso."
+    },
+    {
+      "id": "sent_1",
+      "description": "The bite lands hard, dealing a devastating 36 points of piercing damage and leaving the table stunned at the sheer force of the attack."
+    },
+    {
+      "id": "sent_2",
+      "description": "Percy is left reeling, but the party immediately rallies around him."
+    },
+    {
+      "id": "sent_3",
+      "description": "Pike rises from prone and answers with divine force, launching a Guiding Bolt into the creature\u2019s face."
+    },
+    {
+      "id": "sent_4",
+      "description": "The blast sears one of its eyes and visibly staggers it, granting advantage to the next attack against it."
+    },
+    {
+      "id": "sent_5",
+      "description": "She then follows up with Healing Word to help Percy recover, while Clarota attempts to contribute with a psychic assault."
+    },
+    {
+      "id": "sent_6",
+      "description": "Unfortunately, the bulette\u2019s mind or hide proves too resilient, and the attack has no effect."
+    },
+    {
+      "id": "sent_7",
+      "description": "Vax then darts into position, using his haste boots to close the distance and strike at the creature\u2019s underbelly."
+    },
+    {
+      "id": "sent_8",
+      "description": "His sneak attack lands cleanly for 22 damage, adding to the growing wounds on the beast."
+    },
+    {
+      "id": "sent_9",
+      "description": "Meanwhile, the duergar general finally shakes off the mental domination affecting him."
+    },
+    {
+      "id": "sent_10",
+      "description": "He spends his turn breaking free and reclaiming his war hammer, though he is still not fully back in the fight."
+    },
+    {
+      "id": "sent_11",
+      "description": "Grog unleashes a frenzied rage and charges in with savage momentum, landing all three of his attacks."
+    },
+    {
+      "id": "sent_12",
+      "description": "His axe carves into the bulette\u2019s armored side, splitting open a section of plating and exposing some of the dark red flesh beneath."
+    },
+    {
+      "id": "sent_13",
+      "description": "The creature shrugs off the punishment, but now bears a visible weak point."
+    },
+    {
+      "id": "sent_14",
+      "description": "Vex capitalizes on that opening with Hail of Thorns, firing one arrow that bursts into a spray of thorny splinters across the monster\u2019s body, then following with a natural 20 on her second shot."
+    },
+    {
+      "id": "sent_15",
+      "description": "The second arrow slips through the damaged armor and drives into the softer interior, dealing a punishing blow."
+    },
+    {
+      "id": "sent_16",
+      "description": "Percy then takes the fight to absurdly close range, keeping his hand in the bulette\u2019s mouth to maintain a grapple and gain advantage on his shot."
+    },
+    {
+      "id": "sent_17",
+      "description": "He spends grit on a Deadshot attack, taking a risky penalty for extra damage, and fires point-blank into the creature\u2019s mouth for 35 points of fire damage."
+    },
+    {
+      "id": "sent_18",
+      "description": "The blast detonates inside its head, sending smoke pouring from its mouth and nostrils as it thrashes in pain."
+    },
+    {
+      "id": "sent_19",
+      "description": "As the battlefield shifts, the duergar seize the opportunity and grab their weapons."
+    },
+    {
+      "id": "sent_20",
+      "description": "One rushes Scanlan, apparently deciding he is the immediate threat, and lands a war pick strike for 16 damage."
+    },
+    {
+      "id": "sent_21",
+      "description": "Another duergar attacks as well, but Scanlan narrowly avoids the blow as it slams into the stone beside him."
+    },
+    {
+      "id": "sent_22",
+      "description": "The room is now a three-way mess of monsters, duergar, and the party\u2019s increasingly desperate assault."
+    },
+    {
+      "id": "sent_23",
+      "description": "Finally, Tiberius focuses on the bulette\u2019s damaged armor."
+    },
+    {
+      "id": "sent_24",
+      "description": "He telepathically \u201cwinks\u201d at the creature and casts Telekinesis not on the monster itself, but on the metal plating, prying it open."
+    },
+    {
+      "id": "sent_25",
+      "description": "The spell tears at the armor, dealing 6 damage and, more importantly, reducing the bulette\u2019s armor class by five."
+    },
+    {
+      "id": "sent_26",
+      "description": "He then follows up by hurling Firebolt into the exposed opening, setting up even more damage as the party realizes they may finally have found a way through the beast\u2019s defenses."
+    }
+  ],
+  "causal_links": [
+    {
+      "cause": "sent_3",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_26",
+      "strength": "direct"
+    }
+  ],
+  "reasons": {
+    "sent_3|sent_4": "Pike\u2019s Guiding Bolt sears the bulette\u2019s eye and staggers it, directly causing the advantage on the next attack.",
+    "sent_3|sent_5": "After landing the Guiding Bolt, Pike follows up with Healing Word in the same sequence of actions.",
+    "sent_2|sent_3": "Percy being left reeling prompts the party to rally, including Pike immediately attacking the bulette.",
+    "sent_2|sent_5": "The party rallying around Percy leads Pike to heal him with Healing Word.",
+    "sent_2|sent_7": "The party\u2019s immediate rally around Percy leads Vax to move in and attack the bulette.",
+    "sent_2|sent_11": "Rallying around Percy also leads Grog to join the assault with his rage and attacks.",
+    "sent_2|sent_16": "The party\u2019s coordinated response to Percy\u2019s injury leads Percy to press in close and grapple the bulette for a shot.",
+    "sent_2|sent_23": "The ongoing party assault after rallying around Percy sets up Tiberius\u2019s later focus on the bulette\u2019s armor.",
+    "sent_0|sent_1": "The bulette biting Percy directly causes the piercing damage described next.",
+    "sent_0|sent_2": "Percy being bitten and injured leaves him reeling, prompting the party to rally.",
+    "sent_0|sent_3": "The attack on Percy triggers Pike\u2019s immediate response with Guiding Bolt.",
+    "sent_0|sent_11": "The bulette\u2019s attack escalates the fight, leading Grog to charge in and attack.",
+    "sent_0|sent_16": "Percy being in the bulette\u2019s mouth leads him to grapple it at close range for advantage.",
+    "sent_0|sent_22": "The bulette\u2019s sudden attack helps turn the encounter into the chaotic multi-sided battle described.",
+    "sent_1|sent_2": "The devastating bite leaves Percy reeling, which prompts the party to rally around him.",
+    "sent_1|sent_3": "Percy being badly bitten leads Pike to respond with a Guiding Bolt against the bulette.",
+    "sent_1|sent_5": "The attack on Percy leads Pike to heal him afterward.",
+    "sent_1|sent_7": "The bulette\u2019s attack and the ongoing fight lead Vax to move in and attack.",
+    "sent_1|sent_11": "The brutal hit on Percy is part of the escalating fight that leads Grog to charge in and attack.",
+    "sent_1|sent_14": "The damage from the bulette helps set up the party\u2019s continued offensive, including Vex capitalizing on the opening.",
+    "sent_1|sent_16": "The severe bite and Percy\u2019s need to stay in the fight lead him to grapple the bulette at close range.",
+    "sent_1|sent_19": "The chaos caused by the bulette\u2019s attack contributes to the battlefield shift that lets the duergar seize their weapons.",
+    "sent_1|sent_22": "The devastating bite is one of the events that contributes to the room becoming a chaotic three-way melee.",
+    "sent_1|sent_23": "The bulette\u2019s attack and the resulting damage set up Tiberius focusing on its armor later.",
+    "sent_6|sent_7": "The psychic attack having no effect leaves the fight unchanged, allowing Vax to continue his turn by moving in and attacking.",
+    "sent_6|sent_8": "Since the psychic assault fails, the bulette remains unharmed by that attempt, and Vax\u2019s follow-up strike is the next direct action in the sequence.",
+    "sent_6|sent_11": "The failed psychic attack does not stop the party\u2019s offensive, leading into Grog\u2019s subsequent charge and attacks.",
+    "sent_6|sent_14": "Because the bulette resisted the psychic assault, the battle continues and Vex later exploits the opening created by earlier damage.",
+    "sent_6|sent_23": "The attack\u2019s failure is part of the ongoing fight that eventually leads Tiberius to try a different tactic against the bulette\u2019s defenses.",
+    "sent_4|sent_5": "Staggering the bulette and granting advantage sets up Pike\u2019s follow-up Healing Word/Clarota action in the same turn sequence.",
+    "sent_4|sent_7": "The staggered, advantaged bulette is the immediate setup for Vax moving in to attack next.",
+    "sent_4|sent_8": "The advantage from the Guiding Bolt helps enable Vax\u2019s sneak attack to land cleanly for damage.",
+    "sent_4|sent_11": "The opening created by Pike\u2019s hit contributes to the party\u2019s continued assault, leading into Grog\u2019s charge.",
+    "sent_4|sent_12": "The creature being staggered and exposed makes Grog\u2019s axe strike into its side part of the ensuing damage sequence.",
+    "sent_4|sent_13": "The damage from the attack causes the bulette to bear a visible weak point.",
+    "sent_4|sent_14": "The visible weak point created by prior damage is what Vex capitalizes on with Hail of Thorns.",
+    "sent_4|sent_15": "Vex\u2019s attack on the damaged armor directly leads to the second arrow slipping into the softer interior.",
+    "sent_4|sent_16": "The earlier damage and opening in the bulette\u2019s defenses encourage Percy to move in close and grapple for advantage.",
+    "sent_4|sent_17": "Percy\u2019s close-range grapple and advantage directly enable the Deadshot attack.",
+    "sent_4|sent_18": "The point-blank fire damage from Percy\u2019s shot causes the blast to detonate inside the bulette\u2019s head.",
+    "sent_4|sent_23": "The bulette\u2019s damaged armor from earlier attacks sets up Tiberius focusing on that weak point.",
+    "sent_4|sent_24": "Focusing on the damaged armor leads Tiberius to cast Telekinesis on the plating to pry it open.",
+    "sent_4|sent_25": "Prying open the armor directly causes the spell to tear at it, deal damage, and lower AC.",
+    "sent_4|sent_26": "Reducing the armor and exposing the opening enables Tiberius to follow up with Firebolt into the gap.",
+    "sent_5|sent_6": "Clarota\u2019s psychic assault is the action that results in the bulette resisting it, so the source leads to the failed effect.",
+    "sent_7|sent_8": "Vax\u2019s move into position directly enables his sneak attack to land on the bulette.",
+    "sent_8|sent_12": "Vax\u2019s sneak attack adds damage to the bulette, helping create the growing wounds that Grog later exploits in the armor.",
+    "sent_8|sent_13": "The damage from Vax\u2019s attack contributes to the bulette being visibly wounded and having a weak point.",
+    "sent_8|sent_14": "The growing wounds on the bulette set up Vex capitalizing on the opening with her attack.",
+    "sent_8|sent_15": "Vax\u2019s damage helps expose the softer interior, allowing the second arrow to slip through the armor.",
+    "sent_8|sent_23": "The accumulated damage from earlier attacks, including Vax\u2019s, leads Tiberius to focus on the bulette\u2019s damaged armor.",
+    "sent_8|sent_24": "The bulette\u2019s wounded state motivates Tiberius to pry open the armor with Telekinesis.",
+    "sent_8|sent_25": "Tiberius\u2019s focus on the damaged armor directly results in the spell tearing it and lowering AC.",
+    "sent_8|sent_26": "Once the armor is opened and weakened, Tiberius follows up with Firebolt into the exposed opening.",
+    "sent_10|sent_19": "Breaking free and reclaiming his war hammer enables the duergar general to rejoin the fight, leading to the duergar seizing their weapons.",
+    "sent_10|sent_22": "Once the duergar general is free and the duergar arm themselves, the battle escalates into the described three-way melee.",
+    "sent_9|sent_10": "The general shaking off the domination directly leads to him spending his turn breaking free and reclaiming his war hammer.",
+    "sent_14|sent_15": "Vex\u2019s Hail of Thorns and first shot damage the bulette\u2019s armor, enabling the second arrow to slip through the damaged opening.",
+    "sent_14|sent_23": "Vex\u2019s attack contributes to the bulette\u2019s damaged armor, which sets up Tiberius to focus on that weakness next.",
+    "sent_14|sent_24": "The opening created by prior attacks leads Tiberius to target the armor plating with Telekinesis.",
+    "sent_14|sent_25": "By prying open the armor with her attack\u2019s created opening, the bulette\u2019s defenses are reduced.",
+    "sent_14|sent_26": "The exposed opening from Vex\u2019s attack enables Tiberius to follow up with Firebolt into the weak spot.",
+    "sent_15|sent_16": "The arrow slipping through the damaged armor creates the opening Percy later exploits by moving in close and grappling for advantage.",
+    "sent_15|sent_17": "The successful hit through the armor sets up Percy\u2019s follow-up point-blank Deadshot attack on the same exposed target.",
+    "sent_15|sent_18": "Percy\u2019s point-blank fire shot detonates inside the bulette\u2019s head, causing the smoke and thrashing described here.",
+    "sent_13|sent_14": "The visible weak point gives Vex an opening to capitalize on with her attack.",
+    "sent_13|sent_15": "The exposed weak point lets the second arrow slip through the damaged armor and hit the softer interior.",
+    "sent_13|sent_23": "The newly visible weak point prompts Tiberius to focus on the bulette\u2019s damaged armor.",
+    "sent_13|sent_24": "Because the creature now has a weak point, Tiberius targets the plating with Telekinesis to pry it open.",
+    "sent_13|sent_25": "Prying open the weak point tears the armor and reduces the bulette\u2019s AC.",
+    "sent_13|sent_26": "Once the armor is opened, Tiberius can follow up with Firebolt into the exposed opening.",
+    "sent_11|sent_12": "Grog\u2019s attacks directly carve into the bulette\u2019s armor and expose flesh.",
+    "sent_11|sent_13": "His damage leaves the creature with a visible weak point.",
+    "sent_16|sent_17": "Percy moves into close range and maintains the grapple specifically so he can make the point-blank Deadshot attack.",
+    "sent_16|sent_18": "The point-blank shot into the bulette\u2019s mouth detonates inside its head, causing the smoke and thrashing.",
+    "sent_18|sent_19": "The blast and thrashing contribute to the battlefield shifting, which lets the duergar seize the opportunity and grab their weapons.",
+    "sent_18|sent_22": "The bulette thrashing in pain is part of the escalating chaos that makes the room a three-way mess.",
+    "sent_18|sent_23": "The blast inside the bulette\u2019s head is part of the damage that leaves it vulnerable, leading Tiberius to focus on its damaged armor.",
+    "sent_18|sent_24": "The creature\u2019s pain and exposed weakness prompt Tiberius to target the armor with Telekinesis.",
+    "sent_18|sent_25": "Tiberius\u2019s Telekinesis on the armor directly causes the armor to tear and the AC to drop.",
+    "sent_18|sent_26": "The exposed opening created by the blast and subsequent armor damage enables Tiberius to follow up with Firebolt.",
+    "sent_12|sent_13": "Grog\u2019s axe splitting the plating directly creates the visible weak point.",
+    "sent_12|sent_14": "The exposed weak point enables Vex to capitalize on the opening with her attack.",
+    "sent_12|sent_15": "The damaged armor from Grog\u2019s strike lets the second arrow slip through the softer interior.",
+    "sent_12|sent_23": "The newly exposed armor gives Tiberius a damaged section to focus on next.",
+    "sent_12|sent_24": "Because the plating was split open, Tiberius can target the metal armor with Telekinesis.",
+    "sent_12|sent_25": "Prying open the armor directly causes the spell to tear at it and reduce the bulette\u2019s AC.",
+    "sent_12|sent_26": "The opened armor creates the exposed opening that allows Tiberius to follow up with Firebolt.",
+    "sent_17|sent_18": "The point-blank Deadshot fire damage causes the blast to detonate inside the bulette\u2019s head and makes it thrash in pain.",
+    "sent_19|sent_20": "Once the duergar seize their weapons, one of them rushes Scanlan and attacks.",
+    "sent_19|sent_21": "The duergar arming themselves leads to another one making an attack on Scanlan as well.",
+    "sent_19|sent_22": "The duergar grabbing weapons and joining the fight contributes to the battlefield becoming a three-way mess.",
+    "sent_20|sent_21": "The duergar attack Scanlan because the source describes one duergar rushing him and striking, which directly leads to the next duergar also attacking.",
+    "sent_20|sent_22": "The attack on Scanlan contributes to the battlefield becoming a chaotic three-way fight involving monsters, duergar, and the party.",
+    "sent_22|sent_19": "The room becoming a three-way mess of monsters, duergar, and the party implies the duergar seize the opening and rearm themselves.",
+    "sent_22|sent_20": "Once the battlefield is in chaos, one duergar rushes Scanlan and attacks him.",
+    "sent_22|sent_21": "The same chaotic shift in the fight leads another duergar to attack Scanlan as well.",
+    "sent_22|sent_23": "The messy, desperate battlefield sets up Tiberius focusing on the bulette\u2019s damaged armor next.",
+    "sent_26|sent_25": "Tiberius\u2019s Firebolt follows the Telekinesis-pried opening and directly causes additional damage to the bulette\u2019s armor/weak point.",
+    "sent_23|sent_24": "Tiberius focusing on the bulette\u2019s damaged armor directly leads to him casting Telekinesis on the plating to pry it open.",
+    "sent_23|sent_25": "His Telekinesis on the armor causes the plating to tear and lowers the bulette\u2019s armor class.",
+    "sent_23|sent_26": "After opening the armor, he follows up with Firebolt into the exposed gap, leading to the next attack.",
+    "sent_21|sent_22": "The missed attack contributes to the ongoing chaotic multi-sided melee described as the room becoming a three-way mess.",
+    "sent_24|sent_25": "Prying open the plating directly causes the armor to tear and lowers the bulette\u2019s AC.",
+    "sent_24|sent_26": "Opening the armor creates the exposed gap that Tiberius then uses for the Firebolt follow-up.",
+    "sent_25|sent_26": "Reducing the bulette\u2019s armor class creates the exposed opening that Tiberius then exploits with Firebolt."
+  }
+}

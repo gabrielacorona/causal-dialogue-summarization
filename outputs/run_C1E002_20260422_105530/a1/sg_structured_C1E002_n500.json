@@ -1,3 +1,2712 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:77dbea47111a2e0e102620601db0d69f23576e59bc49ebfce52d8321b3c03a0f
-size 102462
+{
+  "events": [
+    {
+      "id": "sent_0",
+      "description": "The episode opens with the cast reintroducing their characters through playful, over-the-top backstory monologues, each one framing the party member\u2019s personality and history in broad strokes."
+    },
+    {
+      "id": "sent_1",
+      "description": "Grog is presented as a battle-loving goliath barbarian with a soft spot for ale, wrestling, and Pike\u2019s kindness after being cast out by his herd."
+    },
+    {
+      "id": "sent_2",
+      "description": "Keyleth\u2019s story emphasizes her sheltered upbringing among the Ashari, her druidic gifts, and the weight of the Aramente, the journey that will determine whether she is worthy to lead."
+    },
+    {
+      "id": "sent_3",
+      "description": "Percy\u2019s tragic noble past is laid bare: the Briarwoods\u2019 violent coup in Whitestone, his sister\u2019s death during their escape, and the dark, vengeful dream that inspired him to invent firearms."
+    },
+    {
+      "id": "sent_4",
+      "description": "Scanlan\u2019s introduction leans into his vanity and charm, while also revealing the pain of his mother\u2019s death and his longing for love."
+    },
+    {
+      "id": "sent_5",
+      "description": "Tiberius is framed as a proud, ambitious dragonborn sorcerer from Draconia, obsessed with ancient artifacts and determined to explore the world."
+    },
+    {
+      "id": "sent_6",
+      "description": "Vax and Vex are introduced as half-elven twins shaped by rejection, loss, and survival, with Vax relying on cunning and blades, and Vex on tracking, hunting, and her bear companion."
+    },
+    {
+      "id": "sent_7",
+      "description": "After the character spotlights, Matt recaps the previous session: the party had been hired by Allura Vysoren to travel to Kraghammer and investigate the disappearance of Lady Kima of Vord, who had gone into the mines after sensing a dark evil below."
+    },
+    {
+      "id": "sent_8",
+      "description": "In Kraghammer, the group had already caused and survived a fair amount of chaos, eventually descending to the Greyspine Mines where they fought off goblins, ogres, and a bizarre multi-headed abomination that emerged from the depths."
+    },
+    {
+      "id": "sent_9",
+      "description": "Scanlan landed the killing blow with a lightning bolt, and the party now stands amid the aftermath of that battle."
+    },
+    {
+      "id": "sent_10",
+      "description": "Lord Nostoc Greyspine and several Carver guards arrive to acknowledge the party\u2019s success and summon them back to his office."
+    },
+    {
+      "id": "sent_11",
+      "description": "Before they go, Keyleth is still suffering from poison, and Vex casts Protection from Poison on her, allowing her to recover."
+    },
+    {
+      "id": "sent_12",
+      "description": "The group debates priorities\u2014Grog wants to keep exploring the hole in the mine, while others insist they need to speak with Greyspine and learn more about Lady Kima and the creatures."
+    },
+    {
+      "id": "sent_13",
+      "description": "They follow Nostoc back to his office, where he makes it clear that dwarves do not need outside help, but also offers the party a contract: investigate the source of the incursions, eliminate the creatures, and receive a substantial reward of 25,000 gold plus a bounty per beast scalp."
+    },
+    {
+      "id": "sent_14",
+      "description": "The party presses him for confirmation that Lady Kima may still be alive, and he admits she likely went into the mines and may still be down there."
+    },
+    {
+      "id": "sent_15",
+      "description": "The conversation turns into a negotiation."
+    },
+    {
+      "id": "sent_16",
+      "description": "Percy insists that sealing a deal with a drink is customary, and after a decent persuasion roll, Nostoc reluctantly agrees to share a sip of ale."
+    },
+    {
+      "id": "sent_17",
+      "description": "The party pours drinks from the barrel they had brought, and Scanlan uses the moment to perform a little flute accompaniment, earning inspiration and successfully sneaking extra ale into his wineskin."
+    },
+    {
+      "id": "sent_18",
+      "description": "The group toasts to the contract and to risking their lives for money."
+    },
+    {
+      "id": "sent_19",
+      "description": "They also learn a bit more about Nostoc\u2019s age and the ale\u2019s quality, and there\u2019s some joking about the mysterious \u201cBalgus\u201d brand."
+    },
+    {
+      "id": "sent_20",
+      "description": "The party asks for a short rest, and Matt allows them to step outside the office to recover."
+    },
+    {
+      "id": "sent_21",
+      "description": "Scanlan sings a \u201csong of rest,\u201d giving everyone extra healing, and Keyleth uses the opportunity to investigate the area for Hieris, the mine foreman."
+    },
+    {
+      "id": "sent_22",
+      "description": "Keyleth\u2019s investigation leads the party to a secondary building on the outskirts of the mining facility, where Hieris lives and oversees operations."
+    },
+    {
+      "id": "sent_23",
+      "description": "He is a friendly, portly dwarf with a chinstrap beard and a leather apron, and he happily answers their questions."
+    },
+    {
+      "id": "sent_24",
+      "description": "He explains that the mine has been dealing with incursions for five or six weeks, and that the creatures have become increasingly disturbing: goblins stitched together into screaming masses, unstable slimes and oozes, and even a duergar warped into a grotesque, many-eyed, many-mouthed form."
+    },
+    {
+      "id": "sent_25",
+      "description": "He confirms that the creatures are not undead, but seem to be alive and suffering some kind of horrific transformation."
+    },
+    {
+      "id": "sent_26",
+      "description": "He also notes that surface creatures have been appearing underground, which is unusual and suggests something is drawing them in."
+    },
+    {
+      "id": "sent_27",
+      "description": "The party mentions the multi-headed serpent they killed, and Hieris is impressed to learn that they were responsible."
+    },
+    {
+      "id": "sent_28",
+      "description": "The group asks Hieris about the mine layout, possible traps, and alternate entrances."
+    },
+    {
+      "id": "sent_29",
+      "description": "He provides a rough map of the mines and explains that many tunnels have been collapsed to contain the threats, forcing the workers to carve new routes as they go."
+    },
+    {
+      "id": "sent_30",
+      "description": "There are no secret entrances, and security is generally strong, though the incursions have clearly overwhelmed them."
+    },
+    {
+      "id": "sent_31",
+      "description": "The party also learns that Hieris\u2019s cousin, a carver, was killed by the duergar attack."
+    },
+    {
+      "id": "sent_32",
+      "description": "The conversation turns briefly sentimental, then back to logistics: the party asks whether a short rest restores spells, and Matt clarifies that only a long rest does."
+    },
+    {
+      "id": "sent_33",
+      "description": "Realizing they need to prepare properly before going deeper, they decide to buy potions and take a real nap before returning to the mines."
+    },
+    {
+      "id": "sent_34",
+      "description": "Before leaving, they chat a little more with Hieris."
+    },
+    {
+      "id": "sent_35",
+      "description": "He invites them to stay and eat dried fruit and meat, and the party jokes about his \u201cdiabetes\u201d and his affection for Vex\u2019s wink."
+    },
+    {
+      "id": "sent_36",
+      "description": "Grog, in a burst of generosity, throws Hieris a turkey leg and beef jerky from his bag of holding, which lands with a disgusting splat."
+    },
+    {
+      "id": "sent_37",
+      "description": "Tiberius cleans up the mess with prestidigitation and gives Hieris a parchment from his Scroll of Telescription, offering a magical way to contact them in an emergency."
+    },
+    {
+      "id": "sent_38",
+      "description": "Hieris is grateful, if a little wary of dragonborn magic, and the party heads out."
+    },
+    {
+      "id": "sent_39",
+      "description": "The next objective is House Thunderbrand, the arcane residence Tiberius had previously tried to enter."
+    },
+    {
+      "id": "sent_40",
+      "description": "The party discusses whether to shop first or go there immediately, and Tiberius insists they should check the house before it closes for the night."
+    },
+    {
+      "id": "sent_41",
+      "description": "They arrive at a striking, out-of-place estate in Kraghammer: a manicured green lawn, alabaster-and-gold architecture, domed roof, and four towers topped with blue crystals."
+    },
+    {
+      "id": "sent_42",
+      "description": "Keyleth notices stone sigils around the lawn and worries about traps or glyphs."
+    },
+    {
+      "id": "sent_43",
+      "description": "She tries to spot a bell or some other way to announce themselves, but rolls poorly and finds nothing useful."
+    },
+    {
+      "id": "sent_44",
+      "description": "Matt explains that the lawn is simply surrounded by magical stonework and lit by the city\u2019s ambient glow, with no obvious external light source."
+    },
+    {
+      "id": "sent_45",
+      "description": "The party debates how to approach, and Vax decides to test the front path by walking up to the door."
+    },
+    {
+      "id": "sent_46",
+      "description": "As soon as Vax crosses the threshold marked by the sigils, the house\u2019s defenses trigger."
+    },
+    {
+      "id": "sent_47",
+      "description": "A burst of blue arcane energy shocks him and throws him backward fifteen feet, leaving him stunned and singed."
+    },
+    {
+      "id": "sent_48",
+      "description": "The scene ends on the cliffhanger of the trap\u2019s damage, with the party now forced to reckon with the magical security around House Thunderbrand and whatever lies inside."
+    }
+  ],
+  "causal_links": [
+    {
+      "cause": "sent_2",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_0",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_0",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_45",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_45",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_45",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_46",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_46",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_47",
+      "effect": "sent_48",
+      "strength": "direct"
+    }
+  ],
+  "reasons": {
+    "sent_2|sent_22": "Keyleth\u2019s interest in the Aramente and druidic awareness leads her to investigate the area, which directs the party to Hieris\u2019s building.",
+    "sent_2|sent_33": "Learning about the mine\u2019s dangers and Keyleth\u2019s role in the Aramente helps motivate the party to prepare properly before going deeper, leading them to buy potions and rest.",
+    "sent_3|sent_0": "Percy\u2019s backstory is one of the character monologues in the opening reintroduction sequence.",
+    "sent_8|sent_9": "The battle in the mines directly results in Scanlan landing the killing blow and the party being left in its aftermath.",
+    "sent_8|sent_10": "After surviving the fight in Greyspine Mines, the party\u2019s success prompts Lord Nostoc Greyspine and guards to arrive and summon them to his office.",
+    "sent_8|sent_12": "The aftermath of the mine battle leads the party to debate whether to keep exploring or speak with Greyspine about the creatures and Lady Kima.",
+    "sent_8|sent_13": "Because they descended into the mines and fought the incursions, they follow Nostoc and are offered a contract to investigate and eliminate the creatures.",
+    "sent_8|sent_14": "The mine situation and their discussion with Nostoc lead the party to ask whether Lady Kima may still be alive.",
+    "sent_8|sent_20": "After the negotiation and discussion in the mines, the party asks for a short rest before continuing.",
+    "sent_8|sent_21": "The short rest enables Scanlan\u2019s song of rest and gives Keyleth time to investigate for Hieris.",
+    "sent_8|sent_22": "Keyleth\u2019s investigation during the rest leads the party to Hieris\u2019s building.",
+    "sent_8|sent_23": "Arriving at Hieris\u2019s building results in meeting Hieris, who answers their questions.",
+    "sent_8|sent_24": "Their questions to Hieris prompt him to explain the mine\u2019s recent incursions and the disturbing creatures.",
+    "sent_8|sent_25": "Hieris\u2019s explanation about the creatures leads him to clarify that they are alive and transformed, not undead.",
+    "sent_8|sent_26": "Continuing the discussion with Hieris leads to the observation that surface creatures are appearing underground.",
+    "sent_8|sent_27": "When the party mentions the serpent they killed, Hieris reacts with impressed acknowledgment.",
+    "sent_8|sent_28": "After learning about the incursions, the party asks Hieris about the mine layout, traps, and alternate entrances.",
+    "sent_8|sent_29": "Their questions about the mine layout lead Hieris to provide a rough map and explain the collapsed tunnels.",
+    "sent_8|sent_30": "The discussion of entrances and security leads to the conclusion that there are no secret entrances and that security has been overwhelmed.",
+    "sent_8|sent_31": "The conversation with Hieris leads to the revelation that his cousin was killed by the duergar attack.",
+    "sent_8|sent_32": "After the sentimental discussion with Hieris, the party asks about rest mechanics and learns only a long rest restores spells.",
+    "sent_8|sent_33": "Learning that a short rest is insufficient causes the party to decide to buy potions and take a real nap before returning.",
+    "sent_8|sent_34": "Before leaving, they continue chatting with Hieris.",
+    "sent_8|sent_35": "That final chat leads Hieris to invite them to eat, and the party jokes with him.",
+    "sent_8|sent_36": "The friendly exchange prompts Grog to give Hieris food from his bag of holding.",
+    "sent_8|sent_37": "Grog\u2019s messy gift leads Tiberius to clean it up and offer Hieris a magical contact parchment.",
+    "sent_8|sent_38": "After the exchange and gift, Hieris is grateful and the party heads out.",
+    "sent_8|sent_39": "Leaving Hieris and the mines leads the party to set House Thunderbrand as their next objective.",
+    "sent_8|sent_40": "Once House Thunderbrand becomes the objective, the party debates whether to shop first or go immediately.",
+    "sent_8|sent_41": "Choosing to go to House Thunderbrand leads them to arrive at the estate.",
+    "sent_8|sent_42": "Seeing the estate causes Keyleth to notice the stone sigils and worry about traps.",
+    "sent_8|sent_43": "Her concern leads her to look for a bell or other way to announce themselves.",
+    "sent_8|sent_45": "After debating how to approach the house, Vax decides to test the front path by walking up to the door.",
+    "sent_8|sent_46": "Vax crossing the threshold directly triggers the house\u2019s defenses.",
+    "sent_8|sent_47": "The triggered defenses cause the blue arcane blast that knocks Vax back and stuns him.",
+    "sent_8|sent_48": "The trap\u2019s damage leaves the party facing the magical security around House Thunderbrand, ending the scene on a cliffhanger.",
+    "sent_0|sent_1": "The opening character reintroduction directly introduces Grog\u2019s backstory and traits.",
+    "sent_0|sent_2": "The opening character reintroduction directly introduces Keyleth\u2019s backstory and traits.",
+    "sent_0|sent_3": "The opening character reintroduction directly introduces Percy\u2019s backstory and traits.",
+    "sent_0|sent_4": "The opening character reintroduction directly introduces Scanlan\u2019s backstory and traits.",
+    "sent_0|sent_5": "The opening character reintroduction directly introduces Tiberius\u2019s backstory and traits.",
+    "sent_0|sent_6": "The opening character reintroduction directly introduces Vax and Vex\u2019s backstory and traits.",
+    "sent_1|sent_0": "sent_1 is one of the character introductions that the episode opens with, so it is part of the reintroduction sequence described in sent_0.",
+    "sent_6|sent_45": "Vax and Vex\u2019s introduction as the twins who rely on cunning and blades sets up Vax later taking the lead to test the house\u2019s front path.",
+    "sent_6|sent_46": "Vax\u2019s decision to approach the door directly causes him to cross the sigil threshold, which triggers the house\u2019s defenses.",
+    "sent_6|sent_47": "Crossing the threshold directly leads to the arcane blast that shocks and throws Vax backward.",
+    "sent_6|sent_48": "The triggered trap and Vax\u2019s injury create the cliffhanger and force the party to deal with House Thunderbrand\u2019s security.",
+    "sent_5|sent_39": "Tiberius\u2019s interest in ancient artifacts and exploration leads into the next objective being House Thunderbrand, which he had previously tried to enter.",
+    "sent_5|sent_40": "His determination to explore the world and interest in the house motivates the party\u2019s discussion about going there immediately, and Tiberius argues they should check it before it closes.",
+    "sent_5|sent_41": "Tiberius\u2019s prior attempt to enter House Thunderbrand leads the party to arrive at that estate next.",
+    "sent_4|sent_17": "Scanlan\u2019s introduction establishes his charm and vanity, which directly leads into his later opportunistic behavior during the drinking moment.",
+    "sent_4|sent_18": "His longing for love and social charm help set up the party\u2019s convivial toast and drinking celebration.",
+    "sent_9|sent_10": "The battle\u2019s end and the party\u2019s success prompt Lord Nostoc and the guards to arrive and summon them.",
+    "sent_9|sent_12": "After the fight, the party debates what to do next, including whether to keep exploring or speak with Greyspine.",
+    "sent_9|sent_13": "Their decision to follow Nostoc leads directly to the office meeting and contract offer.",
+    "sent_9|sent_14": "Once in the office, the discussion about the mission leads them to ask whether Lady Kima may still be alive.",
+    "sent_9|sent_15": "The questioning and contract discussion naturally turn the meeting into a negotiation.",
+    "sent_9|sent_16": "The negotiation leads Percy to insist on sealing the deal with a drink, prompting Nostoc to agree.",
+    "sent_9|sent_17": "The shared drink setup enables Scanlan to perform and sneak extra ale.",
+    "sent_9|sent_18": "The drinking and contract agreement lead the group to toast to the deal.",
+    "sent_9|sent_19": "The drinking conversation leads to more talk about Nostoc\u2019s age, the ale, and the Balgus joke.",
+    "sent_9|sent_20": "After the office meeting and aftermath, the party asks for a short rest.",
+    "sent_9|sent_21": "The short rest allows Scanlan\u2019s song of rest and gives Keyleth time to investigate Hieris.",
+    "sent_9|sent_22": "Keyleth\u2019s investigation directly leads them to Hieris\u2019s building.",
+    "sent_9|sent_23": "Arriving at Hieris\u2019s place leads to meeting and speaking with him.",
+    "sent_9|sent_24": "Their questions prompt Hieris to explain the mine\u2019s incursions and the creatures they\u2019ve seen.",
+    "sent_9|sent_25": "His explanation about the creatures leads him to clarify that they are alive, not undead.",
+    "sent_9|sent_26": "Continuing the discussion about the incursions leads him to mention surface creatures appearing underground.",
+    "sent_9|sent_27": "When the party mentions the serpent they killed, Hieris reacts to that information.",
+    "sent_9|sent_28": "Their interest in the mine\u2019s dangers leads them to ask about layout, traps, and alternate entrances.",
+    "sent_9|sent_29": "That question prompts Hieris to provide a rough map and explain the collapsed tunnels.",
+    "sent_9|sent_30": "The discussion of entrances and security leads to the conclusion that there are no secret entrances and that security is overwhelmed.",
+    "sent_9|sent_31": "The ongoing conversation with Hieris reveals that his cousin was killed in the duergar attack.",
+    "sent_9|sent_32": "After the sentimental exchange, the party asks about rest mechanics, leading to Matt\u2019s clarification.",
+    "sent_9|sent_33": "Learning that only a long rest restores spells leads them to decide to buy potions and nap before returning.",
+    "sent_9|sent_34": "Before leaving, they continue chatting with Hieris.",
+    "sent_9|sent_35": "That extra chat leads to Hieris inviting them to eat and the party joking with him.",
+    "sent_9|sent_36": "The friendly exchange prompts Grog to toss Hieris food from his bag.",
+    "sent_9|sent_37": "Grog\u2019s messy gift leads Tiberius to clean it up and offer a magical contact parchment.",
+    "sent_9|sent_38": "After the exchange and gift, Hieris is grateful and the party leaves.",
+    "sent_9|sent_39": "Leaving Hieris\u2019s area leads to the next objective being House Thunderbrand.",
+    "sent_9|sent_40": "Once House Thunderbrand is the objective, the party debates whether to shop first or go immediately.",
+    "sent_9|sent_41": "Choosing to go there leads them to arrive at the estate.",
+    "sent_9|sent_42": "Seeing the estate causes Keyleth to notice the sigils and worry about traps.",
+    "sent_9|sent_43": "Her concern leads her to look for a bell or other way to announce themselves.",
+    "sent_9|sent_44": "Her failed search prompts Matt to explain the lawn\u2019s magical stonework and lighting.",
+    "sent_9|sent_45": "With no clear entrance, the party debates how to approach and Vax decides to test the front path.",
+    "sent_9|sent_46": "Vax walking up to the door causes him to cross the sigil threshold and trigger the defenses.",
+    "sent_9|sent_47": "Crossing the threshold directly causes the blue arcane blast that hits Vax.",
+    "sent_9|sent_48": "The trap\u2019s damage leaves the party facing the cliffhanger about House Thunderbrand\u2019s security.",
+    "sent_11|sent_12": "Vex curing Keyleth\u2019s poison lets the party continue debating what to do next.",
+    "sent_11|sent_13": "Once Keyleth recovers, the group can proceed to follow Nostoc and negotiate the contract.",
+    "sent_12|sent_13": "Debating whether to keep exploring or speak with Greyspine leads directly to the party following the latter course and meeting him for a contract.",
+    "sent_12|sent_14": "Their decision to talk with Greyspine leads them to ask about Lady Kima, prompting his admission that she may still be alive.",
+    "sent_12|sent_15": "The back-and-forth over priorities and the contract naturally develops into a negotiation.",
+    "sent_12|sent_20": "After resolving priorities and the discussion with Greyspine, the party decides they need a short rest before continuing.",
+    "sent_12|sent_33": "The debate about whether to press on or prepare more leads, after learning they need a long rest, to buying potions and taking a real nap.",
+    "sent_12|sent_39": "Once they decide to prepare and then continue, the next objective becomes House Thunderbrand.",
+    "sent_12|sent_40": "The choice of next objective leads the party to discuss whether to shop first or go to House Thunderbrand immediately.",
+    "sent_12|sent_45": "Their debate about how to approach the house leads Vax to test the front path by walking up to the door.",
+    "sent_12|sent_46": "Vax\u2019s decision to walk onto the marked path directly triggers the house\u2019s defenses.",
+    "sent_12|sent_47": "Crossing the threshold causes the arcane trap to fire and blast him backward.",
+    "sent_12|sent_48": "The trap\u2019s activation and damage leave the party confronting the house\u2019s magical security, ending the scene on that cliffhanger.",
+    "sent_15|sent_16": "The negotiation leads Percy to invoke the custom of sealing a deal with a drink, prompting Nostoc to agree to share ale.",
+    "sent_15|sent_17": "Once the negotiation includes drinking, the party pours drinks and Scanlan uses the moment to perform and sneak extra ale.",
+    "sent_15|sent_18": "The drink-sharing and agreement on terms culminate in the group toasting the contract.",
+    "sent_15|sent_19": "The negotiation over ale and the shared drinking prompt further discussion about Nostoc\u2019s age, the ale, and the Balgus joke.",
+    "sent_18|sent_19": "The toast and drinking lead directly into more conversation about Nostoc\u2019s age, ale quality, and the Balgus joke.",
+    "sent_18|sent_20": "After toasting and negotiating, the party asks for a short rest to recover.",
+    "sent_18|sent_21": "The short rest enables Scanlan\u2019s song of rest and Keyleth\u2019s investigation.",
+    "sent_18|sent_22": "Keyleth\u2019s investigation leads the party to Hieris\u2019s building.",
+    "sent_18|sent_23": "Arriving at Hieris\u2019s place causes the introduction of Hieris and his response to the party.",
+    "sent_18|sent_24": "Talking with Hieris leads him to explain the mine\u2019s recent incursions and the strange creatures.",
+    "sent_18|sent_25": "Hieris\u2019s explanation of the creatures naturally leads to his clarification that they are alive, not undead.",
+    "sent_18|sent_26": "His discussion of the incursions leads him to note the unusual appearance of surface creatures underground.",
+    "sent_18|sent_27": "The party\u2019s discussion of what they killed prompts Hieris to react with impressed recognition.",
+    "sent_18|sent_28": "Their conversation with Hieris leads the party to ask about the mine layout and possible entrances.",
+    "sent_18|sent_29": "Their questions prompt Hieris to provide a rough map and explain the collapsed tunnels.",
+    "sent_18|sent_30": "The map discussion leads to the conclusion that there are no secret entrances and that security has been overwhelmed.",
+    "sent_18|sent_31": "The ongoing conversation with Hieris reveals that his cousin was killed in the duergar attack.",
+    "sent_18|sent_32": "After the sentimental exchange, the party asks about rest mechanics, continuing the same conversation.",
+    "sent_18|sent_33": "Learning that only a long rest restores spells leads them to decide to buy potions and take a real nap.",
+    "sent_18|sent_34": "Before leaving, they continue chatting with Hieris.",
+    "sent_18|sent_35": "That extra chat leads to Hieris inviting them to eat and the party joking with him.",
+    "sent_18|sent_36": "The friendly exchange prompts Grog to give Hieris food from his bag of holding.",
+    "sent_18|sent_37": "Grog\u2019s messy gift leads Tiberius to clean it up and offer Hieris a magical contact parchment.",
+    "sent_18|sent_38": "After the gift and cleanup, Hieris responds gratefully and the party leaves.",
+    "sent_18|sent_39": "Leaving Hieris and the mines leads to the next objective being House Thunderbrand.",
+    "sent_18|sent_40": "Once House Thunderbrand becomes the objective, the party debates whether to shop first or go immediately.",
+    "sent_18|sent_41": "Choosing to go to House Thunderbrand leads them to arrive at the estate.",
+    "sent_18|sent_42": "Seeing the estate leads Keyleth to notice the sigils and worry about traps.",
+    "sent_18|sent_43": "Her concern prompts her to look for a bell or other way to announce themselves.",
+    "sent_18|sent_44": "Her failed search leads Matt to clarify the nature of the lawn and lighting.",
+    "sent_18|sent_45": "After assessing the approach, the party debates how to proceed and Vax decides to test the front path.",
+    "sent_18|sent_46": "Vax walking onto the threshold directly triggers the house\u2019s defenses.",
+    "sent_18|sent_47": "The triggered defenses cause the burst of arcane energy that hits Vax.",
+    "sent_18|sent_48": "Vax being blasted by the trap leaves the party facing the consequences and cliffhanger.",
+    "sent_10|sent_13": "Nostoc arriving to acknowledge the party\u2019s success directly leads to him escorting them back to his office and offering the contract.",
+    "sent_10|sent_14": "Once in Nostoc\u2019s office, the party presses him about Lady Kima, prompting his admission that she may still be alive.",
+    "sent_10|sent_15": "Nostoc\u2019s offer and the party\u2019s questions turn the meeting into a negotiation.",
+    "sent_10|sent_16": "The negotiation leads Percy to push for a ceremonial drink, which gets Nostoc to agree to share ale.",
+    "sent_10|sent_17": "After Nostoc agrees to drink, the party pours ale and Scanlan uses the moment to perform and sneak extra ale.",
+    "sent_10|sent_18": "The shared drinking and contract discussion culminate in the group toasting to the deal.",
+    "sent_10|sent_19": "The drinking conversation leads to further talk about Nostoc\u2019s age, the ale, and the Balgus joke.",
+    "sent_10|sent_20": "After the office meeting and drinking, the party asks for a short rest.",
+    "sent_10|sent_21": "The short rest allows Scanlan to sing a song of rest and Keyleth to use the downtime to investigate for Hieris.",
+    "sent_10|sent_22": "Keyleth\u2019s investigation during the rest leads them to Hieris\u2019s building.",
+    "sent_10|sent_23": "Arriving at Hieris\u2019s place leads to meeting him and hearing his friendly introduction.",
+    "sent_10|sent_24": "Hieris answering their questions leads to his explanation of the mine\u2019s recent incursions and the strange creatures.",
+    "sent_10|sent_25": "His description of the creatures leads him to clarify that they are alive, not undead.",
+    "sent_10|sent_26": "His account of the incursions leads him to note that surface creatures are appearing underground.",
+    "sent_10|sent_27": "The party mentioning the serpent they killed leads Hieris to react with impressed recognition.",
+    "sent_10|sent_28": "After learning about the threats, the party asks Hieris about the mine layout and possible entrances.",
+    "sent_10|sent_29": "Their questions about the mine layout lead Hieris to provide a rough map and explain the collapsed tunnels.",
+    "sent_10|sent_30": "Discussion of entrances and security leads to his statement that there are no secret entrances and that security has been overwhelmed.",
+    "sent_10|sent_31": "The conversation with Hieris leads to the revelation that his cousin was killed by the duergar attack.",
+    "sent_10|sent_32": "The sentimental turn in the conversation leads the party to ask about rest and spell recovery.",
+    "sent_10|sent_33": "Learning that only a long rest restores spells leads them to decide to buy potions and take a real nap.",
+    "sent_10|sent_34": "Before leaving, they continue chatting with Hieris.",
+    "sent_10|sent_35": "That extra chat leads Hieris to invite them to eat and prompts the joking banter.",
+    "sent_10|sent_36": "The friendly exchange leads Grog to give Hieris food from his bag of holding.",
+    "sent_10|sent_37": "Grog\u2019s messy gift leads Tiberius to clean it up and offer Hieris a magical contact parchment.",
+    "sent_10|sent_38": "After the gift and cleanup, Hieris is grateful and the party heads out.",
+    "sent_10|sent_39": "Leaving Hieris and the mines leads to the next objective being House Thunderbrand.",
+    "sent_10|sent_40": "Once House Thunderbrand becomes the objective, the party debates whether to shop first or go immediately.",
+    "sent_10|sent_41": "Choosing to go to House Thunderbrand leads them to arrive at the estate.",
+    "sent_10|sent_42": "Seeing the estate leads Keyleth to notice the sigils and worry about traps.",
+    "sent_10|sent_43": "Her concern about the entrance leads her to look for a bell or other way to announce themselves.",
+    "sent_10|sent_44": "Her failed search prompts Matt to explain the lawn\u2019s magical stonework and lighting.",
+    "sent_10|sent_45": "After debating how to approach, Vax decides to test the front path.",
+    "sent_10|sent_46": "Vax walking onto the marked threshold directly triggers the house\u2019s defenses.",
+    "sent_10|sent_47": "The triggered defenses cause the burst of arcane energy that shocks and throws Vax back.",
+    "sent_10|sent_48": "Vax being blasted by the trap creates the cliffhanger and forces the party to confront the house\u2019s security.",
+    "sent_13|sent_14": "Nostoc\u2019s contract prompts the party to ask whether Lady Kima may still be alive, leading to his confirmation.",
+    "sent_13|sent_15": "The offer of a contract and the party\u2019s questions turn the discussion into a negotiation.",
+    "sent_13|sent_16": "Once the negotiation begins, Percy pushes the customary drink ritual, leading Nostoc to share ale.",
+    "sent_13|sent_17": "The shared drink setup enables the party to pour drinks and Scanlan to perform, sneaking extra ale.",
+    "sent_13|sent_18": "After the drinks and negotiation, the group toasts to the contract and their reward.",
+    "sent_13|sent_19": "The drinking and conversation about the ale naturally lead to more discussion of Nostoc\u2019s age, the ale\u2019s quality, and the Balgus joke.",
+    "sent_13|sent_20": "After agreeing to the contract and drinking, the party asks for a short rest before continuing.",
+    "sent_13|sent_21": "The short rest request leads to Scanlan\u2019s song of rest and Keyleth\u2019s chance to investigate Hieris.",
+    "sent_13|sent_22": "Keyleth\u2019s investigation directly leads the party to Hieris\u2019s building.",
+    "sent_13|sent_23": "Arriving at Hieris\u2019s place leads to his introduction and willingness to answer questions.",
+    "sent_13|sent_24": "Hieris\u2019s willingness to talk leads him to explain the nature and timeline of the mine incursions.",
+    "sent_13|sent_25": "His explanation of the creatures leads to the clarification that they are alive, not undead.",
+    "sent_13|sent_26": "Continuing the discussion leads Hieris to note surface creatures appearing underground.",
+    "sent_13|sent_27": "The party\u2019s mention of the serpent they killed leads Hieris to react with impressed acknowledgment.",
+    "sent_13|sent_28": "Once talking with Hieris, the party asks about the mine layout, traps, and alternate entrances.",
+    "sent_13|sent_29": "Their questions about the mine layout lead Hieris to provide a rough map and explain the collapsed tunnels.",
+    "sent_13|sent_30": "The discussion of entrances and security leads to the conclusion that there are no secret entrances and that security has been overwhelmed.",
+    "sent_13|sent_31": "The conversation with Hieris leads to the revelation that his cousin was killed by the duergar attack.",
+    "sent_13|sent_32": "After the sentimental talk, the party asks about rest mechanics, prompting Matt\u2019s clarification.",
+    "sent_13|sent_33": "Learning that only a long rest restores spells leads the party to decide to buy potions and sleep before returning.",
+    "sent_13|sent_34": "Before leaving, they continue chatting with Hieris.",
+    "sent_13|sent_35": "That extra chat leads to Hieris inviting them to eat and the party joking with him.",
+    "sent_13|sent_36": "The friendly exchange leads Grog to give Hieris food from his bag of holding.",
+    "sent_13|sent_37": "Grog\u2019s messy gift prompts Tiberius to clean it up and offer Hieris a magical contact parchment.",
+    "sent_13|sent_38": "After the gift and cleanup, Hieris is grateful and the party departs.",
+    "sent_13|sent_39": "Leaving Hieris and the mines leads to the next objective being House Thunderbrand.",
+    "sent_13|sent_40": "Once House Thunderbrand becomes the objective, the party debates whether to shop first or go immediately.",
+    "sent_13|sent_41": "Choosing to go to House Thunderbrand leads them to arrive at the estate.",
+    "sent_13|sent_42": "Seeing the estate leads Keyleth to notice the sigils and worry about traps.",
+    "sent_13|sent_43": "Her concern about how to approach leads her to look for a bell or announcement method.",
+    "sent_13|sent_44": "Her search prompts Matt to explain the lawn\u2019s magical stonework and lighting.",
+    "sent_13|sent_45": "After debating how to approach, Vax decides to test the front path.",
+    "sent_13|sent_46": "Vax walking onto the marked threshold directly triggers the house defenses.",
+    "sent_13|sent_47": "The triggered defenses cause the burst of arcane energy that shocks and throws Vax back.",
+    "sent_13|sent_48": "Vax being blasted by the trap sets up the cliffhanger about the house\u2019s security and what lies inside.",
+    "sent_17|sent_18": "Pouring drinks and Scanlan\u2019s performance directly lead to the group toasting the contract and their risky bargain.",
+    "sent_17|sent_19": "The drinking and ale-sharing prompt further discussion about Nostoc\u2019s age, the ale, and the Balgus joke.",
+    "sent_7|sent_8": "The recap of being hired to investigate Lady Kima directly leads into the prior-session events in Kraghammer and the mines.",
+    "sent_7|sent_9": "The recap of the mission and mine battle naturally leads to the immediate aftermath where Scanlan lands the killing blow.",
+    "sent_7|sent_10": "After the battle aftermath, the local lord and guards arrive to acknowledge the party and summon them.",
+    "sent_7|sent_11": "Once the guards arrive and before leaving, Keyleth\u2019s poison is treated.",
+    "sent_7|sent_12": "The mission briefing about Lady Kima and the mines leads to the party debating whether to keep exploring or seek Greyspine.",
+    "sent_7|sent_13": "That debate leads them to follow Nostoc back to his office, where he offers the contract.",
+    "sent_7|sent_14": "Nostoc\u2019s contract discussion prompts the party to ask whether Lady Kima may still be alive.",
+    "sent_7|sent_15": "Their questions and Nostoc\u2019s responses turn the exchange into a negotiation.",
+    "sent_7|sent_16": "Once the conversation becomes a negotiation, Percy pushes the drink custom and Nostoc agrees to share ale.",
+    "sent_7|sent_17": "The shared drink setup enables the party to pour drinks and Scanlan to use the moment for his flute-and-ale trick.",
+    "sent_7|sent_18": "After the drinks and negotiation, the group toasts to the contract.",
+    "sent_7|sent_19": "The drinking and toasting lead to more joking conversation about Nostoc and the ale.",
+    "sent_7|sent_20": "After the negotiation and conversation, the party asks for a short rest.",
+    "sent_7|sent_21": "The short rest allows Scanlan\u2019s song of rest and gives Keyleth time to investigate for Hieris.",
+    "sent_7|sent_22": "Keyleth\u2019s investigation directly leads the party to Hieris\u2019s building.",
+    "sent_7|sent_23": "Arriving at Hieris\u2019s place leads to meeting him and learning his demeanor.",
+    "sent_7|sent_24": "Hieris answering their questions leads to his explanation of the mine\u2019s incursions and creature mutations.",
+    "sent_7|sent_25": "His description of the creatures leads him to clarify they are alive, not undead.",
+    "sent_7|sent_26": "His account of the incursions leads to the observation that surface creatures are being drawn underground.",
+    "sent_7|sent_27": "The party mentioning the serpent they killed leads Hieris to react with impressed recognition.",
+    "sent_7|sent_28": "After learning about the threats, the party asks Hieris about the mine layout and entrances.",
+    "sent_7|sent_29": "Their questions about the layout lead Hieris to provide a rough map and explain the collapsed tunnels.",
+    "sent_7|sent_30": "The discussion of entrances and security leads to the conclusion that there are no secret entrances and that security has been overwhelmed.",
+    "sent_7|sent_31": "The conversation with Hieris leads to the revelation that his cousin was killed in the duergar attack.",
+    "sent_7|sent_32": "The sentimental turn and logistics discussion lead to the question about whether a short rest restores spells.",
+    "sent_7|sent_33": "Learning that only a long rest restores spells leads the party to decide to buy potions and nap before returning.",
+    "sent_7|sent_34": "Before leaving, they continue chatting with Hieris.",
+    "sent_7|sent_35": "That extra chat leads to Hieris inviting them to eat and the party joking with him.",
+    "sent_7|sent_36": "The friendly exchange leads Grog to give Hieris food from his bag of holding.",
+    "sent_7|sent_37": "Grog\u2019s messy gift prompts Tiberius to clean it up and offer a magical contact parchment.",
+    "sent_7|sent_38": "After the gift and cleanup, Hieris thanks them and the party leaves.",
+    "sent_7|sent_39": "Leaving Hieris and the mines leads to the next objective being House Thunderbrand.",
+    "sent_7|sent_40": "Once House Thunderbrand is the objective, the party debates whether to shop first or go immediately.",
+    "sent_7|sent_41": "Choosing to go to House Thunderbrand leads them to arrive at the estate.",
+    "sent_7|sent_42": "Seeing the estate leads Keyleth to notice the sigils and worry about traps.",
+    "sent_7|sent_43": "Her concern leads her to look for a bell or other way to announce themselves.",
+    "sent_7|sent_44": "Her failed search prompts Matt to explain the lawn\u2019s magical stonework and lighting.",
+    "sent_7|sent_45": "After assessing the approach, the party debates how to proceed and Vax decides to test the front path.",
+    "sent_7|sent_46": "Vax walking up to the door directly triggers the house\u2019s defenses.",
+    "sent_7|sent_47": "The triggered defenses cause the burst of arcane energy that knocks Vax back.",
+    "sent_7|sent_48": "Vax being blasted by the trap leaves the party facing the cliffhanger about House Thunderbrand\u2019s security.",
+    "sent_14|sent_33": "Learning that Lady Kima may still be in the mines motivates the party to prepare properly before going deeper, leading them to buy potions and rest.",
+    "sent_16|sent_17": "Percy\u2019s insistence on sealing the deal with a drink directly leads the party to pour drinks and toast, with Scanlan using the moment to play flute and sneak ale.",
+    "sent_16|sent_18": "The drink-sharing negotiation results in the group toasting to the contract and their risky reward.",
+    "sent_16|sent_19": "Sharing ale with Nostoc leads to discussion of his age, the ale\u2019s quality, and the Balgus joke.",
+    "sent_20|sent_21": "Requesting a short rest directly leads to Matt allowing them to recover, after which Scanlan\u2019s song of rest and Keyleth\u2019s investigation occur.",
+    "sent_20|sent_33": "The short rest reveals they need a long rest to regain spells, which causes the party to decide to buy potions and take a real nap before continuing.",
+    "sent_19|sent_20": "Learning about Nostoc\u2019s ale and the joking around helps wrap up the negotiation scene, after which the party asks for a short rest.",
+    "sent_19|sent_21": "The discussion of Nostoc\u2019s ale and the Balgus joke continues into the post-negotiation downtime, where Scanlan\u2019s rest song and Keyleth\u2019s investigation happen.",
+    "sent_25|sent_26": "Confirming the creatures are alive and transformed supports Hieris\u2019s next point that surface creatures are being drawn underground, suggesting a living source or influence.",
+    "sent_25|sent_27": "His explanation of the creatures prompts the party to bring up the multi-headed serpent they killed, leading to Hieris\u2019s reaction.",
+    "sent_25|sent_28": "After learning the creatures are alive and transformed, the party continues questioning Hieris about the mine\u2019s layout and defenses.",
+    "sent_25|sent_29": "The request for mine layout and entrances leads Hieris to provide a rough map and explain the collapsed tunnels.",
+    "sent_25|sent_30": "His description of the mine\u2019s condition and the incursions leads into the clarification that there are no secret entrances and security has been overwhelmed.",
+    "sent_23|sent_24": "His willingness to answer their questions enables Hieris to explain the mine\u2019s incursions and the creatures they\u2019ve been seeing.",
+    "sent_23|sent_25": "Because he answers their questions, he can clarify that the creatures are alive and undergoing horrific transformation.",
+    "sent_23|sent_26": "His explanation of the incursions leads to the additional detail that surface creatures are appearing underground.",
+    "sent_23|sent_27": "Since he is answering their questions, the party can mention the serpent they killed and prompt his impressed response.",
+    "sent_23|sent_28": "His openness to questions directly leads the party to ask about the mine layout, traps, and alternate entrances.",
+    "sent_23|sent_29": "Their question about the mine layout and entrances causes Hieris to provide a rough map and explain the collapsed tunnels.",
+    "sent_23|sent_30": "His explanation of the mine\u2019s layout and security leads to the conclusion that there are no secret entrances and that the incursions have overwhelmed them.",
+    "sent_23|sent_31": "Because the conversation is open and informative, the party learns about Hieris\u2019s cousin being killed in the duergar attack.",
+    "sent_23|sent_32": "His willingness to answer their questions keeps the conversation going until it turns to rest and spell recovery logistics.",
+    "sent_23|sent_34": "Since he is friendly and answering their questions, the party continues chatting with him before leaving.",
+    "sent_23|sent_35": "That continued chat leads Hieris to invite them to eat and prompts the party\u2019s joking banter.",
+    "sent_23|sent_36": "The friendly exchange and invitation to eat prompt Grog to offer Hieris food from his bag.",
+    "sent_23|sent_37": "Grog\u2019s messy food gift creates the situation that Tiberius cleans up and then uses to give Hieris a contact parchment.",
+    "sent_23|sent_38": "After the conversation and gifts, the party heads out.",
+    "sent_21|sent_22": "Keyleth\u2019s investigation in sent_21 directly leads the party to Hieris\u2019s building.",
+    "sent_21|sent_23": "Finding Hieris in sent_22 enables the conversation where he is introduced and answers questions.",
+    "sent_21|sent_24": "Once they speak with Hieris, he explains the mine incursions and creature mutations.",
+    "sent_21|sent_25": "Hieris\u2019s explanation in the conversation leads to his confirmation that the creatures are alive, not undead.",
+    "sent_21|sent_26": "Continuing the same discussion with Hieris leads to his observation about surface creatures appearing underground.",
+    "sent_21|sent_27": "During the Hieris conversation, the party mentions the serpent they killed, prompting his impressed reaction.",
+    "sent_21|sent_28": "After talking with Hieris, the party asks him about the mine layout, traps, and entrances.",
+    "sent_21|sent_29": "Their questions about the mine layout lead Hieris to provide a rough map and explain the collapsed tunnels.",
+    "sent_21|sent_30": "The discussion of entrances and security leads to Hieris stating there are no secret entrances and that security is strong.",
+    "sent_21|sent_31": "The ongoing conversation with Hieris leads to the revelation that his cousin was killed by the duergar attack.",
+    "sent_21|sent_32": "After the sentimental talk with Hieris, the party asks about resting and spell recovery.",
+    "sent_21|sent_33": "Learning that only a long rest restores spells leads the party to decide to buy potions and take a real nap.",
+    "sent_21|sent_34": "Before leaving, the party continues chatting with Hieris.",
+    "sent_21|sent_35": "That final chat leads Hieris to invite them to eat and the party to joke with him.",
+    "sent_21|sent_36": "The friendly exchange leads Grog to throw Hieris food from his bag of holding.",
+    "sent_21|sent_37": "After the food mishap, Tiberius cleans it up and gives Hieris a contact parchment.",
+    "sent_21|sent_38": "Once the exchange with Hieris is finished, the party heads out.",
+    "sent_26|sent_28": "Learning that surface creatures are being drawn underground prompts the party to ask Hieris about the mine layout, traps, and alternate entrances to understand how the incursions are happening.",
+    "sent_26|sent_29": "Hieris\u2019s note that something is drawing surface creatures in leads directly to his explanation of the mine map and collapsed tunnels as the party investigates the threat\u2019s access routes.",
+    "sent_26|sent_30": "His observation about unusual surface creatures being drawn underground supports the conclusion that the mine\u2019s defenses have been overwhelmed, leading to the discussion of security and lack of secret entrances.",
+    "sent_29|sent_30": "The rough map and explanation of collapsed tunnels directly support the conclusion that there are no secret entrances and that security has been overwhelmed.",
+    "sent_29|sent_33": "Learning the mine routes are blocked and dangerous helps the party decide they need to prepare properly before going deeper, leading them to buy potions and rest.",
+    "sent_22|sent_23": "Finding Hieris\u2019s building leads directly to meeting him there.",
+    "sent_22|sent_24": "Once they reach Hieris, he explains the mine\u2019s incursions and the creatures they\u2019ve been facing.",
+    "sent_22|sent_25": "His explanation of the creatures leads to the clarification that they are alive, not undead.",
+    "sent_22|sent_26": "His report on the incursions leads to the observation that surface creatures are being drawn underground.",
+    "sent_22|sent_27": "After meeting Hieris, the party brings up the serpent they killed, prompting his reaction.",
+    "sent_22|sent_28": "Being at Hieris\u2019s office allows the party to ask him about the mine layout and entrances.",
+    "sent_22|sent_29": "Their questions about the mine layout lead Hieris to provide a rough map and explain the collapsed tunnels.",
+    "sent_22|sent_30": "Discussing entrances and security leads to the information that there are no secret entrances and that security has been overwhelmed.",
+    "sent_22|sent_31": "The conversation with Hieris leads to the revelation that his cousin was killed in the duergar attack.",
+    "sent_22|sent_32": "After talking with Hieris, the discussion shifts to rest and spell recovery.",
+    "sent_22|sent_33": "Learning they need a long rest leads the party to decide to buy potions and nap before returning.",
+    "sent_22|sent_34": "Before leaving Hieris, they continue chatting with him a bit more.",
+    "sent_22|sent_35": "That extra chat leads to Hieris inviting them to eat and the ensuing jokes.",
+    "sent_22|sent_36": "The friendly exchange leads Grog to offer food from his bag of holding.",
+    "sent_22|sent_37": "Grog\u2019s messy gift prompts Tiberius to clean it up and give Hieris a contact parchment.",
+    "sent_22|sent_38": "After the farewell exchange, the party heads out.",
+    "sent_22|sent_39": "Leaving Hieris and heading out sets up the next objective being House Thunderbrand.",
+    "sent_22|sent_40": "Once House Thunderbrand is the next objective, the party debates whether to shop first or go immediately.",
+    "sent_22|sent_41": "Deciding to go to House Thunderbrand leads them to arrive at the estate.",
+    "sent_22|sent_42": "Arriving at the estate leads Keyleth to notice the sigils and worry about traps.",
+    "sent_22|sent_43": "Her concern about the entrance leads her to look for a bell or way to announce themselves.",
+    "sent_22|sent_44": "Her failed search prompts Matt to explain the lawn\u2019s magical stonework and lighting.",
+    "sent_22|sent_45": "After assessing the approach, the party debates how to enter and Vax chooses to test the front path.",
+    "sent_22|sent_46": "Vax walking up to the door directly triggers the house\u2019s defenses.",
+    "sent_22|sent_47": "The triggered defenses cause the arcane blast that hits and throws Vax back.",
+    "sent_22|sent_48": "Vax being blasted by the trap leaves the party facing the cliffhanger about the house\u2019s security.",
+    "sent_27|sent_31": "Mentioning the serpent prompts Hieris to share additional information about the mine\u2019s casualties, including his cousin\u2019s death.",
+    "sent_27|sent_32": "The discussion of the serpent and mine conditions leads the conversation to shift into broader questions and logistics, including rest and spell recovery.",
+    "sent_27|sent_33": "Learning more about the mine\u2019s dangers and Hieris\u2019s report motivates the party to prepare properly before going deeper.",
+    "sent_24|sent_25": "Hieris\u2019s explanation of the creatures\u2019 transformations follows directly from his description of the incursions and examples in the source.",
+    "sent_24|sent_26": "After describing the transformed creatures, he adds that surface creatures are appearing underground, as part of the same explanation of the mine\u2019s strange incursions.",
+    "sent_24|sent_27": "His account of the disturbing creatures leads the party to mention the multi-headed serpent they killed, prompting his reaction.",
+    "sent_24|sent_28": "The details about the incursions motivate the party to ask Hieris about the mine layout, traps, and alternate entrances.",
+    "sent_24|sent_29": "His answers about the mine\u2019s condition and threats lead him to provide a rough map and explain the collapsed tunnels.",
+    "sent_24|sent_30": "The discussion of mine security and collapsed routes naturally continues into his statement that there are no secret entrances and that the incursions have overwhelmed them.",
+    "sent_24|sent_31": "The conversation about the mine\u2019s attacks leads to the revelation that Hieris\u2019s cousin was killed by the duergar attack.",
+    "sent_24|sent_32": "After learning more about the mine and its dangers, the conversation shifts into logistics about resting and spell recovery.",
+    "sent_24|sent_33": "Learning that only a long rest restores spells causes the party to decide they need to buy potions and take a real nap before returning.",
+    "sent_24|sent_34": "After deciding to prepare properly, they linger and chat a little more with Hieris before leaving.",
+    "sent_24|sent_35": "That extra time with Hieris leads to his invitation to eat and the party\u2019s joking banter.",
+    "sent_24|sent_36": "The friendly exchange prompts Grog to offer food from his bag of holding.",
+    "sent_24|sent_37": "Grog\u2019s messy food gift leads Tiberius to clean it up and then give Hieris a magical contact parchment.",
+    "sent_24|sent_38": "After the exchange and gift, Hieris thanks them and the party departs.",
+    "sent_32|sent_33": "Learning that only a long rest restores spells makes the party decide they need to prepare properly, buy potions, and take a real nap before continuing.",
+    "sent_28|sent_29": "Asking Hieris about the mine layout and alternate entrances leads him to provide a rough map and explain tunnel collapses.",
+    "sent_28|sent_30": "The question about possible traps and entrances prompts Hieris to say there are no secret entrances and that security is strong.",
+    "sent_31|sent_33": "Learning that Hieris\u2019s cousin was killed underscores the danger in the mines, prompting the party to prepare more carefully before going deeper.",
+    "sent_30|sent_33": "Learning there are no secret entrances and that the mine\u2019s security has been overwhelmed leads the party to decide they need to prepare properly, buy potions, and rest before going deeper.",
+    "sent_33|sent_20": "Realizing they need to prepare properly before going deeper leads them to ask for a short rest.",
+    "sent_33|sent_21": "The short rest enables Scanlan\u2019s song of rest and gives Keyleth time to investigate for Hieris.",
+    "sent_33|sent_22": "Keyleth\u2019s investigation directly leads the party to Hieris\u2019s building.",
+    "sent_34|sent_35": "After deciding to stay a bit longer, they continue chatting with Hieris, which leads to his invitation to eat dried fruit and meat.",
+    "sent_34|sent_36": "The continued conversation and joking with Hieris prompts Grog to give him food from the bag of holding.",
+    "sent_34|sent_37": "Grog\u2019s messy food gift creates the splat that Tiberius then cleans up and follows by offering the contact parchment.",
+    "sent_34|sent_38": "Once the exchange with Hieris is finished, the party leaves.",
+    "sent_36|sent_37": "Grog\u2019s messy food toss prompts Tiberius to clean up the splat and then offer Hieris the magical contact parchment.",
+    "sent_36|sent_38": "After the mess is cleaned up and the contact parchment is given, Hieris thanks them and the party leaves.",
+    "sent_38|sent_39": "After leaving Hieris, the party\u2019s next objective becomes House Thunderbrand.",
+    "sent_38|sent_40": "Because they head out from Hieris, they then discuss whether to shop first or go to House Thunderbrand immediately.",
+    "sent_38|sent_41": "Their decision to go to House Thunderbrand leads them to arrive at the estate.",
+    "sent_38|sent_42": "Arriving at the house prompts Keyleth to inspect the lawn for traps or glyphs.",
+    "sent_38|sent_43": "Her concern about the sigils leads her to look for a bell or other way to announce themselves.",
+    "sent_38|sent_44": "The attempt to assess the exterior results in Matt explaining the magical stonework and lighting.",
+    "sent_38|sent_45": "After examining the approach, the party debates how to proceed and Vax chooses to walk up to the door.",
+    "sent_38|sent_46": "Vax\u2019s decision to test the front path directly causes him to cross the threshold and trigger the defenses.",
+    "sent_38|sent_47": "Crossing the threshold activates the trap, which shocks and throws Vax back.",
+    "sent_38|sent_48": "The trap\u2019s damage creates the cliffhanger and forces the party to deal with House Thunderbrand\u2019s security.",
+    "sent_35|sent_36": "Hieris\u2019s invitation to stay and eat prompts Grog to offer him food.",
+    "sent_35|sent_37": "The ongoing friendly chat leads Tiberius to clean up the mess and give Hieris a contact parchment.",
+    "sent_35|sent_38": "After the exchange of food and the contact gift, Hieris thanks them and the party leaves.",
+    "sent_39|sent_40": "Once House Thunderbrand becomes the next objective, the party immediately debates whether to shop first or head there now.",
+    "sent_39|sent_41": "Choosing House Thunderbrand as the next objective leads directly to the party traveling to the estate.",
+    "sent_39|sent_42": "Arriving at the house prompts Keyleth to inspect the grounds and notice possible traps.",
+    "sent_39|sent_43": "Seeing the estate and its entrance leads Keyleth to look for a bell or other way to announce themselves.",
+    "sent_39|sent_44": "The party\u2019s arrival at the estate leads Matt to describe the surrounding magical stonework and lighting.",
+    "sent_39|sent_45": "After assessing the house, the party debates how to approach, and Vax decides to test the front path.",
+    "sent_39|sent_46": "Vax walking up to the door causes him to cross the threshold marked by the sigils, triggering the defenses.",
+    "sent_39|sent_47": "The triggered defenses directly blast Vax with arcane energy and knock him back.",
+    "sent_39|sent_48": "The trap\u2019s attack leaves the party facing the consequences and cliffhanger around House Thunderbrand's security.",
+    "sent_37|sent_38": "Giving Hieris the magical contact parchment helps conclude the interaction, leading to his gratitude and the party leaving.",
+    "sent_37|sent_39": "After finishing with Hieris and heading out, the narrative moves to the next objective, House Thunderbrand.",
+    "sent_40|sent_41": "Tiberius\u2019s insistence to go before the house closes leads the party to head to House Thunderbrand next.",
+    "sent_40|sent_42": "Going to the house prompts Keyleth to inspect the grounds and notice possible traps.",
+    "sent_40|sent_43": "Their arrival and concern about the entrance lead Keyleth to look for a bell or announcement method.",
+    "sent_40|sent_45": "After debating how to approach the house, the party\u2019s decision-making leads Vax to test the front path.",
+    "sent_40|sent_46": "Vax walking up to the door directly triggers the house\u2019s defenses.",
+    "sent_40|sent_47": "The triggered defenses cause the burst of arcane energy that hits Vax.",
+    "sent_40|sent_48": "The trap\u2019s activation and damage create the cliffhanger forcing the party to deal with the house\u2019s security.",
+    "sent_43|sent_44": "Her failed attempt to find a bell leads Matt to clarify the house\u2019s exterior lighting and magical stonework.",
+    "sent_43|sent_45": "After failing to find an announcement method, the party debates how to approach the house, leading Vax to test the front path.",
+    "sent_43|sent_46": "Vax\u2019s decision to walk up to the door directly triggers the house\u2019s defenses.",
+    "sent_43|sent_47": "Crossing the threshold causes the arcane trap to shock and throw Vax back.",
+    "sent_43|sent_48": "The failed approach and triggered trap set up the cliffhanger about House Thunderbrand\u2019s security.",
+    "sent_45|sent_46": "Vax decides to test the front path by walking up to the door, which directly leads to him crossing the threshold and triggering the house defenses.",
+    "sent_45|sent_47": "His decision to approach the door causes the magical trap to activate and shock him.",
+    "sent_45|sent_48": "Vax triggering the defenses creates the cliffhanger and forces the party to deal with House Thunderbrand's security.",
+    "sent_42|sent_43": "Noticing the sigils prompts Keyleth to look for a bell or other way to announce themselves.",
+    "sent_42|sent_45": "Her concern about traps or glyphs contributes to the party debating how to approach the house.",
+    "sent_42|sent_46": "The sigils she notices are the marked threshold that later triggers the house defenses when Vax crosses it.",
+    "sent_42|sent_47": "The triggered defenses directly cause the burst of arcane energy that hits Vax.",
+    "sent_42|sent_48": "Her warning about possible traps leads into the confrontation with House Thunderbrand's magical security and the cliffhanger.",
+    "sent_41|sent_42": "Arriving at the estate prompts Keyleth to inspect the lawn for sigils and possible traps.",
+    "sent_41|sent_43": "Seeing the unusual estate leads Keyleth to look for a bell or other way to announce themselves.",
+    "sent_41|sent_44": "The party\u2019s arrival at the house sets up Matt\u2019s explanation of the lawn\u2019s magical stonework and lighting.",
+    "sent_41|sent_45": "After arriving and assessing the property, the party debates how to approach the house.",
+    "sent_41|sent_46": "Vax\u2019s decision to approach the door follows from the party arriving at the estate and testing its entrance.",
+    "sent_41|sent_47": "Crossing the threshold at the estate directly triggers the house\u2019s defenses and causes the blast.",
+    "sent_41|sent_48": "The arrival at House Thunderbrand leads into the confrontation with its security and the cliffhanger.",
+    "sent_46|sent_47": "Vax crossing the sigil-marked threshold directly triggers the house\u2019s defenses, causing the arcane blast and knockback.",
+    "sent_46|sent_48": "The triggered trap and resulting damage force the party to confront the house\u2019s magical security, leading into the cliffhanger.",
+    "sent_44|sent_41": "The explanation of the lawn and ambient glow directly describes the estate they then arrive at.",
+    "sent_44|sent_42": "Seeing the magical stonework and lack of obvious lighting leads Keyleth to worry about traps or glyphs.",
+    "sent_44|sent_43": "The unusual, trap-like surroundings prompt her to look for a bell or other way to announce themselves.",
+    "sent_44|sent_45": "The unclear, potentially trapped approach leads the party to debate how to proceed, with Vax testing the path.",
+    "sent_44|sent_46": "The sigils and magical stonework are the threshold Vax crosses, which triggers the house defenses.",
+    "sent_44|sent_47": "Once the defenses trigger, the blue arcane blast shocks and throws Vax back.",
+    "sent_44|sent_48": "The revealed magical security and resulting trap damage create the cliffhanger and force the party to reckon with the house's defenses.",
+    "sent_47|sent_48": "The arcane blast injures Vax and directly creates the cliffhanger where the party must deal with House Thunderbrand's defenses."
+  }
+}

@@ -1,3 +1,344 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:ec8a4987e32db6829a852458514da97299c708a467a56bc31207fb1a0f50aee9
-size 9076
+{
+  "events": [
+    {
+      "id": "sent_0",
+      "description": "The promos were cut short due to technical difficulties."
+    },
+    {
+      "id": "sent_1",
+      "description": "The cast all introduce themselves."
+    },
+    {
+      "id": "sent_2",
+      "description": "Matt announces that the game Pillars of Eternity just launched."
+    },
+    {
+      "id": "sent_3",
+      "description": "Both Matt and Liam voice characters in it."
+    },
+    {
+      "id": "sent_4",
+      "description": "Final Fantasy Type-0 is also out; Orion voices Nine and Matt voices Trey."
+    },
+    {
+      "id": "sent_5",
+      "description": "Laura plays a character in Tales from the Borderlands, which just released Episode 2."
+    },
+    {
+      "id": "sent_6",
+      "description": "\"The party was hired to go into Kraghammer seeking Lady Kima of Vord, who is a renowned folk hero, a halfling paladin, much-renowned follower of Bahamut, the platinum dragon of justice and good."
+    },
+    {
+      "id": "sent_7",
+      "description": "[\nShe] went on a vision quest, apparently seeing some sort of evil brewing beneath Kraghammer, and went on her own to seek it and destroy it."
+    },
+    {
+      "id": "sent_8",
+      "description": "[ But she] hadn't been seen for many weeks, months even since, so the party has then gone to Kraghammer attempting to locate her."
+    },
+    {
+      "id": "sent_9",
+      "description": "\"After some conversing, some brawling, [and] some interesting circumstances they found information that she disappeared into the mithral mines just underneath the lower circle of Kraghammer."
+    },
+    {
+      "id": "sent_10",
+      "description": "They've since battled a few creatures; apparently these strange monstrosities are coming out of the mines recently and they've had dwarven miners being taken and disappearing."
+    },
+    {
+      "id": "sent_11",
+      "description": "[\nThe party] went trudging into the mines, found one of the series of tunnels that had broken into the mines from some other source, encountered a few umber hulks, were ambushed by some duergar which are subterranean dark ashen-gray messed up dwarves, and an intellect devourer which proceeded to blast Grog, reduce his intelligence to zero and leave him catatonic and brain dead.\" In a subterranean cavern with a deep underground river, Grog has collapsed face-down on the ground drooling, and all but one duergar has been destroyed."
+    },
+    {
+      "id": "sent_12",
+      "description": "The rest of the party catches up to him."
+    },
+    {
+      "id": "sent_13",
+      "description": "Vex and Keyleth slap Grog across the face a few times."
+    },
+    {
+      "id": "sent_14",
+      "description": "When they get no response, Scanlan says, \"Someone, quick, draw a dick on his face.\" Percy tries a medical examination, and finds that Grog has suffered very little physical damage."
+    },
+    {
+      "id": "sent_15",
+      "description": "Regarding the creature that attacked Grog, Tiberius explains, \"It's clear that when that brain-thing hit Grog with his zapper-thing that it rendered him unconscious."
+    },
+    {
+      "id": "sent_16",
+      "description": "I would assume that it is a magical creature just based on the attack alone.\"\nVex and Scanlan sarcastically thank Tiberius for his explanation."
+    },
+    {
+      "id": "sent_17",
+      "description": "Keyleth thinks she might have heard of a spell that can cure Grog, but she'd have to pull out her books and relearn it."
+    },
+    {
+      "id": "sent_18",
+      "description": "Grog slowly flatulates."
+    },
+    {
+      "id": "sent_19",
+      "description": "\"\nAnother ass cloud; lovely.\" \nNot getting anywhere with Grog, the party interrogates the surviving female duergar."
+    },
+    {
+      "id": "sent_20",
+      "description": "She is bald, has a nasty, pale, sunken face, clouded eyes\u2014no visible pupils\u2014, and her teeth are yellow, gnarled, and sharp."
+    },
+    {
+      "id": "sent_21",
+      "description": "She is coughing up blood and has a wound in her shoulder from the fight."
+    },
+    {
+      "id": "sent_22",
+      "description": "Scanlan suggests they should heal her, but Vax and Vex disagree."
+    },
+    {
+      "id": "sent_23",
+      "description": "\"\nWe'll heal her after she talks,\" retorts Vex."
+    },
+    {
+      "id": "sent_24",
+      "description": "Vax puts his dagger to the duergar's throat and holds her while his sister questions her."
+    },
+    {
+      "id": "sent_25",
+      "description": "Vax is tempted to press his blade at her throat."
+    },
+    {
+      "id": "sent_26",
+      "description": "Percy fires his gun off into the distance and presses the hot barrel to the duergar's shoulder wound, cauterizing it."
+    }
+  ],
+  "causal_links": [
+    {
+      "cause": "sent_2",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_25",
+      "strength": "direct"
+    }
+  ],
+  "metadata": {
+    "pre_filter_links": 161,
+    "post_filter_links": 45,
+    "filter_model": "gpt-5.4-mini"
+  }
+}

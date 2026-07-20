@@ -1,3 +1,1916 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:8926c9e2ece3d4ffb8bd3a1bcb49c50c29f086ff3a9e102a16d76a5206d87d42
-size 73695
+{
+  "events": [
+    {
+      "id": "sent_0",
+      "description": "The party\u2019s first real movement into the story begins with a quick reset from Matthew Mercer, who welcomes viewers to the inaugural streamed episode of Critical Role and explains that what follows is a continuation of the group\u2019s long-running home game."
+    },
+    {
+      "id": "sent_1",
+      "description": "Before play resumes, the cast introduces their characters through stylized backstory videos, each one framing the heroes with a mix of melodrama, humor, and just enough self-awareness to set the tone for the campaign."
+    },
+    {
+      "id": "sent_2",
+      "description": "Grog Strongjaw is introduced as a towering goliath barbarian whose life is defined by appetite, violence, and ale."
+    },
+    {
+      "id": "sent_3",
+      "description": "Beneath the bluster, though, his story reveals a gentler impulse: he once spared an elderly gnome and was punished for it, only to be saved in turn by Pike, the gnome cleric who became his closest friend."
+    },
+    {
+      "id": "sent_4",
+      "description": "Keyleth\u2019s introduction paints her as a shy, awkward half-elven druid from the Air Ashari, burdened by the expectations of leadership and the sacred duty of the Aramente, a journey meant to prove her worth as a future tribal head."
+    },
+    {
+      "id": "sent_5",
+      "description": "Percy\u2019s backstory is darker and more tragic: a noble son of Whitestone whose family was slaughtered in a coup by the Briarwoods, leaving him to survive exile, trauma, and eventually a dream of vengeance that inspires him to invent his first gun."
+    },
+    {
+      "id": "sent_6",
+      "description": "Scanlan\u2019s introduction is pure swagger and innuendo, presenting him as a vain, charming gnome bard with a painful past and a lifelong hunger for love, applause, and attention."
+    },
+    {
+      "id": "sent_7",
+      "description": "Tiberius Stormwind is framed as a proud, ambitious dragonborn sorcerer from Draconia, a prodigy who grew bored with court life and set out in search of legendary artifacts and hidden truths."
+    },
+    {
+      "id": "sent_8",
+      "description": "Vax\u2019ildan and Vex\u2019ahlia are introduced as half-elven twins shaped by rejection and loss, forced to rely on each other after their mother\u2019s death and their home\u2019s destruction, with Vax becoming a nimble rogue and Vex a skilled ranger with her bear companion, Trinket."
+    },
+    {
+      "id": "sent_9",
+      "description": "Once the introductions end, Mercer explains the campaign\u2019s transition from Pathfinder to 5th edition and notes some of the house rules and custom mechanics, especially Percy\u2019s gunslinger abilities."
+    },
+    {
+      "id": "sent_10",
+      "description": "He also mentions Ashley Johnson\u2019s absence, since Pike\u2019s player is away in London accepting a BAFTA, and briefly discusses the show\u2019s donation setup and the charity 826LA."
+    },
+    {
+      "id": "sent_11",
+      "description": "After the cast introduces themselves at the table, Mercer recaps the previous adventure: the party had saved Emon from a demonic insurrection, been rewarded with a keep, and then been approached by Allura Vysoren on behalf of Lady Kima of Vord."
+    },
+    {
+      "id": "sent_12",
+      "description": "Kima had vanished while investigating a dark vision tied to evil stirring beneath Kraghammer, and the party had traveled there under official paperwork after surviving an ambush by goliath barbarians\u2014an encounter Grog defused by recognizing one of the attackers as an old ally."
+    },
+    {
+      "id": "sent_13",
+      "description": "The group enters Kraghammer, an immense underground dwarven city carved into a three-tiered cylindrical mountain interior."
+    },
+    {
+      "id": "sent_14",
+      "description": "The city is lit by strange crimson stone and centered around a massive forge."
+    },
+    {
+      "id": "sent_15",
+      "description": "The party quickly realizes they need lodging and information, and Tiberius, the only one fluent in Dwarvish besides Pike, handles the initial conversation with the guards."
+    },
+    {
+      "id": "sent_16",
+      "description": "They are directed first toward the Pig Pits, which turns out to be exactly as unpleasant as it sounds, and then toward the Iron Hearth Tavern, a more respectable place to stay."
+    },
+    {
+      "id": "sent_17",
+      "description": "The tavern is loud, smoky, and full of dwarven revelry, with a built-in brawling circle and a low ceiling that makes Grog uncomfortable."
+    },
+    {
+      "id": "sent_18",
+      "description": "The dwarves immediately take notice of the outsiders, but instead of hostility, they offer drinks and welcome them in."
+    },
+    {
+      "id": "sent_19",
+      "description": "Vax makes a grand gesture by buying a round for the entire tavern, instantly winning the room over and earning the attention of Adra, the tavern\u2019s sharp-tongued, capable proprietor."
+    },
+    {
+      "id": "sent_20",
+      "description": "She confirms that the party can rent rooms upstairs and explains that the city\u2019s social order is tightly controlled by the Carvers, Kraghammer\u2019s lawkeeping military class."
+    },
+    {
+      "id": "sent_21",
+      "description": "She also gives them useful information: Lady Kima had been staying at the Firebrook Inn, and the mines below the city\u2014especially the Keystone Quarry, the mithral mine run by House Greyspine\u2014have been troubled by goblins and something worse."
+    },
+    {
+      "id": "sent_22",
+      "description": "Adra warns them that outsiders should stay on the upper levels unless they have proper business, and she identifies House Thunderbrand as the city\u2019s center of arcane study and enchantment."
+    },
+    {
+      "id": "sent_23",
+      "description": "The party begins to piece together their next steps."
+    },
+    {
+      "id": "sent_24",
+      "description": "They know they need to find Lady Kima, and they also need to learn more about Lord Nostoc Greyspine, the powerful dwarf tied to the mines and the city\u2019s business interests."
+    },
+    {
+      "id": "sent_25",
+      "description": "They discuss whether to rest first, whether to investigate the Firebrook Inn, and whether to approach Greyspine directly or seek a dwarf intermediary."
+    },
+    {
+      "id": "sent_26",
+      "description": "Grog, naturally, wants to solve things through drinking and fighting, and the group decides to use him as the face of their next social maneuver."
+    },
+    {
+      "id": "sent_27",
+      "description": "They approach Balgus, the tavern\u2019s legendary undefeated champion and brewery owner, who is found half-asleep at the bar."
+    },
+    {
+      "id": "sent_28",
+      "description": "Scanlan uses a bit of magic and performance to wake him, and Grog tries to establish rapport through shared appreciation of scars and strength."
+    },
+    {
+      "id": "sent_29",
+      "description": "The first attempt falters, but Vex and Keyleth step in with flattery and charm, and Balgus eventually warms enough to talk."
+    },
+    {
+      "id": "sent_30",
+      "description": "Balgus proves to be a blunt, proud dwarf with a deep dislike for the Greyspines."
+    },
+    {
+      "id": "sent_31",
+      "description": "He confirms that he owns the city\u2019s only brewery and that his drinks are exported across Tal\u2019Dorei."
+    },
+    {
+      "id": "sent_32",
+      "description": "When the party asks how to get in good with House Greyspine, he explains that they should not arrive empty-handed; a gift is customary."
+    },
+    {
+      "id": "sent_33",
+      "description": "He offers them a rare and expensive barrel of thistle branch dark blood wine, a prized vintage he personally crafted over four years."
+    },
+    {
+      "id": "sent_34",
+      "description": "The party hesitates at the 500 gold price tag, but after some quick bargaining and the revelation that they possess a sealed cup of dragon blood, they strike a trade."
+    },
+    {
+      "id": "sent_35",
+      "description": "Balgus accepts the blood as a worthy exchange and sends Adra to fetch the barrel, which is revealed to be an ornate, gold-trimmed masterpiece of dwarven craftsmanship."
+    },
+    {
+      "id": "sent_36",
+      "description": "He tells them that if this gift doesn\u2019t get them through the door, he\u2019ll eat his shoe."
+    },
+    {
+      "id": "sent_37",
+      "description": "The only problem is that the barrel is too large to fit in the bag of holding, prompting a brief and chaotic side discussion about the party\u2019s inventory, including the unfortunate memory of a small ox they once stuffed into the bag and the long-forgotten fate of a troll\u2019s severed appendage."
+    },
+    {
+      "id": "sent_38",
+      "description": "With the wine secured, the party asks Adra for directions to Greyspine Manor."
+    },
+    {
+      "id": "sent_39",
+      "description": "She sends one of her younger barmaids to guide them outside, where he points across the central ring of Kraghammer toward the residential district."
+    },
+    {
+      "id": "sent_40",
+      "description": "He describes the manor as a black marble estate with gold veining, wrought iron gates, and a statue of the current Ironkeeper in the front yard."
+    },
+    {
+      "id": "sent_41",
+      "description": "With that, the party finally has a destination: Greyspine Manor, where they hope to gain an audience, learn more about the mines, and continue their search for Lady Kima and the evil stirring beneath the city."
+    }
+  ],
+  "causal_links": [
+    {
+      "cause": "sent_2",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_41",
+      "strength": "direct"
+    }
+  ],
+  "reasons": {
+    "sent_2|sent_3": "Grog\u2019s introduction as violent and boisterous is followed by the reveal of his gentler past, which directly elaborates on that character setup.",
+    "sent_0|sent_1": "Mercer\u2019s reset and introduction of the streamed episode directly leads into the cast\u2019s character introductions.",
+    "sent_0|sent_9": "After the opening introductions, Mercer explains the rules transition and house mechanics.",
+    "sent_0|sent_10": "The same opening reset also leads into Mercer\u2019s housekeeping notes about Ashley\u2019s absence and the donation setup.",
+    "sent_1|sent_9": "After the character introductions finish, Mercer moves on to explain the campaign\u2019s system transition and house rules.",
+    "sent_1|sent_10": "The end of the introductions also leads Mercer to mention Pike\u2019s player\u2019s absence and the donation/charity setup.",
+    "sent_1|sent_11": "Once the cast introductions are done, Mercer recaps the previous adventure at the table.",
+    "sent_4|sent_23": "Keyleth\u2019s introduction is part of the character introductions, which leads into the party beginning to piece together their next steps.",
+    "sent_4|sent_24": "Her introduction is one of the character backstories that sets up the party\u2019s later goals and planning.",
+    "sent_4|sent_25": "The character introductions, including Keyleth\u2019s, precede the group discussing their options and next steps.",
+    "sent_3|sent_1": "Grog\u2019s backstory is part of the character introductions that the cast presents before play resumes.",
+    "sent_3|sent_2": "This sentence is the broader introduction of Grog, of which the spared-gnome story is a detail.",
+    "sent_5|sent_9": "Percy\u2019s backstory introduces his gunslinger origin, which Mercer then references when explaining the campaign\u2019s custom mechanics, especially Percy\u2019s gunslinger abilities.",
+    "sent_8|sent_1": "Vax and Vex\u2019s introduction is part of the cast\u2019s character backstory videos.",
+    "sent_6|sent_9": "Scanlan\u2019s character introduction is part of the cast\u2019s pre-play introductions, which leads into Mercer explaining the rules and campaign transition once the introductions end.",
+    "sent_6|sent_10": "His introduction occurs during the same pre-play setup where Mercer also notes Pike\u2019s absence and the charity details.",
+    "sent_12|sent_13": "After surviving the ambush and traveling under official paperwork, the party arrives in Kraghammer.",
+    "sent_12|sent_15": "Their arrival in Kraghammer leads them to seek lodging and information, prompting the guard interaction.",
+    "sent_12|sent_23": "Kima\u2019s disappearance and the ambush set up the party\u2019s need to figure out their next steps.",
+    "sent_12|sent_24": "The missing Kima and the Kraghammer lead directly to the party identifying Kima and Greyspine as their goals.",
+    "sent_12|sent_25": "Those goals prompt the group to discuss whether to rest, investigate, or approach Greyspine.",
+    "sent_12|sent_26": "Their discussion of how to proceed leads them to choose Grog as the face of the next social maneuver.",
+    "sent_10|sent_11": "Mentioning Pike\u2019s absence and the donation setup naturally follows the cast/episode introduction and leads into Mercer\u2019s recap of the prior adventure.",
+    "sent_7|sent_9": "Tiberius is introduced in the character backstory segment, which is followed by Mercer explaining the rules and system changes after the introductions.",
+    "sent_7|sent_15": "Because Tiberius is fluent in Dwarvish, he handles the party\u2019s initial conversation with the guards when they need lodging and information in Kraghammer.",
+    "sent_7|sent_24": "Tiberius\u2019s introduction as a curious seeker of hidden truths fits the party\u2019s later need to investigate Greyspine and the city\u2019s mysteries, helping motivate that line of inquiry.",
+    "sent_7|sent_25": "His role in the party\u2019s information-gathering contributes to the discussion of whether to rest, investigate, or approach Greyspine directly.",
+    "sent_14|sent_15": "The city\u2019s underground layout and forge-centered setting prompt the party to seek lodging and information, leading them to speak with the guards.",
+    "sent_14|sent_16": "After entering the city, the party is directed toward places to stay, which leads to the Pig Pits and then the Iron Hearth Tavern.",
+    "sent_14|sent_17": "Being led to the Iron Hearth Tavern results in the description of its loud, smoky interior and brawling circle.",
+    "sent_14|sent_18": "The tavern setting causes the dwarves to notice and welcome the outsiders with drinks.",
+    "sent_14|sent_19": "The welcoming tavern atmosphere enables Vax to buy a round and win over the room, drawing Adra\u2019s attention.",
+    "sent_14|sent_20": "Adra\u2019s attention from the tavern interaction leads her to explain room rental and the city\u2019s social order.",
+    "sent_14|sent_21": "Once Adra is talking with the party, she provides key information about Kima\u2019s location and the troubled mines.",
+    "sent_14|sent_22": "Adra\u2019s continued guidance leads her to warn them about upper levels and identify House Thunderbrand.",
+    "sent_14|sent_23": "The information from Adra and the city context causes the party to start planning their next steps.",
+    "sent_14|sent_24": "Their planning leads them to conclude they need to find Lady Kima and learn more about Greyspine.",
+    "sent_14|sent_25": "Knowing those goals prompts the party to debate resting, investigating Firebrook Inn, or approaching Greyspine.",
+    "sent_14|sent_26": "Their discussion of how to proceed leads them to choose Grog as the face of the next social maneuver.",
+    "sent_14|sent_27": "Choosing Grog and seeking a dwarf intermediary leads them to approach Balgus at the bar.",
+    "sent_14|sent_28": "Approaching Balgus causes Scanlan and Grog to try waking and befriending him.",
+    "sent_14|sent_29": "The initial rapport attempt falters, which leads Vex and Keyleth to step in and eventually get Balgus talking.",
+    "sent_14|sent_30": "Once Balgus talks, his personality and dislike of the Greyspines are revealed.",
+    "sent_14|sent_31": "The conversation with Balgus leads him to confirm his brewery ownership and export reach.",
+    "sent_14|sent_32": "Because the party asks how to get in good with House Greyspine, Balgus explains that a gift is customary.",
+    "sent_14|sent_33": "His advice about needing a gift leads him to offer the rare barrel of wine as a possible tribute.",
+    "sent_14|sent_34": "The offered wine and its price prompt bargaining, which leads to the trade using the sealed cup of dragon blood.",
+    "sent_14|sent_35": "The successful trade causes Balgus to accept the blood and have Adra fetch the barrel.",
+    "sent_14|sent_36": "After giving them the barrel, Balgus boasts that the gift will get them through the door or he\u2019ll eat his shoe.",
+    "sent_14|sent_37": "Receiving the oversized barrel creates the inventory problem and the chaotic bag-of-holding discussion.",
+    "sent_14|sent_38": "With the wine secured, the party asks Adra for directions to Greyspine Manor.",
+    "sent_14|sent_39": "Adra\u2019s directions lead her to send a barmaid outside to guide them toward the residential district.",
+    "sent_14|sent_40": "The guided trip outside leads to the description of Greyspine Manor\u2019s appearance.",
+    "sent_14|sent_41": "Getting the directions and manor description gives the party a destination and next objective.",
+    "sent_13|sent_14": "Entering Kraghammer leads directly to the description of the city\u2019s appearance and layout.",
+    "sent_13|sent_15": "Once they enter the city, the party realizes they need lodging and information and begins interacting with the guards.",
+    "sent_13|sent_16": "Their need for lodging and directions causes them to be sent first to the Pig Pits and then the Iron Hearth Tavern.",
+    "sent_13|sent_17": "Arriving at the Iron Hearth Tavern leads to its description as loud, smoky, and full of dwarven revelry.",
+    "sent_13|sent_18": "Being outsiders in the tavern leads the dwarves to notice them and offer drinks instead of hostility.",
+    "sent_13|sent_23": "After entering the city and getting oriented, the party starts piecing together their next steps.",
+    "sent_13|sent_24": "Their arrival in Kraghammer and need to investigate the city leads them to identify Lady Kima and Greyspine as priorities.",
+    "sent_13|sent_25": "Once they know their goals in the city, they discuss possible next actions like resting or investigating.",
+    "sent_13|sent_26": "Their discussion of next steps leads them to decide to use Grog as the face of the social approach.",
+    "sent_13|sent_27": "Choosing Grog as the face of the maneuver leads them to approach Balgus at the tavern.",
+    "sent_9|sent_10": "After Mercer explains the rules and campaign transition, he continues with additional housekeeping about Ashley\u2019s absence and the donation setup.",
+    "sent_9|sent_11": "The explanation of the campaign transition comes right before Mercer moves on to recap the previous adventure after the introductions.",
+    "sent_11|sent_12": "Mercer\u2019s recap of the prior adventure includes Kima\u2019s disappearance and the party\u2019s earlier journey to Kraghammer.",
+    "sent_11|sent_13": "The recap of being sent to Kraghammer leads into the party arriving in that city.",
+    "sent_11|sent_15": "After the recap, the party\u2019s situation in Kraghammer prompts them to seek lodging and information.",
+    "sent_11|sent_23": "The recap of Kima and the mission sets up the party beginning to plan their next steps.",
+    "sent_11|sent_24": "Because Mercer reminds them Kima is missing and tied to the mission, the party identifies finding her as a goal.",
+    "sent_11|sent_25": "Knowing their objectives leads the group to discuss possible next actions.",
+    "sent_18|sent_19": "The dwarves welcoming the outsiders and offering drinks enables Vax to buy a round and win the room over.",
+    "sent_18|sent_20": "Their friendly reception leads to Adra explaining the room rental and city social order.",
+    "sent_18|sent_21": "Once welcomed, Adra is able to share information about Kima and the mines.",
+    "sent_18|sent_22": "Her conversation with the party continues into warnings about the upper levels and House Thunderbrand.",
+    "sent_18|sent_23": "The welcoming atmosphere and information from the dwarves help the party start planning their next steps.",
+    "sent_18|sent_24": "That planning leads them to identify Lady Kima and Greyspine as their key objectives.",
+    "sent_18|sent_25": "Knowing those objectives prompts the group to discuss their options for what to do next.",
+    "sent_18|sent_26": "Their discussion of next steps leads them to choose Grog as the face of the social approach.",
+    "sent_18|sent_27": "Choosing a social maneuver leads them to approach Balgus at the tavern.",
+    "sent_18|sent_28": "Approaching Balgus leads Scanlan and Grog to try waking and befriending him.",
+    "sent_18|sent_29": "Their initial interaction with Balgus leads to Vex and Keyleth stepping in to win him over.",
+    "sent_18|sent_30": "Once Balgus warms up enough to talk, his personality and views on the Greyspines are revealed.",
+    "sent_18|sent_31": "Talking with Balgus leads to confirmation that he owns the brewery and exports his drinks.",
+    "sent_18|sent_32": "The party\u2019s question about Greyspine leads Balgus to explain the custom of bringing a gift.",
+    "sent_18|sent_33": "His explanation of the custom leads him to offer the rare wine as a potential gift.",
+    "sent_18|sent_34": "The offered wine and its price lead the party to bargain and trade their dragon blood for it.",
+    "sent_18|sent_35": "Their trade leads Balgus to accept the blood and have Adra fetch the barrel.",
+    "sent_18|sent_36": "After giving them the gift, Balgus\u2019s confidence leads him to boast it will get them through the door.",
+    "sent_18|sent_37": "Securing the barrel leads to the inventory problem of fitting it into the bag of holding.",
+    "sent_18|sent_38": "With the wine secured, the party asks Adra for directions to Greyspine Manor.",
+    "sent_18|sent_39": "Adra\u2019s directions lead her to send a barmaid outside to guide them.",
+    "sent_18|sent_40": "The guide\u2019s role leads to the description of Greyspine Manor\u2019s appearance.",
+    "sent_18|sent_41": "Receiving directions and the manor description gives the party a destination and next objective.",
+    "sent_17|sent_18": "The tavern\u2019s welcoming atmosphere follows from the party arriving at the Iron Hearth Tavern described in the source.",
+    "sent_17|sent_19": "Because the tavern is lively and full of dwarven revelry, Vax is able to make a grand social gesture that wins the room over.",
+    "sent_17|sent_20": "Adra\u2019s explanation of rooms and city order comes after the party settles into the tavern environment.",
+    "sent_17|sent_21": "Once they are in the tavern and speaking with Adra, she can provide the party with information about Kima and the mines.",
+    "sent_17|sent_22": "Adra\u2019s warning about outsiders and her note about House Thunderbrand are part of the information she gives after the party arrives at the tavern.",
+    "sent_17|sent_23": "Being in the tavern and gathering information leads the party to start planning their next steps.",
+    "sent_17|sent_24": "The tavern conversation gives them the clues that they need to find Kima and investigate Greyspine.",
+    "sent_17|sent_25": "After learning their leads, the party discusses whether to rest, investigate, or approach Greyspine.",
+    "sent_17|sent_26": "Their discussion of next steps leads them to decide to use Grog as the face of the social approach.",
+    "sent_17|sent_27": "Choosing Grog for the social maneuver leads them to approach Balgus at the tavern.",
+    "sent_17|sent_28": "Approaching Balgus directly leads Scanlan and Grog to try waking and befriending him.",
+    "sent_17|sent_29": "Their initial attempt to engage Balgus leads to Vex and Keyleth stepping in when it falters.",
+    "sent_17|sent_30": "Once Balgus warms enough to talk, his blunt personality and dislike of the Greyspines are revealed.",
+    "sent_17|sent_31": "Talking with Balgus leads to confirmation that he owns the brewery and exports his drinks widely.",
+    "sent_17|sent_32": "The party\u2019s question about getting in good with House Greyspine prompts Balgus to explain the need for a gift.",
+    "sent_17|sent_33": "His explanation leads him to offer the rare barrel of wine as the appropriate gift.",
+    "sent_17|sent_34": "The offered wine and the party\u2019s hesitation over the price lead to bargaining and the trade using dragon blood.",
+    "sent_17|sent_35": "Once the trade is struck, Balgus accepts the blood and has Adra fetch the barrel.",
+    "sent_17|sent_36": "After the successful trade, Balgus boasts that the gift will get them through the door.",
+    "sent_17|sent_37": "Receiving the oversized barrel leads to the inventory problem and the chaotic bag-of-holding discussion.",
+    "sent_17|sent_38": "With the wine secured, the party asks Adra for directions to Greyspine Manor.",
+    "sent_17|sent_39": "Adra\u2019s directions prompt her to send a barmaid to guide them outside.",
+    "sent_17|sent_40": "Being guided outside leads to the description of Greyspine Manor\u2019s appearance and location.",
+    "sent_17|sent_41": "The directions and manor description give the party a concrete destination and next objective.",
+    "sent_21|sent_24": "Learning that Kima was at Firebrook Inn and that Greyspine\u2019s mines are troubled gives the party the key leads they use to identify their next objectives.",
+    "sent_21|sent_25": "The new information prompts the party to discuss whether to rest, investigate Firebrook Inn, or contact Greyspine.",
+    "sent_21|sent_26": "Because they need a way to pursue the Greyspine lead, the group decides to use Grog as the face of their next social maneuver.",
+    "sent_22|sent_23": "Adra\u2019s warning and identification of House Thunderbrand give the party new information, prompting them to start planning their next steps.",
+    "sent_22|sent_24": "Her mention of the mines and House Greyspine helps the party realize they need to learn more about Greyspine and continue searching for Kima.",
+    "sent_22|sent_25": "The new location and faction information leads the party to discuss possible next moves, including rest, Firebrook Inn, and Greyspine.",
+    "sent_16|sent_17": "Being directed to the Iron Hearth Tavern leads directly to the party arriving there, where its atmosphere is described.",
+    "sent_16|sent_18": "Once they reach the tavern, the dwarves notice them and welcome them in.",
+    "sent_16|sent_19": "The welcoming tavern setting enables Vax to buy a round and win over the room.",
+    "sent_16|sent_20": "Adra\u2019s confirmation about rooms and city order follows from the party arriving at the tavern.",
+    "sent_16|sent_21": "Adra\u2019s conversation with the party leads to her sharing information about Kima and the mines.",
+    "sent_16|sent_22": "Her guidance about staying on upper levels and House Thunderbrand is part of the information she gives after they arrive.",
+    "sent_16|sent_23": "The lodging and information they receive at the tavern cause the party to start planning next steps.",
+    "sent_16|sent_24": "Their new information about Kima and Greyspine leads them to identify those as their immediate goals.",
+    "sent_16|sent_25": "Knowing their goals prompts the party to discuss whether to rest, investigate, or approach Greyspine.",
+    "sent_16|sent_26": "That discussion leads them to decide to use Grog as the face of their next social maneuver.",
+    "sent_16|sent_27": "Choosing Grog for the social approach leads them to seek out Balgus at the tavern.",
+    "sent_16|sent_28": "Approaching Balgus leads Scanlan and Grog to try waking and befriending him.",
+    "sent_16|sent_29": "Their initial attempt to engage Balgus leads Vex and Keyleth to step in and eventually get him talking.",
+    "sent_16|sent_30": "Once Balgus talks, his personality and opinion of the Greyspines are revealed.",
+    "sent_16|sent_31": "The conversation with Balgus leads to confirmation that he owns the brewery and exports his drinks.",
+    "sent_16|sent_32": "After the party asks how to get in good with House Greyspine, Balgus explains the need for a gift.",
+    "sent_16|sent_33": "His advice about bringing a gift leads him to offer the rare barrel of wine as that gift.",
+    "sent_16|sent_34": "The offered wine and its price lead the party to bargain and trade their dragon blood for it.",
+    "sent_16|sent_35": "The successful trade causes Balgus to accept the blood and have the barrel fetched.",
+    "sent_16|sent_36": "After the trade, Balgus jokes that the gift should get them through the door.",
+    "sent_16|sent_37": "Receiving the barrel leads to the inventory problem of it not fitting in the bag of holding.",
+    "sent_16|sent_38": "With the wine secured, the party asks Adra for directions to Greyspine Manor.",
+    "sent_16|sent_39": "Their request for directions leads Adra to send a barmaid to guide them outside.",
+    "sent_16|sent_40": "The guide outside then points out and describes Greyspine Manor.",
+    "sent_16|sent_41": "Being given directions and a description of the manor leaves the party with Greyspine Manor as their destination.",
+    "sent_19|sent_20": "Adra\u2019s attention from Vax\u2019s gesture leads her to engage the party, confirm rooms, and explain the city\u2019s social order.",
+    "sent_19|sent_21": "Once Adra is engaged, she provides the key information about Kima\u2019s location and the troubled mines.",
+    "sent_19|sent_22": "Adra\u2019s conversation with the party also includes her warning about upper levels and House Thunderbrand.",
+    "sent_19|sent_23": "Adra\u2019s welcome and information help the party start piecing together their next steps.",
+    "sent_19|sent_24": "Winning Adra over and learning about Kima and Greyspine directly informs what the party needs to do next.",
+    "sent_19|sent_25": "The new information prompts the party to debate resting, checking Firebrook Inn, or approaching Greyspine.",
+    "sent_19|sent_26": "Their discussion of next steps leads them to choose Grog as the face of the social maneuver.",
+    "sent_19|sent_27": "Choosing Grog for the approach leads them to seek out Balgus at the bar.",
+    "sent_19|sent_28": "Approaching Balgus leads Scanlan and Grog to try waking and befriending him.",
+    "sent_19|sent_29": "Their initial attempt to engage Balgus leads to Vex and Keyleth stepping in to salvage the conversation.",
+    "sent_19|sent_30": "Once Balgus warms up enough to talk, his personality and opinion of the Greyspines are revealed.",
+    "sent_19|sent_32": "Their question about Greyspine leads Balgus to explain the need for a gift.",
+    "sent_19|sent_33": "Balgus\u2019s explanation leads him to offer the rare barrel of wine as a potential gift.",
+    "sent_19|sent_34": "The offered wine and its price lead the party to bargain and trade the dragon blood for it.",
+    "sent_19|sent_35": "Their successful trade leads Balgus to have Adra fetch the barrel for them.",
+    "sent_19|sent_36": "After giving them the wine, Balgus confidently predicts it will get them through the door.",
+    "sent_19|sent_37": "Receiving the barrel leads to the inventory problem because it is too large for the bag of holding.",
+    "sent_19|sent_38": "With the wine secured, the party asks Adra for directions to Greyspine Manor.",
+    "sent_19|sent_39": "Adra\u2019s directions lead her to send a barmaid to guide them outside.",
+    "sent_19|sent_40": "The guide outside points them toward the residential district and describes the manor.",
+    "sent_19|sent_41": "The directions and description give the party a concrete destination: Greyspine Manor.",
+    "sent_20|sent_23": "Adra\u2019s information about lodging and city structure helps the party start figuring out their next steps.",
+    "sent_20|sent_24": "Her explanation of Kima\u2019s location and the Greyspine mines directly informs what the party needs to pursue next.",
+    "sent_20|sent_25": "The new lodging and political information prompts the group to discuss resting and possible investigation options.",
+    "sent_23|sent_24": "Realizing their next steps leads directly to identifying the specific goals of finding Kima and learning about Greyspine.",
+    "sent_23|sent_25": "Once they begin piecing together next steps, they discuss the possible plans and options.",
+    "sent_23|sent_26": "Their planning leads them to choose Grog as the face of the next social maneuver.",
+    "sent_23|sent_27": "Deciding on a social approach leads them to seek out Balgus.",
+    "sent_23|sent_38": "After deciding on their plan, they ask Adra for directions to Greyspine Manor.",
+    "sent_23|sent_41": "Piecing together their next steps ultimately gives them a concrete destination and next objective.",
+    "sent_15|sent_16": "Needing lodging and information leads them to ask for directions, which results in being sent to the Pig Pits and then the Iron Hearth Tavern.",
+    "sent_15|sent_23": "Getting lodging and initial information sets up the party to start planning their next steps.",
+    "sent_15|sent_24": "The information gathered in Kraghammer makes them realize they need to find Lady Kima and learn about Greyspine.",
+    "sent_15|sent_25": "Once they know their goals, they discuss possible next actions like resting, investigating, or approaching Greyspine.",
+    "sent_15|sent_26": "Their need to navigate the city socially leads them to choose Grog as the face of the next maneuver.",
+    "sent_25|sent_23": "Their discussion of possible next actions leads directly to the party beginning to piece together those next steps.",
+    "sent_25|sent_24": "Debating rest, Firebrook Inn, and Greyspine naturally results in identifying Lady Kima and Greyspine as the key objectives.",
+    "sent_25|sent_26": "After weighing options, the group decides to use Grog as the face of their next social maneuver.",
+    "sent_27|sent_28": "Approaching Balgus leads directly to Scanlan waking him and Grog trying to start a conversation.",
+    "sent_27|sent_29": "The initial approach to Balgus prompts the party to keep trying until Vex and Keyleth help him warm up.",
+    "sent_27|sent_30": "Once Balgus starts talking, his character is revealed as blunt and anti-Greyspine.",
+    "sent_27|sent_31": "Talking with Balgus leads to him confirming his brewery ownership and export reach.",
+    "sent_27|sent_32": "Their question about Greyspine causes Balgus to explain the need for a gift.",
+    "sent_27|sent_33": "After advising them on gifts, Balgus offers the rare barrel of wine.",
+    "sent_27|sent_34": "The offer of the wine leads the party to bargain and trade their dragon blood for it.",
+    "sent_27|sent_35": "The completed trade causes Balgus to accept the blood and have the barrel fetched.",
+    "sent_27|sent_36": "After presenting the gift, Balgus jokes that it should get them through the door.",
+    "sent_27|sent_37": "Securing the barrel leads to the inventory problem of fitting it into the bag of holding.",
+    "sent_27|sent_38": "With the wine secured, the party asks Adra for directions to Greyspine Manor.",
+    "sent_27|sent_39": "Their request for directions causes Adra to send a barmaid to guide them outside.",
+    "sent_27|sent_40": "The guide then points out and describes Greyspine Manor.",
+    "sent_27|sent_41": "Receiving the directions and description gives the party a destination and next objective.",
+    "sent_26|sent_27": "Grog\u2019s preference for drinking and fighting leads the group to use him as the social face, which directly prompts them to approach Balgus.",
+    "sent_26|sent_28": "Using Grog as the face of the maneuver leads into the attempt to wake and engage Balgus.",
+    "sent_26|sent_29": "The initial social approach to Balgus leads to the need for Vex and Keyleth to step in and salvage the conversation.",
+    "sent_26|sent_30": "Once Balgus agrees to talk, the party learns his personality and his dislike of the Greyspines.",
+    "sent_26|sent_32": "Talking with Balgus leads the party to ask how to get in good with House Greyspine, prompting his advice about bringing a gift.",
+    "sent_26|sent_33": "His advice about needing a gift leads him to offer the rare barrel of wine as a suitable present.",
+    "sent_26|sent_34": "The offered wine and the party\u2019s hesitation lead to bargaining and the trade using dragon blood.",
+    "sent_26|sent_35": "The successful trade leads Balgus to accept the blood and have the barrel fetched.",
+    "sent_26|sent_36": "After providing the gift, Balgus confidently predicts it will get them through the door.",
+    "sent_26|sent_37": "Securing the barrel leads to the inventory problem of fitting it into the bag of holding.",
+    "sent_26|sent_38": "With the wine secured, the party asks Adra for directions to Greyspine Manor.",
+    "sent_26|sent_41": "Getting directions to Greyspine Manor gives the party a concrete destination and next objective.",
+    "sent_29|sent_30": "Vex and Keyleth\u2019s successful flattery causes Balgus to warm up, which leads into the description of his personality.",
+    "sent_29|sent_31": "Once Balgus is talking, he provides information about himself and his brewery.",
+    "sent_29|sent_32": "Because the party has Balgus talking, they can ask how to get in good with House Greyspine and receive his advice.",
+    "sent_29|sent_33": "His willingness to talk leads him to offer the party the rare barrel of wine.",
+    "sent_29|sent_34": "The offered wine prompts the party to bargain and trade their dragon blood for it.",
+    "sent_29|sent_35": "After the trade is agreed, Balgus accepts the blood and has Adra fetch the barrel.",
+    "sent_29|sent_36": "Balgus\u2019s confidence in the gift follows from the successful exchange and leads to his boast about it getting them in.",
+    "sent_29|sent_37": "Once they have the barrel, its size creates the inventory problem and chaotic discussion.",
+    "sent_29|sent_38": "After securing the wine, the party asks Adra for directions to Greyspine Manor.",
+    "sent_29|sent_39": "Adra\u2019s response to their request is to send a barmaid to guide them outside.",
+    "sent_29|sent_40": "The guide then points out and describes Greyspine Manor.",
+    "sent_29|sent_41": "The directions and description give the party a clear destination, leading to their decision to head to Greyspine Manor.",
+    "sent_28|sent_29": "Scanlan waking Balgus and Grog trying to bond are the opening moves that lead directly to the others stepping in and Balgus warming up.",
+    "sent_28|sent_30": "Once Balgus starts talking, the party learns his personality and his dislike of the Greyspines.",
+    "sent_28|sent_31": "Talking with Balgus leads to confirmation that he owns the brewery and exports his drinks.",
+    "sent_28|sent_32": "Their conversation prompts the question of how to approach House Greyspine, and Balgus answers that a gift is customary.",
+    "sent_28|sent_33": "Because he advises bringing a gift, Balgus offers them the rare barrel of wine as a suitable present.",
+    "sent_28|sent_34": "The offered wine and the party\u2019s bargaining over it lead to the trade being struck.",
+    "sent_28|sent_35": "After the trade is agreed, Balgus accepts the dragon blood and has Adra fetch the barrel.",
+    "sent_28|sent_36": "His confidence in the gift\u2019s value follows from the successful exchange and leads to his boast about it getting them in.",
+    "sent_28|sent_37": "Securing the barrel creates the practical problem that it is too large for the bag of holding.",
+    "sent_28|sent_38": "Once the wine is secured, the party asks Adra for directions to Greyspine Manor.",
+    "sent_28|sent_39": "Adra\u2019s directions prompt her to send a barmaid to guide them outside.",
+    "sent_28|sent_40": "The guide outside points them toward the manor and describes what it looks like.",
+    "sent_28|sent_41": "Receiving the directions and description gives the party a concrete destination: Greyspine Manor.",
+    "sent_30|sent_32": "Balgus\u2019s dislike of the Greyspines explains why he is the person the party consults about getting in good with House Greyspine.",
+    "sent_30|sent_33": "His hostility toward the Greyspines leads him to offer a valuable gift the party can use to curry favor with them.",
+    "sent_30|sent_36": "His disdain for the Greyspines underlies his confidence that the gift should help the party get past them.",
+    "sent_24|sent_25": "Knowing they need to find Kima and learn about Greyspine leads the party to discuss possible next steps.",
+    "sent_24|sent_26": "Their need to pursue Kima and Greyspine prompts them to choose a social approach, using Grog as the face.",
+    "sent_24|sent_27": "Deciding to use Grog and seek a dwarf intermediary leads them to approach Balgus.",
+    "sent_24|sent_32": "Their goal of learning about Greyspine leads them to ask Balgus how to get in good with House Greyspine.",
+    "sent_24|sent_38": "Once they have the wine gift and Greyspine as a target, they ask for directions to Greyspine Manor.",
+    "sent_24|sent_41": "Their need to find Greyspine and Kima culminates in having Greyspine Manor as their destination.",
+    "sent_32|sent_33": "Learning that a gift is customary leads directly to Balgus offering a valuable wine as the appropriate gift.",
+    "sent_32|sent_34": "The custom of bringing a gift prompts the party to bargain and trade for the wine instead of leaving empty-handed.",
+    "sent_32|sent_35": "Their decision to provide a gift results in Balgus accepting the trade and having the barrel fetched.",
+    "sent_32|sent_36": "Once the gift is chosen, Balgus jokes that it should be enough to get them in the door.",
+    "sent_32|sent_38": "After being told a gift is needed, the party secures the wine and asks for directions to Greyspine Manor.",
+    "sent_32|sent_41": "The gift requirement helps set up their plan to visit Greyspine Manor and seek an audience there.",
+    "sent_31|sent_32": "Balgus\u2019s confirmation that he owns the brewery and exports his drinks establishes his status and leads into the party asking how to get in good with House Greyspine.",
+    "sent_31|sent_33": "His brewery ownership and prestige make him able to offer a rare, valuable barrel of wine as a gift.",
+    "sent_31|sent_34": "The offered wine and its value prompt the party to bargain and trade for it.",
+    "sent_31|sent_35": "After the trade is struck, Balgus accepts the exchange and has Adra fetch the barrel.",
+    "sent_31|sent_36": "Once he presents the prized wine, he jokes that it should be enough to get them through Greyspine\u2019s door.",
+    "sent_33|sent_34": "Offering the rare wine prompts the party to bargain and trade for it.",
+    "sent_33|sent_35": "The offer leads directly to the exchange being accepted and the barrel fetched.",
+    "sent_33|sent_36": "Once he offers the wine, he follows up by boasting that it will get them through the door.",
+    "sent_33|sent_37": "Receiving the barrel creates the inventory problem of it not fitting in the bag of holding.",
+    "sent_33|sent_38": "Having secured the wine, the party then asks for directions to Greyspine Manor.",
+    "sent_33|sent_41": "The gift is intended to help them gain access to Greyspine Manor, setting up that destination as their next step.",
+    "sent_34|sent_35": "Their bargaining and offer of dragon blood directly leads Balgus to accept the trade and send for the wine barrel.",
+    "sent_34|sent_36": "Once the trade is struck, Balgus confidently remarks that the gift should get them through the door.",
+    "sent_34|sent_37": "Receiving the oversized barrel creates the immediate inventory problem of fitting it into the bag of holding.",
+    "sent_34|sent_38": "After securing the wine, the party moves on to ask Adra for directions to Greyspine Manor.",
+    "sent_35|sent_37": "Accepting the wine and having it fetched leads directly to the problem of transporting the oversized barrel, which prompts the inventory discussion.",
+    "sent_35|sent_38": "Once the wine is secured, the party asks Adra for directions to Greyspine Manor.",
+    "sent_35|sent_39": "Adra\u2019s direction request leads her to send a barmaid to guide them outside.",
+    "sent_35|sent_40": "The guide outside points them toward the residential district and describes Greyspine Manor.",
+    "sent_35|sent_41": "Receiving the wine and directions gives the party a concrete destination and next objective at Greyspine Manor.",
+    "sent_36|sent_37": "Balgus\u2019s boast about eating his shoe leads directly into the next problem of handling the oversized barrel, prompting the inventory discussion.",
+    "sent_36|sent_38": "After making the boast and securing the gift, the party proceeds to ask Adra for directions to Greyspine Manor.",
+    "sent_36|sent_41": "His assurance that the gift will get them through the door supports the party\u2019s decision to head to Greyspine Manor with the wine as an offering.",
+    "sent_39|sent_40": "After Adra sends a barmaid to guide them outside, the guide points out Greyspine Manor and describes what it looks like.",
+    "sent_39|sent_41": "The directions to Greyspine Manor give the party a concrete destination, enabling their next move toward the manor.",
+    "sent_37|sent_38": "Because the barrel is too large for the bag of holding, the party needs help moving on and asks Adra for directions to Greyspine Manor.",
+    "sent_37|sent_39": "Their request for directions prompts Adra to send a barmaid to guide them outside.",
+    "sent_37|sent_40": "The guide then points out the manor and describes its appearance.",
+    "sent_37|sent_41": "Securing the wine and getting directions gives the party a concrete destination: Greyspine Manor.",
+    "sent_38|sent_39": "After asking Adra for directions, she sends a barmaid to guide them outside toward Greyspine Manor.",
+    "sent_38|sent_40": "The guided directions lead to the description of Greyspine Manor\u2019s appearance across the district.",
+    "sent_38|sent_41": "Getting directions to Greyspine Manor gives the party a concrete destination for their next move.",
+    "sent_41|sent_38": "Having secured the wine gift, the party asks Adra for directions to Greyspine Manor.",
+    "sent_41|sent_39": "Adra\u2019s directions lead her to send a barmaid outside to guide them toward the manor.",
+    "sent_41|sent_40": "The guided directions result in the barmaid describing Greyspine Manor\u2019s appearance and location.",
+    "sent_40|sent_41": "Describing the manor gives the party the location they need, enabling them to head to Greyspine Manor as their next destination."
+  }
+}

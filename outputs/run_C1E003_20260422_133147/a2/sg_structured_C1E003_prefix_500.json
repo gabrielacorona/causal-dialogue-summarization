@@ -1,3 +1,890 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:64a69873fcee21fc705b0ba75b4fcd812f7b4f2c73401547ea038af838124000
-size 35279
+{
+  "events": [
+    {
+      "id": "sent_0",
+      "description": "The session resumes in the aftermath of a brutal underground ambush beneath Kraghammer."
+    },
+    {
+      "id": "sent_1",
+      "description": "Matt quickly recaps the party\u2019s mission: they were hired to find Lady Kima of Vord, the famed halfling paladin of Bahamut who vanished after following visions of evil beneath the city."
+    },
+    {
+      "id": "sent_2",
+      "description": "Their search led them into the Mithral mines, where they discovered strange tunnels, battled umber hulks, and were attacked by duergar and an intellect devourer."
+    },
+    {
+      "id": "sent_3",
+      "description": "That creature had already done its worst to Grog Strongjaw, reducing his intelligence to zero and leaving him catatonic on the cavern floor."
+    },
+    {
+      "id": "sent_4",
+      "description": "The players then reintroduce their characters for the audience, with the usual mix of joking bravado and self-mockery."
+    },
+    {
+      "id": "sent_5",
+      "description": "Keyleth, Tiberius, Scanlan, Vex\u2019ahlia, Grog, and the absent Pike are all named and described, while Grog himself jokes that his brain is now \u201capplesauce.\u201d The cast also takes a moment to plug various projects and voice roles before the game fully resumes."
+    },
+    {
+      "id": "sent_6",
+      "description": "Back in the cavern, the party gathers around Grog\u2019s motionless body and tries to determine what happened."
+    },
+    {
+      "id": "sent_7",
+      "description": "They slap him, shake him, and joke about drawing on his face, but he remains unresponsive."
+    },
+    {
+      "id": "sent_8",
+      "description": "Taliesin\u2019s character performs a medical examination and confirms that Grog has suffered no obvious physical trauma\u2014no bleeding, no wounds, just a complete mental shutdown."
+    },
+    {
+      "id": "sent_9",
+      "description": "The remains of the intellect devourer are examined as well, revealing a slimy, rubbery, brain-like creature with strange bestial legs and a body larger than a normal brain should ever be."
+    },
+    {
+      "id": "sent_10",
+      "description": "The group realizes they may need magical help to restore Grog, but Pike is absent and Keyleth does not immediately know the right spell."
+    },
+    {
+      "id": "sent_11",
+      "description": "As they debate what to do, the party notices they are still holding a wounded duergar prisoner."
+    },
+    {
+      "id": "sent_12",
+      "description": "Vex, who speaks Undercommon, takes the lead in interrogating her while the others restrain her at knife point."
+    },
+    {
+      "id": "sent_13",
+      "description": "The duergar is badly injured and defiant, but she reveals that the intellect devourer was responsible for Grog\u2019s condition and boasts that he is \u201cdead inside.\u201d She identifies their master as K\u2019varn, a ruler of these caverns who is gathering forces to \u201ctake the surface back\u201d and who likes to tinker with living flesh."
+    },
+    {
+      "id": "sent_14",
+      "description": "When pressed about Lady Kima, the duergar cruelly claims the halfling came down alone and is dead, though Vex\u2019s insight reveals that she is lying and simply trying to wound the party emotionally."
+    },
+    {
+      "id": "sent_15",
+      "description": "Eventually, under threat and intimidation, she admits that Kima is still below, in K\u2019varn\u2019s grasp, and that the party will soon see what has become of her."
+    },
+    {
+      "id": "sent_16",
+      "description": "The interrogation ends violently and darkly, with the duergar\u2019s body being dropped over the waterfall."
+    },
+    {
+      "id": "sent_17",
+      "description": "The party then settles into a makeshift camp in the cavern, with Grog still unconscious and the fire burning low."
+    },
+    {
+      "id": "sent_18",
+      "description": "They decide to rest, set a perimeter, and take watches."
+    },
+    {
+      "id": "sent_19",
+      "description": "Scanlan goes to retrieve one of the umber hulk heads and mounts it on a spike outside the camp as a warning to anything else lurking in the dark."
+    },
+    {
+      "id": "sent_20",
+      "description": "Before resting, Vex searches the duergar corpses and finds about 125 gold pieces, along with a strange ivory, bone-like wand or implement."
+    },
+    {
+      "id": "sent_21",
+      "description": "Tiberius identifies it as a wand of Magic Missile with seven charges, capable of firing multiple magical bolts and recharging daily."
+    },
+    {
+      "id": "sent_22",
+      "description": "The group is pleased to have found something useful, especially after nearly being killed by the duergar who carried it."
+    },
+    {
+      "id": "sent_23",
+      "description": "Keyleth then prepares to study and casts Anti-Life Shell to protect the camp, allowing the others to sleep more safely."
+    },
+    {
+      "id": "sent_24",
+      "description": "During her first watch, she notices that the duergar camp they\u2019ve taken over is old and carefully arranged, and that a large, freshly carved symbol has been etched into the stone wall above them."
+    },
+    {
+      "id": "sent_25",
+      "description": "She can\u2019t identify it with her religion knowledge, but she carefully makes a rubbing of the symbol for later study."
+    },
+    {
+      "id": "sent_26",
+      "description": "The symbol seems significant, though none of the party can yet decipher it."
+    },
+    {
+      "id": "sent_27",
+      "description": "The night passes without further attack."
+    },
+    {
+      "id": "sent_28",
+      "description": "The group remains uneasy, especially with Grog still incapacitated and Pike absent, but they at least have a temporary safe haven."
+    },
+    {
+      "id": "sent_29",
+      "description": "The final moments of the transcript are quiet and ominous: the party is left staring at the mysterious symbol on the wall, wondering what it means and how deep K\u2019varn\u2019s influence really goes."
+    }
+  ],
+  "causal_links": [
+    {
+      "cause": "sent_0",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_29",
+      "strength": "direct"
+    }
+  ],
+  "reasons": {
+    "sent_0|sent_1": "The session resuming in the aftermath prompts Matt to recap the mission and how they got there.",
+    "sent_0|sent_2": "The ambush aftermath is explained by the recap of their search leading into the mines and the attacks there.",
+    "sent_0|sent_3": "The brutal ambush directly resulted in Grog being mentally destroyed and left catatonic.",
+    "sent_0|sent_4": "After the session resumes, the players reintroduce their characters for the audience.",
+    "sent_0|sent_5": "The resumed session leads into the cast\u2019s character introductions and brief plugs before play continues.",
+    "sent_2|sent_3": "The intellect devourer attack in the mines directly caused Grog\u2019s intelligence loss and catatonic state.",
+    "sent_2|sent_6": "After the ambush by the intellect devourer and duergar, the party gathers around Grog to assess what happened.",
+    "sent_2|sent_9": "The battle with the intellect devourer leads the party to examine its remains.",
+    "sent_2|sent_11": "The duergar attack leaves the party with a wounded prisoner, which they then notice while dealing with the aftermath.",
+    "sent_2|sent_17": "After surviving the mine ambush and dealing with Grog and the duergar, the party settles into camp in the cavern.",
+    "sent_2|sent_28": "The ambush\u2019s aftermath leaves Grog incapacitated and the party uneasy, shaping their temporary safe haven.",
+    "sent_1|sent_2": "Recapping the mission leads into explaining where their search took them and what they encountered.",
+    "sent_1|sent_3": "The search in the mines led to the intellect devourer attack that left Grog catatonic.",
+    "sent_1|sent_6": "Because Grog was left catatonic, the party gathers around him to figure out what happened.",
+    "sent_1|sent_10": "Learning the mission and Kima\u2019s disappearance sets up the need to restore Grog and continue the rescue effort.",
+    "sent_1|sent_13": "The interrogation about their mission and Kima leads to the duergar revealing who harmed Grog and who their master is.",
+    "sent_1|sent_14": "Since the mission is to find Kima, the interrogation naturally turns to asking the duergar about her.",
+    "sent_1|sent_15": "Pressing the duergar about Kima causes her to admit Kima is still below in K\u2019varn\u2019s grasp.",
+    "sent_1|sent_29": "The mission to find Kima and the revelation that she is still below lead to the ominous focus on K\u2019varn\u2019s influence and Kima\u2019s fate.",
+    "sent_4|sent_5": "Reintroducing the characters and joking about them follows directly from the players reintroducing their characters for the audience.",
+    "sent_3|sent_6": "Grog being reduced to a catatonic state causes the party to gather around his body and investigate what happened.",
+    "sent_3|sent_7": "His unresponsive condition leads them to try slapping and shaking him to see if he reacts.",
+    "sent_3|sent_8": "Because Grog is catatonic, they perform a medical exam to determine whether there is physical trauma.",
+    "sent_3|sent_10": "Grog's mental shutdown prompts the group to consider magical healing or restoration.",
+    "sent_3|sent_17": "His incapacitation contributes to the party settling into camp with Grog still unconscious.",
+    "sent_3|sent_28": "Grog remaining incapacitated is part of why the group stays uneasy despite having a temporary safe haven.",
+    "sent_10|sent_11": "Realizing Grog needs magical help leads the party to continue discussing what to do, which is when they notice they still have a duergar prisoner.",
+    "sent_10|sent_12": "The need to figure out how to help Grog prompts the party to shift into interrogating the prisoner for information.",
+    "sent_10|sent_13": "Interrogating the duergar leads directly to her revealing that the intellect devourer caused Grog\u2019s condition and naming K\u2019varn.",
+    "sent_10|sent_17": "After concluding Grog needs magical aid and lacking it immediately, the party settles into camp while he remains unconscious.",
+    "sent_10|sent_18": "The realization that they need help restoring Grog contributes to the decision to rest and take watches while they figure things out.",
+    "sent_10|sent_23": "Because they need magical protection and Grog cannot be restored right away, Keyleth prepares a protective spell for the camp.",
+    "sent_10|sent_28": "Grog\u2019s unresolved condition and the lack of immediate healing help leave the group uneasy even after they make camp.",
+    "sent_6|sent_7": "After gathering around Grog to assess what happened, they try physical reactions like slapping and shaking him.",
+    "sent_6|sent_8": "Their concern over Grog\u2019s condition leads them to have him medically examined.",
+    "sent_6|sent_9": "Investigating what happened includes examining the intellect devourer\u2019s remains.",
+    "sent_6|sent_10": "Seeing Grog unresponsive prompts the party to consider magical healing help.",
+    "sent_6|sent_11": "While discussing Grog\u2019s condition and next steps, they notice they still have a duergar prisoner.",
+    "sent_6|sent_17": "After determining Grog\u2019s state and discussing options, the party settles into camp around him.",
+    "sent_6|sent_18": "Setting up camp naturally leads them to decide to rest, set a perimeter, and take watches.",
+    "sent_8|sent_10": "The medical exam confirms Grog has no physical injuries, which leads the party to conclude they need magical help to restore him.",
+    "sent_8|sent_17": "After confirming Grog\u2019s condition, the party later settles into camp with him still unconscious.",
+    "sent_8|sent_18": "The diagnosis of Grog\u2019s mental shutdown contributes to the group deciding to rest and take watches while they figure out how to help him.",
+    "sent_8|sent_28": "Grog\u2019s incapacitated state is part of why the group remains uneasy and treats the cavern as only a temporary safe haven.",
+    "sent_5|sent_4": "The character introductions and joking commentary happen because the cast is resuming the game and reintroducing their characters to the audience.",
+    "sent_7|sent_6": "Their attempts to wake Grog prompt the party to gather around his body and investigate what happened.",
+    "sent_7|sent_8": "After he stays unresponsive to slapping and shaking, the party has Taliesin\u2019s character examine him medically.",
+    "sent_7|sent_10": "Grog\u2019s continued unresponsiveness leads the group to conclude they may need magical help to restore him.",
+    "sent_11|sent_12": "Noticing the wounded duergar prisoner leads the party to begin interrogating her.",
+    "sent_11|sent_13": "Finding the prisoner prompts the interrogation that reveals the intellect devourer caused Grog's condition and introduces K'varn.",
+    "sent_11|sent_14": "The interrogation of the prisoner leads to questions about Lady Kima and her false claim that Kima is dead.",
+    "sent_11|sent_15": "Continued pressure on the prisoner causes her to admit Kima is still alive and held by K'varn.",
+    "sent_11|sent_16": "The interrogation of the duergar ends with her being killed and dropped over the waterfall.",
+    "sent_11|sent_20": "Having the duergar prisoner/corpses available leads Vex to search them for valuables before resting.",
+    "sent_9|sent_10": "Examining the intellect devourer and seeing Grog\u2019s condition prompts the group to realize they may need magical help to restore him.",
+    "sent_9|sent_11": "The examination of the creature and Grog\u2019s state leads the party to continue assessing their situation, including noticing the duergar prisoner they still have.",
+    "sent_9|sent_13": "Studying the intellect devourer sets up the later interrogation where the duergar explains it caused Grog\u2019s condition.",
+    "sent_12|sent_13": "Interrogating the duergar leads her to reveal that the intellect devourer caused Grog\u2019s condition and to identify K\u2019varn.",
+    "sent_12|sent_14": "The interrogation directly prompts the party to ask about Lady Kima, leading to the duergar\u2019s false claim.",
+    "sent_12|sent_15": "Continued questioning and intimidation cause the duergar to admit Kima is still alive below in K\u2019varn\u2019s grasp.",
+    "sent_12|sent_16": "The interrogation\u2019s violent conclusion results in the duergar being killed and dropped over the waterfall.",
+    "sent_14|sent_15": "Her false claim about Kima prompts the party to press her harder until she admits Kima is still below in K\u2019varn\u2019s grasp.",
+    "sent_14|sent_16": "The interrogation over Kima and K\u2019varn leads directly to the duergar being killed and dropped over the waterfall.",
+    "sent_15|sent_14": "Her admission that Kima is still below directly follows the interrogation pressure and answers the party\u2019s question about Kima.",
+    "sent_15|sent_16": "After she reveals Kima\u2019s status, the interrogation escalates and ends with her body being dropped over the waterfall.",
+    "sent_15|sent_17": "Once the interrogation is over, the party settles into camp for the night.",
+    "sent_15|sent_18": "Her information leads the party to pause and decide to rest, set a perimeter, and take watches.",
+    "sent_15|sent_23": "The decision to rest and protect the camp prompts Keyleth to cast Anti-Life Shell.",
+    "sent_15|sent_24": "While on watch during the camp setup that follows the interrogation, Keyleth notices the carved symbol.",
+    "sent_15|sent_29": "Her revelation about Kima being in K\u2019varn\u2019s grasp contributes to the party\u2019s ominous concern about K\u2019varn\u2019s influence.",
+    "sent_16|sent_17": "After the interrogation ends, the party settles into camp with the prisoner dealt with and Grog still unconscious.",
+    "sent_16|sent_18": "Once the interrogation is over, they decide to rest, set a perimeter, and take watches.",
+    "sent_16|sent_19": "The end of the interrogation and move to camp leads Scanlan to set up a warning display outside the camp.",
+    "sent_16|sent_20": "After the interrogation, Vex searches the duergar corpses before resting.",
+    "sent_16|sent_23": "With the interrogation finished and the party preparing to sleep, Keyleth casts Anti-Life Shell to protect the camp.",
+    "sent_16|sent_24": "The party\u2019s occupation of the duergar camp and the end of the interrogation lead into Keyleth noticing the carved symbol during watch.",
+    "sent_16|sent_27": "Because the party has settled in and taken precautions after the interrogation, the night passes without further attack.",
+    "sent_16|sent_28": "The aftermath of the interrogation and the party\u2019s move to camp leaves them uneasy but temporarily safe.",
+    "sent_16|sent_29": "The interrogation\u2019s revelations about K\u2019varn and Kima set up the ominous focus on the mysterious symbol and K\u2019varn\u2019s influence.",
+    "sent_18|sent_19": "Deciding to rest and keep watch leads Scanlan to set up a warning by mounting the umber hulk head outside camp.",
+    "sent_18|sent_20": "Because they are settling in before resting, Vex searches the duergar corpses for loot and useful items.",
+    "sent_18|sent_23": "Taking watches during the rest leads Keyleth to prepare protective magic for the camp.",
+    "sent_18|sent_24": "The watch arrangement gives Keyleth time to notice the camp details and the carved symbol during her first watch.",
+    "sent_13|sent_14": "Learning that K\u2019varn is their master and that he has Kima below directly prompts the party to press the duergar for more information about Lady Kima.",
+    "sent_13|sent_15": "The duergar\u2019s revelation about K\u2019varn and his hold over the caverns leads to further intimidation, which makes her admit Kima is still alive below.",
+    "sent_13|sent_16": "Once the interrogation yields the needed information, the party ends it violently by disposing of the duergar\u2019s body.",
+    "sent_13|sent_17": "After the interrogation concludes, the party settles into camp in the cavern.",
+    "sent_13|sent_18": "Setting up camp naturally leads the group to decide to rest, set a perimeter, and take watches.",
+    "sent_13|sent_20": "Before resting, the party searches the duergar corpses for loot, finding gold and the wand.",
+    "sent_13|sent_22": "Finding the wand and gold after nearly being killed by the duergar makes the group pleased to have something useful.",
+    "sent_13|sent_28": "The revelation that K\u2019varn is behind the caverns and has Kima below contributes to the party\u2019s ongoing unease and sense of danger.",
+    "sent_13|sent_29": "K\u2019varn\u2019s involvement and the duergar\u2019s claims about him deepen the mystery and ominous tone around the symbol and his influence.",
+    "sent_19|sent_17": "Mounting the umber hulk head as a warning is part of securing the area before the party settles into camp.",
+    "sent_19|sent_18": "Using the head as a warning helps the party feel secure enough to decide to rest and take watches.",
+    "sent_19|sent_23": "The camp setup and watch routine create the context for Keyleth to cast a protective spell over the camp.",
+    "sent_19|sent_24": "Because the party is camped in the duergar area, Scanlan\u2019s warning display is part of the occupied camp setting where Keyleth later notices the symbol.",
+    "sent_19|sent_27": "The warning and camp defenses contribute to the party surviving the night without further attack.",
+    "sent_19|sent_28": "The warning measure is one of the steps that helps the group maintain a temporary safe haven despite their unease.",
+    "sent_20|sent_21": "Finding the strange wand leads directly to Tiberius identifying it as a wand of Magic Missile.",
+    "sent_20|sent_22": "Discovering the gold and useful wand causes the group to feel pleased about the find.",
+    "sent_21|sent_22": "Identifying the wand as a useful Magic Missile item leads directly to the group being pleased they found something helpful.",
+    "sent_23|sent_24": "Casting Anti-Life Shell lets Keyleth safely take watch, during which she notices the carved symbol in the camp.",
+    "sent_23|sent_27": "The protective spell helps secure the camp, contributing to the night passing without further attack.",
+    "sent_23|sent_28": "By protecting the camp, the spell helps the party sleep more safely and maintain a temporary safe haven.",
+    "sent_23|sent_29": "The safer rest period leads into the later ominous focus on the mysterious symbol and K\u2019varn\u2019s influence.",
+    "sent_25|sent_26": "Making a rubbing for later study leads to the party treating the symbol as significant but still undeciphered.",
+    "sent_25|sent_29": "The rubbing and inability to identify the symbol contribute to the party\u2019s later focus on the mysterious wall marking and its implications.",
+    "sent_17|sent_18": "After settling into camp, the party decides to rest, set a perimeter, and take watches.",
+    "sent_17|sent_19": "Once camp is established, Scanlan uses the downtime to mount an umber hulk head outside as a warning.",
+    "sent_17|sent_20": "Before resting at camp, Vex searches the duergar corpses for loot and finds gold and a wand.",
+    "sent_17|sent_23": "The decision to camp and rest leads Keyleth to cast Anti-Life Shell to protect the camp for the night.",
+    "sent_17|sent_24": "While on watch from the camp, Keyleth notices the old duergar camp layout and the carved symbol on the wall.",
+    "sent_17|sent_27": "Because the party settles into camp and takes watches, the night can pass without further attack.",
+    "sent_17|sent_28": "Camping with Grog still unconscious creates the temporary safe haven but also leaves the group uneasy.",
+    "sent_17|sent_29": "The camp setup and watch period leave the party staring at the mysterious symbol and pondering its meaning at the end.",
+    "sent_24|sent_25": "Noticing the symbol leads Keyleth to inspect it further and make a rubbing for later study.",
+    "sent_24|sent_26": "Her discovery of the freshly carved symbol makes the party treat it as potentially significant, though still undeciphered.",
+    "sent_24|sent_29": "The newly noticed symbol becomes the ominous focus of the party\u2019s attention at the end of the transcript.",
+    "sent_27|sent_28": "Because the night passes safely, the party can remain in their camp and feel they have a temporary safe haven.",
+    "sent_27|sent_29": "The quiet, uneventful night leaves the party still in place at camp, staring at the symbol and pondering K\u2019varn\u2019s influence.",
+    "sent_28|sent_17": "Their unease and Grog/Pike situation lead them to set up a makeshift camp rather than continue moving.",
+    "sent_28|sent_18": "Because they are uneasy but have a temporary safe haven, they decide to rest, set a perimeter, and take watches.",
+    "sent_28|sent_23": "Resting safely prompts Keyleth to cast Anti-Life Shell to protect the camp.",
+    "sent_28|sent_27": "The camp setup and watches help the night pass without further attack.",
+    "sent_28|sent_29": "Their uneasy rest in the safe haven leaves them staring at the symbol and wondering about K'varn's influence.",
+    "sent_29|sent_28": "Seeing the mysterious symbol and not understanding K\u2019varn\u2019s influence leaves the party uneasy, though they have a temporary safe haven.",
+    "sent_26|sent_29": "Not being able to decipher the symbol leaves the party staring at it and wondering what it means, which directly leads into the ominous final reflection."
+  }
+}

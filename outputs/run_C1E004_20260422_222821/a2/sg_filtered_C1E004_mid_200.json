@@ -1,3 +1,494 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:d63c832aba048e975a21c2f4f227993c0ac9243c709329f5989e0c57af800432
-size 11888
+{
+  "events": [
+    {
+      "id": "sent_0",
+      "description": "The battle in the cavern turns brutally chaotic as the enormous burrowing monster\u2014revealed to be a bulette\u2014erupts from the ground and clamps its massive jaws around Percy\u2019s torso."
+    },
+    {
+      "id": "sent_1",
+      "description": "The bite lands hard, dealing a devastating 36 points of piercing damage and leaving the table stunned at the sheer force of the attack."
+    },
+    {
+      "id": "sent_2",
+      "description": "Percy is left reeling, but the party immediately rallies around him."
+    },
+    {
+      "id": "sent_3",
+      "description": "Pike rises from prone and answers with divine force, launching a Guiding Bolt into the creature\u2019s face."
+    },
+    {
+      "id": "sent_4",
+      "description": "The blast sears one of its eyes and visibly staggers it, granting advantage to the next attack against it."
+    },
+    {
+      "id": "sent_5",
+      "description": "She then follows up with Healing Word to help Percy recover, while Clarota attempts to contribute with a psychic assault."
+    },
+    {
+      "id": "sent_6",
+      "description": "Unfortunately, the bulette\u2019s mind or hide proves too resilient, and the attack has no effect."
+    },
+    {
+      "id": "sent_7",
+      "description": "Vax then darts into position, using his haste boots to close the distance and strike at the creature\u2019s underbelly."
+    },
+    {
+      "id": "sent_8",
+      "description": "His sneak attack lands cleanly for 22 damage, adding to the growing wounds on the beast."
+    },
+    {
+      "id": "sent_9",
+      "description": "Meanwhile, the duergar general finally shakes off the mental domination affecting him."
+    },
+    {
+      "id": "sent_10",
+      "description": "He spends his turn breaking free and reclaiming his war hammer, though he is still not fully back in the fight."
+    },
+    {
+      "id": "sent_11",
+      "description": "Grog unleashes a frenzied rage and charges in with savage momentum, landing all three of his attacks."
+    },
+    {
+      "id": "sent_12",
+      "description": "His axe carves into the bulette\u2019s armored side, splitting open a section of plating and exposing some of the dark red flesh beneath."
+    },
+    {
+      "id": "sent_13",
+      "description": "The creature shrugs off the punishment, but now bears a visible weak point."
+    },
+    {
+      "id": "sent_14",
+      "description": "Vex capitalizes on that opening with Hail of Thorns, firing one arrow that bursts into a spray of thorny splinters across the monster\u2019s body, then following with a natural 20 on her second shot."
+    },
+    {
+      "id": "sent_15",
+      "description": "The second arrow slips through the damaged armor and drives into the softer interior, dealing a punishing blow."
+    },
+    {
+      "id": "sent_16",
+      "description": "Percy then takes the fight to absurdly close range, keeping his hand in the bulette\u2019s mouth to maintain a grapple and gain advantage on his shot."
+    },
+    {
+      "id": "sent_17",
+      "description": "He spends grit on a Deadshot attack, taking a risky penalty for extra damage, and fires point-blank into the creature\u2019s mouth for 35 points of fire damage."
+    },
+    {
+      "id": "sent_18",
+      "description": "The blast detonates inside its head, sending smoke pouring from its mouth and nostrils as it thrashes in pain."
+    },
+    {
+      "id": "sent_19",
+      "description": "As the battlefield shifts, the duergar seize the opportunity and grab their weapons."
+    },
+    {
+      "id": "sent_20",
+      "description": "One rushes Scanlan, apparently deciding he is the immediate threat, and lands a war pick strike for 16 damage."
+    },
+    {
+      "id": "sent_21",
+      "description": "Another duergar attacks as well, but Scanlan narrowly avoids the blow as it slams into the stone beside him."
+    },
+    {
+      "id": "sent_22",
+      "description": "The room is now a three-way mess of monsters, duergar, and the party\u2019s increasingly desperate assault."
+    },
+    {
+      "id": "sent_23",
+      "description": "Finally, Tiberius focuses on the bulette\u2019s damaged armor."
+    },
+    {
+      "id": "sent_24",
+      "description": "He telepathically \u201cwinks\u201d at the creature and casts Telekinesis not on the monster itself, but on the metal plating, prying it open."
+    },
+    {
+      "id": "sent_25",
+      "description": "The spell tears at the armor, dealing 6 damage and, more importantly, reducing the bulette\u2019s armor class by five."
+    },
+    {
+      "id": "sent_26",
+      "description": "He then follows up by hurling Firebolt into the exposed opening, setting up even more damage as the party realizes they may finally have found a way through the beast\u2019s defenses."
+    }
+  ],
+  "causal_links": [
+    {
+      "cause": "sent_2",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_24",
+      "strength": "direct"
+    }
+  ],
+  "metadata": {
+    "pre_filter_links": 106,
+    "post_filter_links": 75,
+    "filter_model": "gpt-5.4-mini"
+  }
+}

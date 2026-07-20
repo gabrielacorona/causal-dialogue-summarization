@@ -1,3 +1,80 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:e09a8d7388cd3b3afdaff16bcc8f9df927b588a0cdb34ca2ef39a769e9b59e87
-size 1536
+{
+  "episode": "C1E002",
+  "n_chunks": 10,
+  "total_turns": 2882,
+  "oneshot": {
+    "N": 2882,
+    "bfs_depth": 3,
+    "margin": 15,
+    "summary_chars": 7593,
+    "s_sents": 55,
+    "s_links": 118,
+    "d_events": 2877,
+    "d_links": 6037,
+    "matched": 55,
+    "d_covered": 214,
+    "avg_turns_per_sent": 4.3,
+    "precision": 15.3,
+    "recall": 3.8,
+    "f1": 6.1
+  },
+  "chunked": {
+    "N": 2882,
+    "bfs_depth": 3,
+    "margin": 15,
+    "summary_chars": 39994,
+    "s_sents": 290,
+    "s_links": 1055,
+    "d_events": 2877,
+    "d_links": 6037,
+    "matched": 290,
+    "d_covered": 1031,
+    "avg_turns_per_sent": 4.6,
+    "precision": 31.4,
+    "recall": 22.4,
+    "f1": 26.1
+  },
+  "precision_delta": 16.1,
+  "per_n": [
+    {
+      "N": 250,
+      "chunked_sents": 41,
+      "chunked_links": 91,
+      "chunked_P": 36.3,
+      "chunked_R": 26.1,
+      "chunked_F1": 30.3
+    },
+    {
+      "N": 500,
+      "chunked_sents": 67,
+      "chunked_links": 197,
+      "chunked_P": 31.5,
+      "chunked_R": 23.7,
+      "chunked_F1": 27.0
+    },
+    {
+      "N": 700,
+      "chunked_sents": 91,
+      "chunked_links": 289,
+      "chunked_P": 34.9,
+      "chunked_R": 27.2,
+      "chunked_F1": 30.6
+    },
+    {
+      "N": 1000,
+      "chunked_sents": 119,
+      "chunked_links": 386,
+      "chunked_P": 38.9,
+      "chunked_R": 31.0,
+      "chunked_F1": 34.5
+    },
+    {
+      "N": 2882,
+      "chunked_sents": 290,
+      "chunked_links": 1055,
+      "chunked_P": 31.4,
+      "chunked_R": 22.4,
+      "chunked_F1": 26.1
+    }
+  ]
+}

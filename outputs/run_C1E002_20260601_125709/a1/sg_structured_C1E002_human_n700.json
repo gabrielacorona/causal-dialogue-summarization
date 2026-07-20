@@ -1,3 +1,1282 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:2a3eefdb15f7f2a838a81b3436233f0f6ac5975b26a432d90f1f25f6e0619182
-size 47443
+{
+  "events": [
+    {
+      "id": "sent_0",
+      "description": "The backstory videos for Grog Strongjaw, Keyleth, Percival de Rolo, Scanlan Shorthalt, Tiberius Stormwind, Vax'ildan, and Vex'ahlia are shown."
+    },
+    {
+      "id": "sent_1",
+      "description": "The charity option is not available just yet, but Critical Role will soon be taking donations, half of which will go to support the channel, the other half to 826LA."
+    },
+    {
+      "id": "sent_2",
+      "description": "Ashley Johnson, who plays the gnome cleric Pike, is absent due to filming."
+    },
+    {
+      "id": "sent_3",
+      "description": "She is sad she can't be here and looks forward to re-joining the campaign."
+    },
+    {
+      "id": "sent_4",
+      "description": "Tonight's goal is to hit one thousand subscribers on the Twitch channel."
+    },
+    {
+      "id": "sent_5",
+      "description": "If that goal is hit before the end of the show there will be a random giveaway for one of those subscribers to win a copy of the Player's Handbook signed by the cast of Critical Role, as well as a signed image sent out by Geek & Sundry."
+    },
+    {
+      "id": "sent_6",
+      "description": "Marisha explains how 826LA is a non-profit charity organization that helps children ages 6-18 and with creative and structural writing skills."
+    },
+    {
+      "id": "sent_7",
+      "description": "Although the donation system is not ready yet, Marisha encourages the audience to go the 826LA website and donate there."
+    },
+    {
+      "id": "sent_8",
+      "description": "\"[ Vox Machina] has been hired by their friend Arcanist Allura Vysoren in the city of Emon to head towards the dwarven town of Kraghammer, as a good friend of hers, and one of the members of the Council of Tal'Dorei, has gone missing."
+    },
+    {
+      "id": "sent_9",
+      "description": "[The] halfling paladin named Lady Kima of Vord, who was on a vision quest as part of a pilgrimage and was drawn towards some dark evil she said was manifesting somewhere deep beneath Kraghammer, and hadn't been heard from since."
+    },
+    {
+      "id": "sent_10",
+      "description": "The party was sent there to seek her."
+    },
+    {
+      "id": "sent_11",
+      "description": "\"Upon arriving in Kraghammer, shenanigans ensued."
+    },
+    {
+      "id": "sent_12",
+      "description": "They made some friends, made some enemies, wandered the town, brothers and sisters walked around as if they were married,  bears almost got into fights in rings, and eventually the party made their way towards the bottom ring of Kraghammer proper."
+    },
+    {
+      "id": "sent_13",
+      "description": "Talking to Lord Nostoc Greyspine, who is the head of the Greyspine mines at the bottom of Kraghammer, where supposedly this paladin disappeared to."
+    },
+    {
+      "id": "sent_14",
+      "description": "After having a conversation with him, a bunch of goblins and ogres began to spring from the mines, attacking the workers."
+    },
+    {
+      "id": "sent_15",
+      "description": "The party swooped down to aid, [but] realized that the goblins and ogres weren't attacking; they were fleeing from something else that emerged from the mines:\u00a0 a strange, naga-based hydra-ish abomination."
+    },
+    {
+      "id": "sent_16",
+      "description": "The party then proceeded to slaughter it, the final blow dealt by Scanlan.\"\nAfter the battle, Nostoc Greyspine invites them to continue their conversation."
+    },
+    {
+      "id": "sent_17",
+      "description": "He admits that these \"intrusions\" have been bad for business and begrudgingly accepts their help and offers a reward if they stop the source."
+    },
+    {
+      "id": "sent_18",
+      "description": "They seal the deal with a drink of the Thistle Branch Dark Blood Wine, and Vax'ildan again tries to steal some of it."
+    },
+    {
+      "id": "sent_19",
+      "description": "This time he manages it with the help of Scanlan playing some gnomish music that Nostoc does not like."
+    },
+    {
+      "id": "sent_20",
+      "description": "The party leaves his office and looks for Foreman Herris to learn about what creatures they might encounter in the mines."
+    },
+    {
+      "id": "sent_21",
+      "description": "Scanlan sings a song of rest:\u00a0 \"Scanlan make you feel good."
+    },
+    {
+      "id": "sent_22",
+      "description": "Scanlan make you feel real goo-o-ood.\" Finding Foreman Herris, they learn of the nightmarish creatures he has seen\u2014goblins stitched together, unstable mutated slimes and oozes, a swollen duergar with multiple mouths and sets of eyes, and creatures from the surface that don't normally wander down on their own."
+    },
+    {
+      "id": "sent_23",
+      "description": "Tiberius suggests this is the work of necromancy, but Herris believes that the creatures are still alive."
+    },
+    {
+      "id": "sent_24",
+      "description": "Herris gives them a map of the mines before they leave."
+    },
+    {
+      "id": "sent_25",
+      "description": "Vox Machina heads back to House Thunderbrand to stock up."
+    },
+    {
+      "id": "sent_26",
+      "description": "This time Vax attempts to walk toward the door and gets blasted by blue energy."
+    },
+    {
+      "id": "sent_27",
+      "description": "Tiberius casts Dispel Magic but the spell has no effect."
+    },
+    {
+      "id": "sent_28",
+      "description": "Vex'ahlia wants to fly the magic carpet over to the door, but Scanlan casts Unseen Servant and commands it to knock on the door."
+    },
+    {
+      "id": "sent_29",
+      "description": "The door is answered by Lord Thunderbrand."
+    },
+    {
+      "id": "sent_30",
+      "description": "Tiberius tries to introduce the group but Lord Thunderbrand casts Silence on him, upset by his intrusion a few nights ago."
+    },
+    {
+      "id": "sent_31",
+      "description": "Tiberius tries to mime his way through a conversation while the rest of the group make excuses for his weirdness."
+    },
+    {
+      "id": "sent_32",
+      "description": "When Tiberius can be heard again he makes an impassioned speech about his respect for the arcane to persuade Lord Thunderbrand, but the dwarf turns away because Tiberius is not a dwarf himself."
+    },
+    {
+      "id": "sent_33",
+      "description": "While Lord Thunderbrand's back is turned, Tiberius casts Alter Self on Keyleth, who had previously been a squirrel hiding in Vex's pocket, and turns her into a dwarf."
+    },
+    {
+      "id": "sent_34",
+      "description": "Lord Thunderbrand sees through the spell."
+    },
+    {
+      "id": "sent_35",
+      "description": "Before he can turn away again, Vax tries to make peace but fails."
+    },
+    {
+      "id": "sent_36",
+      "description": "Not even Vex's wink got them in the door."
+    },
+    {
+      "id": "sent_37",
+      "description": "Scanlan makes one last effort by offering him anything interesting they find in the mine and he replies, \"When you bring them, then we'll talk!\""
+    }
+  ],
+  "causal_links": [
+    {
+      "cause": "sent_2",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_37",
+      "strength": "direct"
+    }
+  ],
+  "reasons": {
+    "sent_2|sent_3": "Ashley\u2019s absence due to filming explains why she says she is sad to miss the campaign and hopes to return.",
+    "sent_0|sent_8": "The backstory videos introduce the characters before the campaign premise about being hired to go to Kraghammer.",
+    "sent_0|sent_9": "The backstory segment leads into the explanation of why the party is going to Kraghammer and who is missing.",
+    "sent_0|sent_10": "The backstory videos precede the mission briefing that the party was sent to seek Lady Kima.",
+    "sent_1|sent_6": "The donation announcement leads into Marisha explaining what 826LA is and why donations matter.",
+    "sent_1|sent_7": "Once donations are mentioned, Marisha encourages viewers to donate through 826LA's website.",
+    "sent_4|sent_5": "Setting the subscriber goal directly enables the promised giveaway if the goal is reached.",
+    "sent_6|sent_7": "Explaining what 826LA does naturally leads to encouraging viewers to donate to it.",
+    "sent_5|sent_4": "The giveaway is conditional on the subscriber goal being hit, so the source event depends on that goal.",
+    "sent_8|sent_10": "Allura hires Vox Machina to go to Kraghammer because Lady Kima has gone missing, so this directly leads to the party being sent to seek her.",
+    "sent_9|sent_10": "Lady Kima\u2019s disappearance beneath Kraghammer is why the party was sent there to seek her.",
+    "sent_9|sent_11": "Being sent to Kraghammer leads directly to their arrival there and the events that follow.",
+    "sent_9|sent_12": "Arriving in Kraghammer leads to the party wandering the town and heading to the bottom ring.",
+    "sent_9|sent_13": "Their search for the missing paladin leads them to talk with Lord Nostoc Greyspine at the mines.",
+    "sent_9|sent_14": "The conversation with Nostoc is followed by goblins and ogres springing from the mines.",
+    "sent_9|sent_15": "The attack from the mines leads the party to intervene and discover the fleeing creatures and the abomination.",
+    "sent_9|sent_16": "The battle with the abomination leads to the party killing it.",
+    "sent_9|sent_17": "Defeating the creature leads Nostoc to invite them back and discuss the problem.",
+    "sent_9|sent_18": "Nostoc\u2019s invitation and agreement lead to sealing the deal with wine.",
+    "sent_9|sent_20": "After the deal, the party leaves to find Foreman Herris for more information.",
+    "sent_9|sent_22": "Finding Foreman Herris leads to learning about the creatures he has seen in the mines.",
+    "sent_9|sent_23": "Herris\u2019s description of the creatures prompts Tiberius to suggest necromancy.",
+    "sent_9|sent_24": "Their conversation with Herris leads him to give them a map before they leave.",
+    "sent_9|sent_25": "Armed with information and a map, the party heads back to House Thunderbrand to stock up.",
+    "sent_9|sent_26": "Returning to House Thunderbrand leads to Vax attempting to approach the door and getting blasted.",
+    "sent_9|sent_27": "Vax being blasted prompts Tiberius to try Dispel Magic.",
+    "sent_9|sent_28": "The failed spell and blocked door lead the group to try another approach, including Scanlan\u2019s Unseen Servant.",
+    "sent_9|sent_29": "Having the servant knock on the door leads to Lord Thunderbrand answering it.",
+    "sent_9|sent_30": "Lord Thunderbrand answering the door leads to Tiberius trying to introduce the group and being silenced.",
+    "sent_9|sent_31": "Silencing Tiberius leads him to mime while the others cover for him.",
+    "sent_9|sent_32": "Once Tiberius can speak again, he makes a speech to persuade Lord Thunderbrand.",
+    "sent_9|sent_33": "Thunderbrand rejecting Tiberius for not being a dwarf leads Tiberius to cast Alter Self on Keyleth.",
+    "sent_9|sent_34": "Casting Alter Self on Keyleth leads Lord Thunderbrand to see through the disguise.",
+    "sent_9|sent_35": "Thunderbrand seeing through the spell leads Vax to try making peace.",
+    "sent_9|sent_36": "Vax\u2019s failed attempt to make peace leads to Vex\u2019s wink also failing to get them inside.",
+    "sent_9|sent_37": "After all previous attempts fail, Scanlan makes one last offer to try to get them in the door.",
+    "sent_11|sent_12": "Arriving in Kraghammer leads directly to the party wandering the town and causing various shenanigans.",
+    "sent_11|sent_13": "Their arrival and ensuing wandering lead them to talk with Lord Nostoc Greyspine.",
+    "sent_11|sent_14": "Talking to Lord Nostoc Greyspine is followed by the goblins and ogres springing from the mines.",
+    "sent_11|sent_15": "The attack from the mines leads the party to swoop down and discover the fleeing creatures and the abomination.",
+    "sent_11|sent_16": "The battle with the abomination leads to the party killing it.",
+    "sent_11|sent_17": "After the battle, Nostoc invites them to continue the conversation and offers help/reward.",
+    "sent_11|sent_18": "His invitation and acceptance of their help lead to sealing the deal with wine.",
+    "sent_11|sent_20": "After the deal, the party leaves his office and goes to find Foreman Herris.",
+    "sent_11|sent_22": "Finding Foreman Herris leads to learning about the nightmarish creatures he has seen.",
+    "sent_11|sent_23": "Herris's description of the creatures prompts Tiberius to suggest necromancy.",
+    "sent_11|sent_24": "Their conversation with Herris results in him giving them a map of the mines.",
+    "sent_11|sent_25": "After getting the map and leaving, Vox Machina heads back to House Thunderbrand to stock up.",
+    "sent_11|sent_26": "Going back to House Thunderbrand leads to Vax attempting to approach the door and getting blasted.",
+    "sent_11|sent_27": "Vax being blasted prompts Tiberius to cast Dispel Magic.",
+    "sent_11|sent_28": "The failed Dispel Magic and blocked door lead Vex and Scanlan to try other ways to get the door answered.",
+    "sent_11|sent_29": "Scanlan's Unseen Servant knocking on the door leads to Lord Thunderbrand answering it.",
+    "sent_11|sent_30": "Lord Thunderbrand answering the door leads to Tiberius trying to introduce the group and being silenced.",
+    "sent_11|sent_31": "Being silenced forces Tiberius to mime while the others make excuses.",
+    "sent_11|sent_32": "Once he can speak again, Tiberius's speech leads to Lord Thunderbrand turning away because he is not a dwarf.",
+    "sent_11|sent_33": "Lord Thunderbrand turning away gives Tiberius the opening to cast Alter Self on Keyleth.",
+    "sent_11|sent_34": "Tiberius's Alter Self spell leads to Lord Thunderbrand seeing through the disguise.",
+    "sent_11|sent_35": "Lord Thunderbrand seeing through the spell leads to Vax trying to make peace.",
+    "sent_11|sent_36": "Vax's failed attempt to make peace leads to Vex's wink also failing to get them in.",
+    "sent_11|sent_37": "After all prior attempts fail, Scanlan makes one last effort by offering a deal to Lord Thunderbrand.",
+    "sent_7|sent_6": "Encouraging donations to 826LA directly follows from explaining what 826LA is and why it helps children.",
+    "sent_7|sent_1": "Her encouragement is prompted by the fact that the donation system is not ready yet, so viewers should donate through the 826LA website instead.",
+    "sent_10|sent_9": "Being sent to Kraghammer to seek Lady Kima directly follows from the mission described in the source.",
+    "sent_10|sent_11": "After being sent to Kraghammer, the party arrives there, leading to the next event.",
+    "sent_12|sent_13": "Reaching the bottom ring of Kraghammer leads directly to talking with Lord Nostoc Greyspine there.",
+    "sent_12|sent_14": "Their arrival at the mines and conversation with Nostoc is followed by the goblins and ogres springing from the mines.",
+    "sent_12|sent_15": "The attack from the mines causes the party to swoop down and discover the creatures are fleeing something else.",
+    "sent_12|sent_16": "After the events in Kraghammer, the party fights the abomination and defeats it.",
+    "sent_12|sent_17": "Defeating the creature leads Nostoc to invite them back and discuss helping with the intrusions.",
+    "sent_12|sent_18": "Once Nostoc accepts their help, they seal the deal with wine.",
+    "sent_12|sent_20": "After the conversation with Nostoc, the party leaves his office to find Foreman Herris.",
+    "sent_12|sent_22": "Finding Herris follows their search after leaving Nostoc's office.",
+    "sent_12|sent_23": "Herris's description of the creatures prompts Tiberius to suggest necromancy.",
+    "sent_12|sent_24": "After learning about the mines from Herris, he gives them a map before they leave.",
+    "sent_13|sent_14": "Talking to Lord Nostoc leads directly to the discussion being interrupted by goblins and ogres emerging from the mines.",
+    "sent_13|sent_17": "After the battle and conversation with Nostoc, he invites them to continue talking, admits the problem, and offers help/reward.",
+    "sent_13|sent_18": "Once he offers the deal, they seal it with wine and Vax tries to steal some.",
+    "sent_13|sent_20": "After the conversation with Nostoc, the party leaves his office to look for Foreman Herris.",
+    "sent_13|sent_21": "The transition from leaving Nostoc's office to the next scene includes Scanlan singing his song of rest.",
+    "sent_13|sent_22": "Looking for Foreman Herris leads them to find him and learn about the creatures in the mines.",
+    "sent_13|sent_23": "Herris's description of the creatures prompts Tiberius to suggest necromancy.",
+    "sent_13|sent_24": "Their conversation with Herris results in him giving them a map of the mines.",
+    "sent_14|sent_15": "The goblins and ogres springing from the mines directly leads to the party realizing they are fleeing from something else.",
+    "sent_14|sent_16": "The attack from the mines prompts the party to fight and destroy the abomination.",
+    "sent_14|sent_17": "After the battle, Nostoc invites them to continue the conversation and discuss the situation.",
+    "sent_14|sent_18": "Nostoc's invitation after the battle leads to sealing the deal with a drink.",
+    "sent_14|sent_20": "The conversation and deal with Nostoc lead the party to leave his office and seek more information in the mines.",
+    "sent_14|sent_22": "Looking for Foreman Herris leads to finding him and learning about the creatures in the mines.",
+    "sent_14|sent_23": "Herris's description of the creatures leads Tiberius to suggest necromancy.",
+    "sent_14|sent_24": "After learning about the mine threats, Herris gives them a map before they leave.",
+    "sent_14|sent_25": "Receiving the map and finishing their discussion leads Vox Machina to head back to House Thunderbrand to stock up.",
+    "sent_17|sent_18": "Because Nostoc accepts their help and offers a reward, the party seals the deal with wine afterward.",
+    "sent_17|sent_20": "After agreeing to help and finishing the conversation, the party leaves his office to gather more information.",
+    "sent_17|sent_24": "Their discussion with Herris leads him to give them a map before they leave.",
+    "sent_17|sent_25": "After getting the map and information, Vox Machina heads back to House Thunderbrand to stock up.",
+    "sent_15|sent_16": "The abomination emerging from the mines directly leads to the party fighting and killing it.",
+    "sent_15|sent_17": "After the battle, Nostoc invites them back to continue the conversation and discuss the problem.",
+    "sent_15|sent_18": "Nostoc's invitation and acceptance of their help lead to sealing the deal with a drink.",
+    "sent_15|sent_20": "The battle and discussion about the mine threat lead the party to seek more information from Foreman Herris.",
+    "sent_15|sent_22": "Going to find Foreman Herris leads to learning about the creatures he has seen in the mines.",
+    "sent_15|sent_23": "Herris's description of the creatures prompts Tiberius to suggest necromancy.",
+    "sent_15|sent_24": "Their conversation with Herris results in him giving them a map of the mines.",
+    "sent_16|sent_17": "After the battle, Nostoc invites them to continue talking, which directly leads to his admission and offer of help/reward.",
+    "sent_16|sent_18": "His invitation and acceptance of their help lead the party to seal the deal with a drink.",
+    "sent_16|sent_19": "The drinking scene follows from sealing the deal, and Vax's theft attempt is part of that interaction.",
+    "sent_16|sent_20": "Once the conversation with Nostoc is finished, the party leaves his office to seek more information.",
+    "sent_16|sent_21": "The party's pause after the battle/conversation leads into Scanlan's song of rest.",
+    "sent_16|sent_22": "Scanlan's rest song and the search for information lead them to Foreman Herris, where they learn about the creatures.",
+    "sent_16|sent_23": "Herris's description of the creatures prompts Tiberius to suggest necromancy.",
+    "sent_16|sent_24": "After learning from Herris, he gives them a map before they leave.",
+    "sent_21|sent_22": "The song of rest is immediately followed by the party finding Foreman Herris and learning about the creatures in the mines.",
+    "sent_21|sent_23": "Herris's description of the creatures leads Tiberius to suggest necromancy.",
+    "sent_21|sent_24": "After the conversation with Herris, he gives them a map before they leave.",
+    "sent_19|sent_18": "Scanlan's music helps Nostoc tolerate the situation enough to seal the deal with wine.",
+    "sent_19|sent_20": "After the deal is made, the party leaves Nostoc's office to look for Foreman Herris.",
+    "sent_19|sent_21": "Scanlan's performance of gnomish music is followed by his song of rest.",
+    "sent_19|sent_22": "The song of rest continues into the moment they find Herris and learn about the creatures.",
+    "sent_25|sent_26": "Going back to House Thunderbrand directly leads to Vax attempting the door and being blasted by blue energy.",
+    "sent_25|sent_27": "The blue energy barrier prompts Tiberius to try Dispel Magic.",
+    "sent_25|sent_28": "After the failed dispel, the group tries other ways to get the door open, including Scanlan's Unseen Servant.",
+    "sent_25|sent_29": "Using the Unseen Servant to knock results in the door being answered by Lord Thunderbrand.",
+    "sent_25|sent_30": "Once Lord Thunderbrand answers, Tiberius tries to introduce the group, which triggers Thunderbrand casting Silence on him.",
+    "sent_25|sent_31": "Silencing Tiberius forces him to mime while the others cover for him.",
+    "sent_25|sent_32": "After Tiberius can speak again, he makes a speech to persuade Thunderbrand.",
+    "sent_25|sent_33": "Thunderbrand rejecting Tiberius for not being a dwarf leads Tiberius to cast Alter Self on Keyleth.",
+    "sent_25|sent_34": "Tiberius's Alter Self disguise is immediately seen through by Lord Thunderbrand.",
+    "sent_25|sent_35": "After Thunderbrand sees through the spell, Vax tries to make peace.",
+    "sent_25|sent_36": "Vax's failed peace attempt is followed by Vex's wink also failing to get them inside.",
+    "sent_25|sent_37": "Since they still cannot get in, Scanlan makes a final offer of mine loot to persuade Thunderbrand.",
+    "sent_18|sent_19": "Vax's attempt to steal the wine is immediately followed by him succeeding with Scanlan distracting Nostoc with music.",
+    "sent_18|sent_20": "After sealing the deal and stealing the wine, the party leaves Nostoc's office to continue their investigation.",
+    "sent_18|sent_21": "The wine deal and Vax's theft happen right before Scanlan starts singing to rest the party.",
+    "sent_18|sent_22": "Scanlan's song of rest leads into the meeting with Foreman Herris and the information they learn there.",
+    "sent_18|sent_23": "The discussion with Herris prompts Tiberius to suggest necromancy and Herris to respond with his own view.",
+    "sent_18|sent_24": "After learning about the mine creatures from Herris, he gives them a map before they leave.",
+    "sent_18|sent_25": "Receiving the map and finishing with Herris leads the party to head back to House Thunderbrand to stock up.",
+    "sent_22|sent_23": "Herris describing the creatures leads directly to Tiberius responding with his necromancy theory.",
+    "sent_22|sent_24": "After learning about the creatures, Herris gives them a map before they leave.",
+    "sent_20|sent_22": "Looking for Foreman Herris leads directly to learning what creatures he has seen in the mines.",
+    "sent_20|sent_23": "Herris's description of the creatures prompts Tiberius to suggest necromancy.",
+    "sent_20|sent_24": "After speaking with Herris, he gives them a map before they leave.",
+    "sent_23|sent_24": "Herris's belief about the creatures leads him to give the party a map of the mines before they leave.",
+    "sent_23|sent_25": "After learning about the mine creatures and receiving the map, the party heads back to House Thunderbrand to stock up.",
+    "sent_24|sent_25": "Receiving the mine map helps the party know where to go next, leading them back to House Thunderbrand to stock up.",
+    "sent_28|sent_29": "Scanlan's Unseen Servant knocking on the door directly prompts the door to be answered by Lord Thunderbrand.",
+    "sent_29|sent_30": "Lord Thunderbrand answering the door enables the group to speak with him, leading directly to Tiberius trying to introduce them.",
+    "sent_26|sent_27": "Vax approaching the warded door leads directly to Tiberius trying Dispel Magic on the blue energy.",
+    "sent_26|sent_28": "Vax being blasted at the door prompts the group to try another way in, leading to Scanlan's Unseen Servant knocking.",
+    "sent_26|sent_29": "The Unseen Servant knocking on the door results in Lord Thunderbrand answering it.",
+    "sent_26|sent_30": "Lord Thunderbrand answering the door leads to Tiberius attempting an introduction, which triggers Thunderbrand's Silence.",
+    "sent_26|sent_31": "Being silenced causes Tiberius to mime while the others cover for him.",
+    "sent_26|sent_32": "Once Tiberius can speak again, he makes a speech to persuade Thunderbrand, leading to Thunderbrand turning away.",
+    "sent_26|sent_33": "Thunderbrand turning away creates the opening for Tiberius to cast Alter Self on Keyleth.",
+    "sent_26|sent_34": "Tiberius's Alter Self spell on Keyleth is immediately seen through by Lord Thunderbrand.",
+    "sent_26|sent_35": "Thunderbrand seeing through the disguise leads to Vax trying to make peace next.",
+    "sent_26|sent_36": "Vax's failed attempt to make peace contributes to the group still not getting inside, summarized by Vex's wink also failing.",
+    "sent_26|sent_37": "After repeated failed attempts to gain entry, Scanlan makes one last offer to Thunderbrand.",
+    "sent_30|sent_31": "Silencing Tiberius prevents him from speaking normally, so he has to mime while the others cover for him.",
+    "sent_30|sent_32": "Once the silence ends, Tiberius can speak again and makes his persuasive speech to Lord Thunderbrand.",
+    "sent_30|sent_33": "Lord Thunderbrand rejecting Tiberius for not being a dwarf prompts Tiberius to disguise Keyleth as one.",
+    "sent_30|sent_34": "Tiberius's Alter Self disguise is immediately noticed, leading Lord Thunderbrand to see through it.",
+    "sent_30|sent_35": "After the failed disguise and speech, Vax makes another attempt to smooth things over.",
+    "sent_30|sent_36": "The continued refusal at the door results in Vex's wink also failing to get them inside.",
+    "sent_30|sent_37": "Since all prior attempts fail, Scanlan makes a final offer to bargain for entry.",
+    "sent_27|sent_28": "Because Dispel Magic failed, the party continues trying other ways to get past the warded door, leading to Vex proposing the carpet and Scanlan using Unseen Servant.",
+    "sent_27|sent_29": "The failed dispel leaves the magical barrier in place, so they proceed with another approach that results in the door being answered by Lord Thunderbrand.",
+    "sent_31|sent_32": "His mime conversation leads to him speaking again once Silence ends, prompting the next attempt to persuade Lord Thunderbrand.",
+    "sent_31|sent_33": "Because Lord Thunderbrand rejects Tiberius for not being a dwarf, Tiberius responds by casting Alter Self on Keyleth to make her appear as one.",
+    "sent_31|sent_34": "Tiberius's Alter Self attempt directly leads Lord Thunderbrand to see through the disguise.",
+    "sent_31|sent_35": "After the failed persuasion and disguise attempt, Vax makes another effort to smooth things over.",
+    "sent_31|sent_36": "The group's failed attempts to converse and persuade him result in them still not getting into the door.",
+    "sent_31|sent_37": "Since the earlier attempts fail, Scanlan makes a final offer to entice Lord Thunderbrand to let them in.",
+    "sent_35|sent_36": "Vax's failed attempt to make peace contributes to the group still not getting into the door.",
+    "sent_35|sent_37": "His failed peace attempt is part of the sequence of unsuccessful efforts that leads Scanlan to make one last offer to Lord Thunderbrand.",
+    "sent_36|sent_37": "Vex's wink failing to get them in the door leads the group to keep trying other ways to persuade Lord Thunderbrand, culminating in Scanlan's final offer and his response.",
+    "sent_33|sent_34": "Thunderbrand seeing through Alter Self is a direct consequence of Tiberius casting the spell on Keyleth.",
+    "sent_33|sent_35": "Once the disguise is exposed, Vax immediately tries to smooth things over and make peace.",
+    "sent_33|sent_36": "The failed disguise attempt contributes to the group still not being allowed inside, including Vex's attempt not working.",
+    "sent_33|sent_37": "After the spell is seen through and their earlier attempts fail, Scanlan makes a final bargaining attempt with Thunderbrand.",
+    "sent_34|sent_35": "Seeing through Tiberius's disguise attempt leads Lord Thunderbrand to remain unconvinced, prompting Vax to try making peace next.",
+    "sent_34|sent_36": "Because Thunderbrand sees through the spell and stays resistant, Vex's attempt also fails to get them inside.",
+    "sent_34|sent_37": "Thunderbrand's rejection after seeing through the spell leads the party to make one last bargaining attempt with an offer from the mine.",
+    "sent_32|sent_33": "Tiberius is still trying to persuade Lord Thunderbrand, and his failure because he is not a dwarf directly leads him to cast Alter Self on Keyleth to make her appear as one.",
+    "sent_32|sent_34": "The attempted disguise in the source sets up the next step, where Lord Thunderbrand notices through the spell.",
+    "sent_32|sent_35": "Tiberius's failed speech and the dwarf objection leave the group still trying to gain entry, leading Vax to make peace next.",
+    "sent_32|sent_36": "Because Tiberius's persuasion fails, the party still cannot get inside, which is why even Vex's wink does not get them in the door.",
+    "sent_32|sent_37": "Tiberius's unsuccessful attempt to persuade Lord Thunderbrand contributes to the group's continued negotiation, culminating in Scanlan offering mine finds as a final attempt."
+  }
+}

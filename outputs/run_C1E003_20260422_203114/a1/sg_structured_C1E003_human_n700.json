@@ -1,3 +1,1712 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:5463be0c31bec06807b900dbc9ad777217f6003191c21fa0ecb546e1c5159cfc
-size 62701
+{
+  "events": [
+    {
+      "id": "sent_0",
+      "description": "The promos were cut short due to technical difficulties."
+    },
+    {
+      "id": "sent_1",
+      "description": "The cast all introduce themselves."
+    },
+    {
+      "id": "sent_2",
+      "description": "Matt announces that the game Pillars of Eternity just launched."
+    },
+    {
+      "id": "sent_3",
+      "description": "Both Matt and Liam voice characters in it."
+    },
+    {
+      "id": "sent_4",
+      "description": "Final Fantasy Type-0 is also out; Orion voices Nine and Matt voices Trey."
+    },
+    {
+      "id": "sent_5",
+      "description": "Laura plays a character in Tales from the Borderlands, which just released Episode 2."
+    },
+    {
+      "id": "sent_6",
+      "description": "\"The party was hired to go into Kraghammer seeking Lady Kima of Vord, who is a renowned folk hero, a halfling paladin, much-renowned follower of Bahamut, the platinum dragon of justice and good."
+    },
+    {
+      "id": "sent_7",
+      "description": "[\nShe] went on a vision quest, apparently seeing some sort of evil brewing beneath Kraghammer, and went on her own to seek it and destroy it."
+    },
+    {
+      "id": "sent_8",
+      "description": "[ But she] hadn't been seen for many weeks, months even since, so the party has then gone to Kraghammer attempting to locate her."
+    },
+    {
+      "id": "sent_9",
+      "description": "\"After some conversing, some brawling, [and] some interesting circumstances they found information that she disappeared into the mithral mines just underneath the lower circle of Kraghammer."
+    },
+    {
+      "id": "sent_10",
+      "description": "They've since battled a few creatures; apparently these strange monstrosities are coming out of the mines recently and they've had dwarven miners being taken and disappearing."
+    },
+    {
+      "id": "sent_11",
+      "description": "[\nThe party] went trudging into the mines, found one of the series of tunnels that had broken into the mines from some other source, encountered a few umber hulks, were ambushed by some duergar which are subterranean dark ashen-gray messed up dwarves, and an intellect devourer which proceeded to blast Grog, reduce his intelligence to zero and leave him catatonic and brain dead.\" In a subterranean cavern with a deep underground river, Grog has collapsed face-down on the ground drooling, and all but one duergar has been destroyed."
+    },
+    {
+      "id": "sent_12",
+      "description": "The rest of the party catches up to him."
+    },
+    {
+      "id": "sent_13",
+      "description": "Vex and Keyleth slap Grog across the face a few times."
+    },
+    {
+      "id": "sent_14",
+      "description": "When they get no response, Scanlan says, \"Someone, quick, draw a dick on his face.\" Percy tries a medical examination, and finds that Grog has suffered very little physical damage."
+    },
+    {
+      "id": "sent_15",
+      "description": "Regarding the creature that attacked Grog, Tiberius explains, \"It's clear that when that brain-thing hit Grog with his zapper-thing that it rendered him unconscious."
+    },
+    {
+      "id": "sent_16",
+      "description": "I would assume that it is a magical creature just based on the attack alone.\"\nVex and Scanlan sarcastically thank Tiberius for his explanation."
+    },
+    {
+      "id": "sent_17",
+      "description": "Keyleth thinks she might have heard of a spell that can cure Grog, but she'd have to pull out her books and relearn it."
+    },
+    {
+      "id": "sent_18",
+      "description": "Grog slowly flatulates."
+    },
+    {
+      "id": "sent_19",
+      "description": "\"\nAnother ass cloud; lovely.\" \nNot getting anywhere with Grog, the party interrogates the surviving female duergar."
+    },
+    {
+      "id": "sent_20",
+      "description": "She is bald, has a nasty, pale, sunken face, clouded eyes\u2014no visible pupils\u2014, and her teeth are yellow, gnarled, and sharp."
+    },
+    {
+      "id": "sent_21",
+      "description": "She is coughing up blood and has a wound in her shoulder from the fight."
+    },
+    {
+      "id": "sent_22",
+      "description": "Scanlan suggests they should heal her, but Vax and Vex disagree."
+    },
+    {
+      "id": "sent_23",
+      "description": "\"\nWe'll heal her after she talks,\" retorts Vex."
+    },
+    {
+      "id": "sent_24",
+      "description": "Vax puts his dagger to the duergar's throat and holds her while his sister questions her."
+    },
+    {
+      "id": "sent_25",
+      "description": "Vax is tempted to press his blade at her throat."
+    },
+    {
+      "id": "sent_26",
+      "description": "Percy fires his gun off into the distance and presses the hot barrel to the duergar's shoulder wound, cauterizing it."
+    },
+    {
+      "id": "sent_27",
+      "description": "Tiberius uses his Mage Hand to poke her in the face and she tries to move away from it but can't avoid it."
+    },
+    {
+      "id": "sent_28",
+      "description": "Vax slits her throat and lets her body tumble over the cliff into the river below."
+    },
+    {
+      "id": "sent_29",
+      "description": "The party break for the night."
+    },
+    {
+      "id": "sent_30",
+      "description": "Scanlan takes an umber hulk head, puts it on a stick, and plants it right outside their camp as a warning to others."
+    },
+    {
+      "id": "sent_31",
+      "description": "Vex loots the bodies of the duergar and finds a gnarled, bleached bone, which Tiberius learns is a Wand of Magic Missiles and gives it to Scanlan."
+    },
+    {
+      "id": "sent_32",
+      "description": "Keyleth casts Antilife Shell and begins studying."
+    },
+    {
+      "id": "sent_33",
+      "description": "While studying, Keyleth notices a fresh but well-carved symbol on the wall above the fire pit, but she doesn't know what it signifies."
+    },
+    {
+      "id": "sent_34",
+      "description": "She takes an impression of the symbol with paper from her spellbook."
+    },
+    {
+      "id": "sent_35",
+      "description": "When Vax and Vex take their watch, they also notice the symbol but don't know what it means."
+    },
+    {
+      "id": "sent_36",
+      "description": "During Tiberius's watch, he discerns that it is a symbol of Bahamut and used as part of a protection ritual."
+    },
+    {
+      "id": "sent_37",
+      "description": "Tiberius tells Scanlan that the symbol is \"a good thing\", and that Bahamut is the nicer of the two between him and Tiamat, who is \"a total asshole.\" They reason that Lady Kima came this way and inscribed the symbol."
+    },
+    {
+      "id": "sent_38",
+      "description": "As they finish their discussion, they feel a rumble in the ground."
+    },
+    {
+      "id": "sent_39",
+      "description": "\" Grog's probably farting again,\" suspects Scanlan."
+    },
+    {
+      "id": "sent_40",
+      "description": "\"\nNo, I think we should alert the others,\" says Tiberius, squirting water in everyone's face with Prestidigitation."
+    },
+    {
+      "id": "sent_41",
+      "description": "Everyone wakes up and the rumbling stops."
+    },
+    {
+      "id": "sent_42",
+      "description": "Keyleth prepares her ritual to heal Grog, lighting incense and setting out an idol of Pike."
+    },
+    {
+      "id": "sent_43",
+      "description": "Trinket gives her a massage and Scanlan provides some meditation music, \"Ha ha ha ha, you know you got to cure Grog.\"\nBeginning the ritual, Keyleth sprinkles earth from her home around Grog, closes her eyes and attunes herself to the earth around them."
+    },
+    {
+      "id": "sent_44",
+      "description": "Scanlan tries to convince the girls that a kiss might revive him."
+    }
+  ],
+  "causal_links": [
+    {
+      "cause": "sent_1",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_44",
+      "strength": "direct"
+    }
+  ],
+  "reasons": {
+    "sent_1|sent_2": "The cast introducing themselves is followed by Matt making the game announcement.",
+    "sent_1|sent_3": "After introductions, Matt and Liam mention their voice roles in the game.",
+    "sent_1|sent_4": "The introductions lead into the next promo/game announcement segment about Final Fantasy Type-0.",
+    "sent_1|sent_5": "After the cast introductions, Laura\u2019s role in Tales from the Borderlands is mentioned.",
+    "sent_0|sent_1": "The promos ending early due to technical difficulties leads into the cast introducing themselves.",
+    "sent_0|sent_2": "After the promo interruption, Matt announces the newly launched game.",
+    "sent_0|sent_3": "Matt's announcement about Pillars of Eternity leads to mentioning that he and Liam voice characters in it.",
+    "sent_0|sent_4": "The game announcements continue with Final Fantasy Type-0 and the voice roles.",
+    "sent_0|sent_5": "The promo segment leads into Laura's game announcement as part of the introductions.",
+    "sent_2|sent_3": "Matt announcing the game leads directly to him and Liam mentioning they voice characters in it.",
+    "sent_2|sent_4": "The announcement of Pillars of Eternity is followed by another game release update, Final Fantasy Type-0, with voice roles noted.",
+    "sent_2|sent_5": "The game-announcement segment continues into Laura mentioning her role in Tales from the Borderlands and its new episode.",
+    "sent_3|sent_4": "The source is part of the cast introductions and leads into the next announcement about another game and voice roles.",
+    "sent_3|sent_5": "After noting Matt and Liam voice characters in one game, the discussion continues with another cast member's voice role in a different game.",
+    "sent_5|sent_6": "Laura\u2019s character announcement is part of the cast/game promo segment that leads into the campaign recap.",
+    "sent_5|sent_7": "The mention of Laura playing in Tales from the Borderlands is another promo item in the same intro segment.",
+    "sent_5|sent_8": "The source is part of the opening announcements, which transition into the Kraghammer story recap.",
+    "sent_5|sent_9": "The intro promo segment gives way to the campaign summary where the party\u2019s investigation is described.",
+    "sent_5|sent_10": "The opening announcements lead into the recap of the party\u2019s recent battles and missing miners.",
+    "sent_5|sent_11": "The promo segment transitions into the detailed account of the party entering the mines and Grog being attacked.",
+    "sent_4|sent_3": "The announcement that Final Fantasy Type-0 is out directly leads to mentioning which cast members voice characters in it.",
+    "sent_8|sent_9": "Because the party went to Kraghammer to locate Lady Kima, they later found information about where she disappeared.",
+    "sent_8|sent_10": "Their search for Kima in Kraghammer leads into the ongoing investigation of the mines and the disappearances there.",
+    "sent_8|sent_11": "Going to Kraghammer to find Kima leads the party into the mines where they are ambushed and Grog is attacked.",
+    "sent_9|sent_10": "Finding that Lady Kima disappeared into the mithral mines leads directly to the party investigating the mines and encountering the creatures coming out of them.",
+    "sent_9|sent_11": "The information about her location in the mines leads the party to go into the mines, where they encounter the duergar and intellect devourer.",
+    "sent_6|sent_7": "Seeking Lady Kima leads to the explanation that she went on a vision quest and pursued the evil beneath Kraghammer.",
+    "sent_6|sent_8": "If the party was hired to seek Lady Kima, that explains why they went to Kraghammer to locate her after she vanished.",
+    "sent_6|sent_9": "Their search for Lady Kima leads to finding information about where she disappeared.",
+    "sent_6|sent_10": "The mission to find Kima in Kraghammer leads into the investigation of the mines and the creatures coming from them.",
+    "sent_12|sent_13": "Once the party catches up to Grog, they can interact with him, leading Vex and Keyleth to slap him.",
+    "sent_12|sent_14": "Catching up to Grog enables Scanlan and Percy to check his condition after the party reaches him.",
+    "sent_12|sent_15": "The party catching up to Grog and seeing his state prompts Tiberius to explain what happened to him.",
+    "sent_12|sent_17": "Reaching Grog and finding him unresponsive leads Keyleth to consider a spell that might cure him.",
+    "sent_12|sent_18": "Being with the party while he is incapacitated leads to the gag of Grog slowly flatulating.",
+    "sent_12|sent_19": "Grog's lack of response after the party catches up to him leads them to stop trying and interrogate the duergar instead.",
+    "sent_13|sent_14": "After slapping Grog, they get no response and move on to checking his condition.",
+    "sent_13|sent_17": "Their failed attempt to wake Grog prompts Keyleth to think of a possible cure spell.",
+    "sent_13|sent_18": "The slapping and attempts to rouse him are followed by Grog slowly flatulating.",
+    "sent_13|sent_19": "Grog's flatulence leads Scanlan to comment about an 'ass cloud' and the party to stop getting anywhere with him.",
+    "sent_13|sent_42": "Because Grog remains unresponsive after being slapped, Keyleth later prepares a ritual to heal him.",
+    "sent_13|sent_43": "The healing effort continues directly into Keyleth beginning the ritual after the earlier attempts to wake him fail.",
+    "sent_13|sent_44": "Their inability to wake Grog leads Scanlan to suggest that a kiss might revive him.",
+    "sent_11|sent_12": "After Grog is blasted and left catatonic, the rest of the party catches up to him.",
+    "sent_11|sent_13": "Grog being unconscious prompts Vex and Keyleth to slap him in an attempt to get a response.",
+    "sent_11|sent_14": "His lack of response leads Scanlan to joke and Percy to examine him medically.",
+    "sent_11|sent_15": "Grog being attacked by the intellect devourer is what Tiberius explains in his diagnosis.",
+    "sent_11|sent_16": "Tiberius's explanation of the attack leads to Vex and Scanlan sarcastically thanking him.",
+    "sent_11|sent_17": "Because Grog remains incapacitated, Keyleth considers a spell that might cure him.",
+    "sent_11|sent_18": "Grog's condition leads to the flatulence gag while the party is still trying to help him.",
+    "sent_11|sent_19": "Grog not improving causes the party to stop focusing on him and interrogate the surviving duergar instead.",
+    "sent_11|sent_22": "The interrogation of the duergar leads Scanlan to suggest healing her.",
+    "sent_11|sent_23": "Scanlan's suggestion prompts Vex to insist they heal her only after she talks.",
+    "sent_11|sent_24": "Vex's decision to question the duergar while holding her at daggerpoint leads Vax to restrain her.",
+    "sent_11|sent_25": "Holding the duergar at daggerpoint puts Vax in a position where he is tempted to press the blade harder.",
+    "sent_11|sent_26": "The captive duergar being wounded in the fight leads Percy to cauterize her shoulder wound.",
+    "sent_11|sent_27": "Interrogating the duergar leads Tiberius to poke her with Mage Hand.",
+    "sent_11|sent_28": "The interrogation ends with Vax slitting the duergar's throat and throwing her into the river.",
+    "sent_11|sent_29": "After the fight and interrogation, the party breaks for the night.",
+    "sent_11|sent_30": "Breaking for the night leads Scanlan to plant the umber hulk head as a warning at camp.",
+    "sent_11|sent_31": "Looting the duergar bodies leads Vex to find the wand, which Tiberius identifies and gives to Scanlan.",
+    "sent_11|sent_32": "Once they are camped for the night, Keyleth casts Antilife Shell and begins studying.",
+    "sent_11|sent_33": "While studying at camp, Keyleth notices the symbol on the wall.",
+    "sent_11|sent_34": "Not understanding the symbol, Keyleth takes an impression of it.",
+    "sent_11|sent_35": "Keyleth noticing the symbol leads Vax and Vex to also look at it during their watch.",
+    "sent_11|sent_36": "The others noticing the symbol sets up Tiberius's later identification of it as a Bahamut symbol.",
+    "sent_11|sent_37": "Tiberius's identification of the symbol leads the group to conclude Lady Kima likely passed that way.",
+    "sent_11|sent_38": "Their discussion about the symbol is followed by the rumble in the ground.",
+    "sent_11|sent_39": "The rumble prompts Scanlan to joke that Grog is farting again.",
+    "sent_11|sent_40": "Tiberius's concern about the rumble leads him to wake everyone up with Prestidigitation.",
+    "sent_11|sent_41": "Waking everyone up causes the rumbling to stop.",
+    "sent_11|sent_42": "Grog's incapacitated state leads Keyleth to prepare a healing ritual for him.",
+    "sent_11|sent_43": "Keyleth beginning the healing ritual leads to the others helping and encouraging her during it.",
+    "sent_11|sent_44": "Because Grog still needs reviving, Scanlan tries to convince the girls that a kiss might revive him.",
+    "sent_10|sent_11": "The strange monstrosities coming from the mines and the disappearing miners are the immediate situation that leads the party to go into the mines and encounter the creatures.",
+    "sent_10|sent_12": "After battling the creatures and Grog being left behind, the rest of the party catches up to him.",
+    "sent_10|sent_13": "Grog being incapacitated prompts Vex and Keyleth to slap him in an attempt to get a response.",
+    "sent_10|sent_14": "Because Grog still does not respond after the slaps, Scanlan jokes and Percy examines him medically.",
+    "sent_10|sent_15": "The attack by the brain creature on Grog is what Tiberius is explaining in this sentence.",
+    "sent_10|sent_16": "Tiberius's explanation of the attack leads Vex and Scanlan to sarcastically thank him.",
+    "sent_10|sent_17": "Grog's condition after the attack leads Keyleth to think of a possible curing spell.",
+    "sent_10|sent_18": "Grog's incapacitated state is followed by him slowly flatulating.",
+    "sent_10|sent_19": "Grog's continued lack of recovery leads the party to stop trying and interrogate the surviving duergar instead.",
+    "sent_10|sent_22": "The interrogation of the surviving duergar leads Scanlan to suggest healing her, prompting disagreement from Vax and Vex.",
+    "sent_10|sent_23": "Vax and Vex's disagreement over healing the duergar leads Vex to say they will heal her after she talks.",
+    "sent_10|sent_24": "Vex's decision to question the duergar leads Vax to hold a dagger to her throat while she is questioned.",
+    "sent_10|sent_25": "Holding the duergar at dagger-point leads to Vax being tempted to press the blade harder to her throat.",
+    "sent_10|sent_26": "The captive duergar's wound leads Percy to cauterize it with his gun barrel.",
+    "sent_10|sent_27": "The interrogation scene leads Tiberius to poke the duergar with Mage Hand.",
+    "sent_10|sent_28": "The party's treatment of the duergar culminates in Vax slitting her throat and dumping her body into the river.",
+    "sent_10|sent_29": "After the interrogation and killing of the duergar, the party breaks for the night.",
+    "sent_10|sent_30": "Breaking for the night leads Scanlan to plant the umber hulk head as a warning at camp.",
+    "sent_10|sent_31": "Looting the duergar bodies leads Vex to find the bone and Tiberius to identify it as a Wand of Magic Missiles.",
+    "sent_10|sent_32": "After the night's events, Keyleth casts Antilife Shell and begins studying.",
+    "sent_10|sent_33": "While studying, Keyleth notices the symbol on the wall.",
+    "sent_10|sent_34": "Not knowing what the symbol means leads Keyleth to take an impression of it.",
+    "sent_10|sent_35": "Keyleth's discovery of the symbol leads Vax and Vex to notice it during their watch as well.",
+    "sent_10|sent_36": "The symbol's presence leads Tiberius to identify it as a Bahamut protection symbol.",
+    "sent_10|sent_37": "Tiberius's identification of the symbol leads the group to discuss Bahamut and infer Lady Kima may have inscribed it.",
+    "sent_10|sent_38": "Their discussion about the symbol is followed by the rumble in the ground.",
+    "sent_10|sent_39": "The rumble prompts Scanlan to joke that Grog is farting again.",
+    "sent_10|sent_40": "Tiberius thinks the rumble is serious and wakes everyone by squirting water in their faces.",
+    "sent_10|sent_41": "Tiberius waking the others causes everyone to wake up and the rumbling to stop.",
+    "sent_10|sent_42": "After the rumbling stops, Keyleth prepares her ritual to heal Grog.",
+    "sent_10|sent_43": "Keyleth's ritual preparation leads into the actual healing ritual, with Trinket and Scanlan helping her begin it.",
+    "sent_10|sent_44": "Grog's continued unconsciousness during the healing attempt leads Scanlan to suggest that a kiss might revive him.",
+    "sent_17|sent_42": "Keyleth\u2019s thought that she may know a spell to cure Grog leads her to prepare and begin the healing ritual.",
+    "sent_17|sent_43": "Her plan to cure Grog directly leads into the ritual setup and beginning of the healing attempt.",
+    "sent_17|sent_44": "Because Grog is still unresponsive and Keyleth is trying to heal him, Scanlan suggests a kiss might revive him.",
+    "sent_14|sent_15": "Percy\u2019s examination of Grog\u2019s condition prompts later discussion about what attacked him and why he is unconscious.",
+    "sent_14|sent_17": "Finding Grog has little physical damage leads Keyleth to consider a magical cure for him.",
+    "sent_14|sent_18": "The failed attempts to rouse Grog lead into the scene where he slowly flatulates.",
+    "sent_14|sent_19": "Grog\u2019s flatulence directly prompts the joke about an 'ass cloud' and the party moving on from trying to wake him.",
+    "sent_14|sent_22": "Percy\u2019s finding that Grog is not physically injured contributes to the party deciding whether to heal the duergar instead.",
+    "sent_14|sent_23": "The discussion after Percy\u2019s exam leads Vex to insist they heal the duergar only after she talks.",
+    "sent_14|sent_24": "The decision to question the duergar before healing her leads Vax to hold a dagger to her throat while Vex questions her.",
+    "sent_14|sent_25": "The tense interrogation setup leads to Vax being tempted to press his blade to her throat.",
+    "sent_14|sent_26": "The interrogation and examination of the duergar lead Percy to cauterize her wound.",
+    "sent_14|sent_27": "The ongoing interrogation leads Tiberius to poke the duergar with Mage Hand.",
+    "sent_14|sent_28": "The hostile interrogation escalates and results in Vax slitting the duergar\u2019s throat and dumping her body into the river.",
+    "sent_7|sent_8": "Her vision quest and decision to seek the evil directly explain why the party later goes to Kraghammer to find her.",
+    "sent_7|sent_9": "Because she went off to seek the evil, the party\u2019s search leads them to discover she disappeared into the mithral mines.",
+    "sent_7|sent_10": "Her disappearance into the mines leads the party to investigate there, where they learn about the monsters and missing miners.",
+    "sent_7|sent_11": "Her quest beneath Kraghammer leads the party into the mines, where they encounter the duergar and intellect devourer.",
+    "sent_15|sent_16": "Tiberius's explanation about the creature directly prompts Vex and Scanlan to sarcastically thank him.",
+    "sent_15|sent_17": "Learning Grog was rendered unconscious by the attack leads Keyleth to think of a spell that might cure him.",
+    "sent_15|sent_18": "Grog being unconscious and brain-damaged is followed by him slowly flatulating.",
+    "sent_15|sent_19": "Grog's flatulence leads Scanlan to comment, 'Another ass cloud; lovely.'",
+    "sent_15|sent_42": "The realization that Grog was incapacitated by the attack motivates Keyleth to prepare a healing ritual for him.",
+    "sent_15|sent_43": "Keyleth's decision to heal Grog leads into the ritual actions described here.",
+    "sent_15|sent_44": "Because Grog is still unresponsive after the attack, Scanlan tries the joke that a kiss might revive him.",
+    "sent_23|sent_24": "Vex\u2019s decision to heal the duergar after she talks leads directly to Vax holding her at daggerpoint while Vex questions her.",
+    "sent_23|sent_25": "Once Vex insists on questioning the duergar before healing her, Vax is put in a position where he is tempted to press his blade to her throat.",
+    "sent_23|sent_26": "The refusal to heal her immediately keeps the interrogation going, during which Percy cauterizes her wound.",
+    "sent_23|sent_27": "Vex\u2019s choice to keep questioning her before healing leads into the continued interrogation, including Tiberius poking her with Mage Hand.",
+    "sent_23|sent_28": "The decision to withhold healing until after she talks escalates the interrogation and culminates in Vax slitting her throat.",
+    "sent_19|sent_22": "Because the party is interrogating the surviving duergar, Scanlan suggests healing her, prompting the disagreement that follows.",
+    "sent_19|sent_23": "Vex\u2019s statement directly responds to Scanlan\u2019s suggestion to heal the duergar.",
+    "sent_19|sent_24": "Vax holding the duergar at dagger-point is part of the interrogation that follows the decision not to heal her yet.",
+    "sent_19|sent_25": "The interrogation and threat lead to Vax being tempted to press his blade to her throat.",
+    "sent_19|sent_26": "The ongoing interrogation leads Percy to cauterize the duergar\u2019s wound.",
+    "sent_19|sent_27": "The interrogation continues, leading Tiberius to poke her with Mage Hand.",
+    "sent_19|sent_28": "The interrogation escalates and ends with Vax slitting her throat and disposing of the body.",
+    "sent_20|sent_22": "Her injuries and appearance prompt Scanlan to suggest healing her.",
+    "sent_20|sent_23": "Her wounded state leads Vex to insist they heal her only after she talks.",
+    "sent_20|sent_24": "Her condition and the interrogation lead Vax to hold a dagger to her throat while Vex questions her.",
+    "sent_20|sent_25": "Her vulnerable position during the interrogation makes Vax tempted to press his blade to her throat.",
+    "sent_20|sent_26": "Her shoulder wound directly leads Percy to cauterize it with his gun barrel.",
+    "sent_20|sent_27": "Her being interrogated and physically restrained leads Tiberius to poke her with Mage Hand.",
+    "sent_20|sent_28": "The interrogation escalates from her captive state to Vax slitting her throat and dumping her body.",
+    "sent_18|sent_39": "Grog's flatulence directly prompts Scanlan to joke that the rumbling is probably Grog farting again.",
+    "sent_21|sent_22": "Her wound and bleeding prompt the party to discuss whether to heal her before questioning.",
+    "sent_21|sent_23": "Her injured state leads Vex to insist they should heal her only after she talks.",
+    "sent_21|sent_24": "Because she is wounded and being interrogated, Vax holds her at dagger-point while questioning continues.",
+    "sent_21|sent_26": "Her shoulder wound directly leads Percy to cauterize it with his gun barrel.",
+    "sent_21|sent_28": "The interrogation and her injured state culminate in Vax killing her and dumping her body into the river.",
+    "sent_16|sent_17": "Tiberius's explanation that the attacker was magical prompts Keyleth to think of a spell that could cure Grog.",
+    "sent_16|sent_18": "The discussion about Grog's condition is followed by Grog slowly flatulating.",
+    "sent_16|sent_19": "Grog's flatulence leads Scanlan to joke, 'Another ass cloud; lovely,' and the party then moves on to interrogate the duergar.",
+    "sent_24|sent_22": "Holding the duergar at dagger-point while Vex questions her directly enables the interrogation, leading to the discussion about whether to heal her.",
+    "sent_24|sent_23": "Vax restraining the duergar while Vex questions her prompts Vex's response that they will heal her after she talks.",
+    "sent_24|sent_25": "Keeping the dagger at her throat directly leads to Vax being tempted to press the blade harder.",
+    "sent_24|sent_26": "With the duergar restrained during questioning, Percy is able to cauterize her wound.",
+    "sent_24|sent_27": "The duergar being held in place allows Tiberius to poke her with Mage Hand and her reaction follows from that.",
+    "sent_24|sent_28": "Holding her at dagger-point during the interrogation escalates into Vax slitting her throat.",
+    "sent_25|sent_26": "Vax\u2019s threat with the dagger leads into the party continuing to intimidate and harm the duergar, including Percy cauterizing her wound.",
+    "sent_25|sent_28": "His threatening posture escalates the interrogation and is followed by Vax killing the duergar by slitting her throat.",
+    "sent_22|sent_23": "Scanlan\u2019s suggestion to heal the duergar is immediately followed by Vex rejecting it and saying they will heal her only after she talks.",
+    "sent_22|sent_24": "Vex and Vax\u2019s disagreement over healing leads Vax to hold the duergar at dagger-point while Vex questions her.",
+    "sent_22|sent_25": "The tense interrogation setup caused by the disagreement makes Vax tempted to press his blade to her throat.",
+    "sent_22|sent_26": "The decision not to heal her yet and the ongoing interrogation lead Percy to cauterize her wound.",
+    "sent_22|sent_27": "The interrogation and restraint of the duergar lead Tiberius to poke her with Mage Hand.",
+    "sent_22|sent_28": "The hostile questioning escalates from the disagreement over healing to Vax slitting her throat.",
+    "sent_27|sent_35": "Tiberius poking the duergar draws attention to her during the watch, leading the others to notice the symbol later.",
+    "sent_27|sent_36": "Tiberius's examination of the symbol during his watch lets him identify it as Bahamut's symbol.",
+    "sent_27|sent_37": "After identifying the symbol, Tiberius explains its meaning to Scanlan and they infer Lady Kima likely left it.",
+    "sent_27|sent_38": "Their discussion of the symbol is immediately followed by the ground rumbling.",
+    "sent_28|sent_29": "After Vax kills the duergar, the immediate conflict ends and the party breaks for the night.",
+    "sent_28|sent_30": "The killing of the duergar and the end of the fight lead Scanlan to set up a warning display at camp.",
+    "sent_28|sent_31": "With the duergar dead, Vex can loot the bodies and Tiberius identifies the wand.",
+    "sent_28|sent_32": "Once the party breaks for the night, Keyleth begins studying.",
+    "sent_28|sent_33": "Keyleth's studying leads her to notice the symbol on the wall.",
+    "sent_28|sent_34": "After noticing the symbol, she takes an impression of it.",
+    "sent_28|sent_35": "The symbol being noticed during Keyleth's study leads Vax and Vex to notice it on their watch.",
+    "sent_28|sent_36": "The group noticing and discussing the symbol leads Tiberius to identify it as a Bahamut symbol.",
+    "sent_28|sent_37": "Tiberius's identification of the symbol leads the party to conclude Lady Kima likely passed through and marked it.",
+    "sent_28|sent_38": "Their discussion about the symbol is followed by the rumble in the ground.",
+    "sent_28|sent_40": "The rumble prompts Tiberius to wake the others and alert them.",
+    "sent_28|sent_41": "Tiberius alerting everyone causes them to wake up, after which the rumbling stops.",
+    "sent_28|sent_42": "After the night events and the rumbling, Keyleth prepares a ritual to heal Grog.",
+    "sent_28|sent_43": "Keyleth's ritual preparation leads into the actual healing ritual with the others assisting.",
+    "sent_28|sent_44": "Grog's continued unconsciousness during the healing effort leads Scanlan to suggest a kiss might revive him.",
+    "sent_26|sent_21": "Cauterizing the shoulder wound directly affects the duergar's injury, which is why she is later described as having a wound from the fight.",
+    "sent_26|sent_22": "After Percy cauterizes her wound, the party discusses whether to heal her, leading to Scanlan's suggestion and the others' disagreement.",
+    "sent_26|sent_23": "The cauterized wound prompts the debate over healing her before questioning, which Vex answers by saying they'll heal her after she talks.",
+    "sent_26|sent_24": "Percy's treatment of the wound is part of the interrogation scene that follows, where Vax holds the duergar at dagger-point while Vex questions her.",
+    "sent_26|sent_25": "The tense interrogation after the wound is cauterized leads to Vax being tempted to press his blade to her throat.",
+    "sent_26|sent_28": "The interrogation and rough treatment of the duergar culminate in Vax slitting her throat and disposing of the body.",
+    "sent_31|sent_37": "Finding the wand leads Tiberius to identify the nearby symbol as Bahamut-related, and the group then reasons about Lady Kima having passed that way.",
+    "sent_34|sent_35": "After making the impression, the symbol can be shown to others, leading Vax and Vex to notice it during watch.",
+    "sent_34|sent_36": "The impression helps preserve the symbol so Tiberius can later identify it as a Bahamut protection symbol.",
+    "sent_34|sent_37": "Once Tiberius identifies the symbol, the party concludes Lady Kima likely passed that way and carved it.",
+    "sent_29|sent_30": "Breaking for the night leads the party to set up camp and place a warning head outside it.",
+    "sent_29|sent_31": "After the break, Vex loots the duergar bodies and finds the wand.",
+    "sent_29|sent_32": "Once they break for the night, Keyleth has time to cast Antilife Shell and study.",
+    "sent_29|sent_33": "Studying during the night leads Keyleth to notice the symbol on the wall.",
+    "sent_29|sent_35": "The night watch follows the camp break, giving Vax and Vex a chance to notice the symbol.",
+    "sent_29|sent_36": "Tiberius's watch after the break lets him identify the symbol.",
+    "sent_29|sent_37": "After identifying the symbol, Tiberius explains it to Scanlan and they infer Lady Kima passed through.",
+    "sent_29|sent_38": "Their discussion is interrupted when they feel a rumble in the ground.",
+    "sent_29|sent_39": "The rumble prompts Scanlan to joke that Grog is farting again.",
+    "sent_29|sent_40": "Tiberius responds to the rumble by telling everyone to alert the others.",
+    "sent_29|sent_41": "Alerting the others wakes everyone up, and the rumbling stops.",
+    "sent_29|sent_42": "After the night break, Keyleth prepares a ritual to heal Grog.",
+    "sent_29|sent_43": "Keyleth's healing ritual continues with the help of Trinket and Scanlan.",
+    "sent_29|sent_44": "The ongoing attempt to heal Grog leads Scanlan to suggest a kiss might revive him.",
+    "sent_30|sent_29": "Planting the warning sign is part of wrapping up the encounter, leading into the party breaking for the night.",
+    "sent_30|sent_31": "After setting the warning, the party loots the duergar bodies and finds the wand.",
+    "sent_30|sent_32": "The camp is then settled for the night, allowing Keyleth to cast Antilife Shell and study.",
+    "sent_30|sent_33": "While the party is camped, Keyleth studies near the fire pit and notices the symbol.",
+    "sent_30|sent_35": "The camp setup and warning sign occur before the watch shifts where Vax and Vex notice the symbol.",
+    "sent_30|sent_36": "Tiberius\u2019s watch follows the camp setup, letting him inspect and identify the symbol.",
+    "sent_30|sent_37": "After identifying the symbol, Tiberius explains it to Scanlan and they infer Lady Kima passed through.",
+    "sent_30|sent_38": "Their discussion about the symbol is immediately followed by the ground rumbling.",
+    "sent_30|sent_40": "The rumble prompts Tiberius to wake the others and alert them.",
+    "sent_30|sent_41": "Alerting everyone causes them to wake up, after which the rumbling stops.",
+    "sent_36|sent_37": "Identifying the symbol as Bahamut's protection ritual leads them to conclude Lady Kima likely passed through and marked it.",
+    "sent_36|sent_38": "Their discussion about the symbol directly precedes and leads into noticing the ground rumble.",
+    "sent_36|sent_40": "The rumble prompts Tiberius to alert the others and wake them up.",
+    "sent_36|sent_41": "Alerting the others causes everyone to wake up, after which the rumbling stops.",
+    "sent_33|sent_34": "Noticing the symbol leads Keyleth to take an impression of it for later study.",
+    "sent_33|sent_35": "Her discovery of the symbol prompts the others to look at it during their watch.",
+    "sent_33|sent_36": "The symbol Keyleth noticed is later identified by Tiberius as a Bahamut protection symbol.",
+    "sent_33|sent_37": "Once Tiberius identifies the symbol, they conclude it is a good sign and likely left by Lady Kima.",
+    "sent_35|sent_36": "Noticing the symbol leads directly to Tiberius examining it during his watch and identifying it as a Bahamut protection symbol.",
+    "sent_35|sent_37": "Tiberius\u2019s identification of the symbol as Bahamut\u2019s protection ritual leads the group to conclude Lady Kima likely passed that way and left it.",
+    "sent_39|sent_18": "Scanlan\u2019s joke that Grog is farting again directly follows his suspicion in sent_39.",
+    "sent_39|sent_40": "His fart joke prompts Tiberius to decide the rumbling is serious and wake everyone up.",
+    "sent_39|sent_41": "Tiberius\u2019s alerting action in sent_40 causes everyone to wake up, which stops the rumbling.",
+    "sent_38|sent_40": "The rumble prompts Tiberius to alert the others and wake them up.",
+    "sent_38|sent_41": "Tiberius's warning and Prestidigitation wake everyone, after which the rumbling stops.",
+    "sent_32|sent_33": "After casting Antilife Shell and settling in to study, Keyleth notices the symbol while studying.",
+    "sent_32|sent_34": "Once she notices the symbol, she takes an impression of it with paper from her spellbook.",
+    "sent_43|sent_42": "The source describes Keyleth beginning the healing ritual setup, which directly leads into her preparing to heal Grog.",
+    "sent_40|sent_41": "Tiberius alerts the others and squirts water in their faces, which wakes everyone up and stops the rumbling.",
+    "sent_37|sent_38": "Their conclusion about the symbol and Lady Kima is immediately followed by the ground rumbling, so the discussion leads into the next event.",
+    "sent_37|sent_40": "The rumble prompts Tiberius to tell everyone to wake up and alert the others.",
+    "sent_37|sent_41": "Tiberius waking everyone with Prestidigitation causes everyone to wake up and the rumbling to stop.",
+    "sent_44|sent_42": "Scanlan\u2019s suggestion that a kiss might revive Grog comes in the context of trying to cure him, which leads into Keyleth preparing the healing ritual.",
+    "sent_41|sent_42": "The rumbling wakes everyone, allowing Keyleth to proceed with preparing the healing ritual for Grog.",
+    "sent_41|sent_43": "Once everyone wakes up, the group can support Keyleth\u2019s healing ritual with massage and music.",
+    "sent_41|sent_44": "After the party wakes, Scanlan continues trying to help by suggesting a kiss might revive Grog.",
+    "sent_42|sent_43": "Keyleth preparing the healing ritual leads directly into the ritual being supported by Trinket and Scanlan and then begun.",
+    "sent_42|sent_44": "Because Grog still needs reviving, Scanlan suggests a kiss might revive him after Keyleth starts the healing effort."
+  }
+}

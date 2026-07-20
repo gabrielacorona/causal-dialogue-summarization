@@ -1,3 +1,2526 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:d25134c7e5c8474b4a493e165883a328c3bacc9c0a14622f29f0cb83301170db
-size 97353
+{
+  "events": [
+    {
+      "id": "sent_0",
+      "description": "The session opens with Matthew Mercer welcoming viewers to the very first streamed episode of Critical Role, explaining that this is their long-running home D&D game now being shared publicly."
+    },
+    {
+      "id": "sent_1",
+      "description": "He introduces the cast through a series of humorous character backstories: Grog Strongjaw, the dim but lovable goliath barbarian; Keyleth, the shy but powerful half-elven druid on her Aramente; Percy de Rolo, the haunted noble gunslinger seeking vengeance; Scanlan Shorthalt, the vain and charismatic gnome bard; Tiberius Stormwind, the ambitious dragonborn sorcerer; and the twins Vax\u2019ildan and Vex\u2019ahlia, half-elven siblings who grew up as outsiders and now survive by wit, stealth, and skill."
+    },
+    {
+      "id": "sent_2",
+      "description": "Matt also explains the shift to 5th edition, the house rules, the absence of Pike that night, and the charity support for 826LA."
+    },
+    {
+      "id": "sent_3",
+      "description": "The party\u2019s current mission is then recapped: after saving Emon and earning a keep, they were approached by Allura Vysoren on behalf of Lady Kima of Vord, who had vanished while investigating a dark presence beneath Kraghammer."
+    },
+    {
+      "id": "sent_4",
+      "description": "The group traveled to the dwarven city, survived an encounter with goliath barbarians, and used their paperwork to gain entry."
+    },
+    {
+      "id": "sent_5",
+      "description": "Now inside Kraghammer, they find themselves in a vast underground metropolis lit by crimson stone and dominated by a central forge and layered architecture carved into the mountain."
+    },
+    {
+      "id": "sent_6",
+      "description": "Their first stop is the Iron Hearth Tavern, where they quickly learn the city\u2019s rhythms and politics."
+    },
+    {
+      "id": "sent_7",
+      "description": "The tavern is run by Adra, a sharp, capable dwarf woman who clearly keeps the place together while her male staff work under her."
+    },
+    {
+      "id": "sent_8",
+      "description": "The party pays for rooms, learns that the city\u2019s law enforcement are the Carvers, and hears that the lower levels of Kraghammer are where the mines and foundries lie."
+    },
+    {
+      "id": "sent_9",
+      "description": "Adra also tells them that Lady Kima had been staying at the Firebrook Inn and that she had gone down into the mines weeks earlier."
+    },
+    {
+      "id": "sent_10",
+      "description": "The group asks about Lord Nostoc Greyspine, the owner of the quarry and a major figure in the city\u2019s mithral business, and learns that he is a hard, business-minded dwarf whose operations are tied to the Keystone Quarry."
+    },
+    {
+      "id": "sent_11",
+      "description": "They also hear rumors that goblins and worse things have been coming out of the mines."
+    },
+    {
+      "id": "sent_12",
+      "description": "The party splits up to gather information."
+    },
+    {
+      "id": "sent_13",
+      "description": "Vex and Vax scout the residential district, while Tiberius heads toward House Thunderbrand, the city\u2019s arcane family."
+    },
+    {
+      "id": "sent_14",
+      "description": "Scanlan and Grog stay behind at the tavern and, in classic fashion, get drawn into the social life of the dwarves."
+    },
+    {
+      "id": "sent_15",
+      "description": "Grog\u2019s scar and size earn him immediate respect, and Scanlan helps turn the tavern into a party by buying drinks and charming the locals."
+    },
+    {
+      "id": "sent_16",
+      "description": "They meet Balgus, the brewery owner and undefeated tavern champion, a massive, grizzled dwarf who is initially annoyed by being woken but quickly becomes interested when the party offers him a rare barrel of thistle blood wine in exchange for information."
+    },
+    {
+      "id": "sent_17",
+      "description": "He tells them where Greyspine Manor is and warns them that the Greyspines are powerful, disliked, and deeply tied to the mines."
+    },
+    {
+      "id": "sent_18",
+      "description": "He also mentions House Thunderbrand as the city\u2019s arcane family."
+    },
+    {
+      "id": "sent_19",
+      "description": "Vex and Vax\u2019s reconnaissance of Greyspine Manor is tense but informative."
+    },
+    {
+      "id": "sent_20",
+      "description": "They are shadowed by Carvers, questioned, and warned not to wander the wealthy district at night."
+    },
+    {
+      "id": "sent_21",
+      "description": "Trinket, Vex\u2019s bear companion, causes a stir, and the guards insist he should not be brought into the district."
+    },
+    {
+      "id": "sent_22",
+      "description": "Still, the twins manage to see Greyspine Manor: a dark marble estate with gold trim and a statue of the Ironkeeper in the yard."
+    },
+    {
+      "id": "sent_23",
+      "description": "The guards explain that the Greyspines are wealthy, politically powerful, and not especially beloved."
+    },
+    {
+      "id": "sent_24",
+      "description": "Vex and Vax learn that the quarry is the place to go if they want to speak to Nostoc Greyspine."
+    },
+    {
+      "id": "sent_25",
+      "description": "Tiberius\u2019s attempt to visit House Thunderbrand goes badly."
+    },
+    {
+      "id": "sent_26",
+      "description": "He steps on a hidden rune at the edge of the property and is blasted by magical force."
+    },
+    {
+      "id": "sent_27",
+      "description": "When he tries to force entry with Mage Hand and ice magic, the ward repels him again."
+    },
+    {
+      "id": "sent_28",
+      "description": "The Carvers arrive, ready to arrest him, but he blusters, intimidates, and persuades his way out of trouble."
+    },
+    {
+      "id": "sent_29",
+      "description": "He learns that the Thunderbrands are the city\u2019s arcane family, but the encounter makes it clear that Kraghammer\u2019s elite are heavily protected and not to be trifled with."
+    },
+    {
+      "id": "sent_30",
+      "description": "Back at the tavern, the party\u2019s evening turns into chaos when Trinket is dragged into the fighting ring by drunken dwarves."
+    },
+    {
+      "id": "sent_31",
+      "description": "Keyleth, horrified, rushes in to protect him."
+    },
+    {
+      "id": "sent_32",
+      "description": "She polymorphs Trinket into a mouse, turns herself into a bear, and with Scanlan\u2019s music and Tiberius\u2019s fireworks, the whole scene becomes a bizarre bear performance."
+    },
+    {
+      "id": "sent_33",
+      "description": "Vax tries to knock Balgus out in the fog, but the dwarf proves absurdly tough."
+    },
+    {
+      "id": "sent_34",
+      "description": "Instead of escalating into a brawl, the party turns the moment into entertainment, and Keyleth\u2019s bear dance wins the crowd over."
+    },
+    {
+      "id": "sent_35",
+      "description": "Balgus laughs, the tavern cheers, and the party leaves with the situation defused and a better reputation among the dwarves."
+    },
+    {
+      "id": "sent_36",
+      "description": "After a rest, the group decides to pursue Greyspine Manor more directly."
+    },
+    {
+      "id": "sent_37",
+      "description": "They return to the residential district with the barrel of wine, now decorated by Keyleth with flowers and vines to make it look more appealing."
+    },
+    {
+      "id": "sent_38",
+      "description": "The Carvers let them through after some persuasion, and Magrim, the Greyspine servant, receives them at the manor."
+    },
+    {
+      "id": "sent_39",
+      "description": "He confirms that Nostoc is at the quarry and that the Ironkeeper is not taking visitors."
+    },
+    {
+      "id": "sent_40",
+      "description": "Scanlan, invisible and curious, sneaks into the manor and explores briefly, finding a music room, locked doors, and a partially completed throne room, but nothing immediately useful."
+    },
+    {
+      "id": "sent_41",
+      "description": "He eventually gives up and rejoins the party."
+    },
+    {
+      "id": "sent_42",
+      "description": "The group then heads down to the quarry."
+    },
+    {
+      "id": "sent_43",
+      "description": "The lower levels of Kraghammer are harsher and more industrial, with foundries, tunnels, and deep pits carved into the mountain."
+    },
+    {
+      "id": "sent_44",
+      "description": "At the quarry, they present Balgus\u2019s wine to the guards, who are impressed enough to let them in to see Nostoc Greyspine."
+    },
+    {
+      "id": "sent_45",
+      "description": "Nostoc is a stern, red-haired dwarf with a hard businesslike demeanor."
+    },
+    {
+      "id": "sent_46",
+      "description": "He confirms that Lady Kima had indeed caused trouble in his mines, breaking rules and charging into the caverns without permission."
+    },
+    {
+      "id": "sent_47",
+      "description": "He is not interested in discussing her appearance or motives, but he does agree to let the party pass into the mine if they are looking for her."
+    },
+    {
+      "id": "sent_48",
+      "description": "He makes it clear that he expects them to stay out of his business and not steal anything."
+    },
+    {
+      "id": "sent_49",
+      "description": "As the party is escorted out, a bell rings from below and the guards report that something is \u201cflushing out of the quarry.\u201d The party moves toward the disturbance and quickly finds dwarves fleeing from the tunnels, bloodied and panicked, pursued by goblins."
+    },
+    {
+      "id": "sent_50",
+      "description": "The fight begins with the party firing from range as goblins pour out of the mine."
+    },
+    {
+      "id": "sent_51",
+      "description": "Percy unleashes Bad News for the first time, landing a devastating shot."
+    },
+    {
+      "id": "sent_52",
+      "description": "Tiberius follows with a massive Fireball and then Telekinesis, hurling one ogre into another and knocking both prone."
+    },
+    {
+      "id": "sent_53",
+      "description": "Vex marks one ogre with Hunter\u2019s Mark and fires a Lightning Arrow that drops it instantly."
+    },
+    {
+      "id": "sent_54",
+      "description": "Grog cleaves through goblins with brutal efficiency, while Vax finishes off the second ogre with a vicious sneak attack that spills its guts across the quarry floor."
+    },
+    {
+      "id": "sent_55",
+      "description": "But the real threat is still coming."
+    },
+    {
+      "id": "sent_56",
+      "description": "Keyleth seals the tunnel with Wall of Stone, trying to buy time and force the dwarves to explain what is happening."
+    },
+    {
+      "id": "sent_57",
+      "description": "The guards admit they don\u2019t know exactly what\u2019s down there\u2014only that strange abominations have been coming out of the mine."
+    },
+    {
+      "id": "sent_58",
+      "description": "The wall cracks under repeated impacts, and then the creature bursts through: a grotesque naga-like abomination stitched together from multiple naga heads and a swollen, unnatural body."
+    },
+    {
+      "id": "sent_59",
+      "description": "The party braces for a second phase of the battle."
+    },
+    {
+      "id": "sent_60",
+      "description": "The fight against the stitched naga is brutal but decisive."
+    },
+    {
+      "id": "sent_61",
+      "description": "Percy takes aim with Bad News."
+    },
+    {
+      "id": "sent_62",
+      "description": "Tiberius hammers it with Scorching Ray and then a Telekinesis throw that slams one of its heads into the other."
+    },
+    {
+      "id": "sent_63",
+      "description": "Vex, still benefiting from stealth and Hunter\u2019s Mark, rains flaming arrows into the creature and keeps pressure on it."
+    },
+    {
+      "id": "sent_64",
+      "description": "Grog hurls his greataxe on a chain, ripping it free after it embeds in the monster\u2019s torso."
+    },
+    {
+      "id": "sent_65",
+      "description": "The naga retaliates with a flurry of bites and venomous strikes, badly poisoning Keyleth and wounding Tiberius, but Stoneskin helps them endure."
+    },
+    {
+      "id": "sent_66",
+      "description": "Vax then lands a devastating pair of dagger strikes, carving through the creature\u2019s stitched seams and exposing the black ichor beneath."
+    },
+    {
+      "id": "sent_67",
+      "description": "Finally, Scanlan, inspired by his own ego and the party\u2019s encouragement, unleashes a Lightning Bolt that crawls up the monster\u2019s body in a spectacular, horrifying display."
+    },
+    {
+      "id": "sent_68",
+      "description": "The bolt tears through the stitched heads one by one until the abomination collapses, dead."
+    },
+    {
+      "id": "sent_69",
+      "description": "The dwarves lower their weapons and acknowledge the party\u2019s victory."
+    },
+    {
+      "id": "sent_70",
+      "description": "The guards confirm that this is the kind of thing that has been coming out of the mine."
+    },
+    {
+      "id": "sent_71",
+      "description": "The session ends there, with the party having uncovered that Kraghammer\u2019s quarry is infested with something far worse than goblins, and with Lady Kima\u2019s trail leading deeper into the mountain."
+    },
+    {
+      "id": "sent_72",
+      "description": "Matt closes by thanking the audience for watching the first ever Critical Role stream and promising more next week."
+    }
+  ],
+  "causal_links": [
+    {
+      "cause": "sent_0",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_0",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_72",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_71",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_72",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_57",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_71",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_71",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_71",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_57",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_71",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_71",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_47",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_47",
+      "effect": "sent_71",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_46",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_46",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_48",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_48",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_48",
+      "effect": "sent_71",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_51",
+      "effect": "sent_52",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_51",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_51",
+      "effect": "sent_60",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_51",
+      "effect": "sent_68",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_52",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_52",
+      "effect": "sent_56",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_52",
+      "effect": "sent_59",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_52",
+      "effect": "sent_60",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_53",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_53",
+      "effect": "sent_56",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_53",
+      "effect": "sent_58",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_53",
+      "effect": "sent_59",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_53",
+      "effect": "sent_60",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_45",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_45",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_45",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_50",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_52",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_53",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_56",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_57",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_58",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_59",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_60",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_61",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_62",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_63",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_64",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_65",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_66",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_67",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_68",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_69",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_70",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_71",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_55",
+      "effect": "sent_56",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_55",
+      "effect": "sent_58",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_55",
+      "effect": "sent_59",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_55",
+      "effect": "sent_60",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_49",
+      "effect": "sent_50",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_49",
+      "effect": "sent_57",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_49",
+      "effect": "sent_58",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_49",
+      "effect": "sent_59",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_49",
+      "effect": "sent_60",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_49",
+      "effect": "sent_69",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_49",
+      "effect": "sent_70",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_49",
+      "effect": "sent_71",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_56",
+      "effect": "sent_57",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_56",
+      "effect": "sent_58",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_56",
+      "effect": "sent_59",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_56",
+      "effect": "sent_60",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_57",
+      "effect": "sent_58",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_57",
+      "effect": "sent_59",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_57",
+      "effect": "sent_70",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_57",
+      "effect": "sent_71",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_54",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_54",
+      "effect": "sent_56",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_54",
+      "effect": "sent_58",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_54",
+      "effect": "sent_59",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_54",
+      "effect": "sent_60",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_50",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_52",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_53",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_56",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_57",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_58",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_59",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_60",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_61",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_62",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_63",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_64",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_65",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_66",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_67",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_68",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_69",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_70",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_71",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_52",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_53",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_56",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_57",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_58",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_59",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_60",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_61",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_62",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_63",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_64",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_65",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_66",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_67",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_68",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_69",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_70",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_71",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_58",
+      "effect": "sent_59",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_58",
+      "effect": "sent_60",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_58",
+      "effect": "sent_71",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_61",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_61",
+      "effect": "sent_60",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_61",
+      "effect": "sent_68",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_63",
+      "effect": "sent_68",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_63",
+      "effect": "sent_69",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_63",
+      "effect": "sent_70",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_63",
+      "effect": "sent_71",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_65",
+      "effect": "sent_66",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_65",
+      "effect": "sent_67",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_65",
+      "effect": "sent_68",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_65",
+      "effect": "sent_69",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_65",
+      "effect": "sent_70",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_65",
+      "effect": "sent_71",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_59",
+      "effect": "sent_60",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_59",
+      "effect": "sent_61",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_59",
+      "effect": "sent_62",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_59",
+      "effect": "sent_63",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_59",
+      "effect": "sent_64",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_59",
+      "effect": "sent_65",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_59",
+      "effect": "sent_66",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_59",
+      "effect": "sent_67",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_59",
+      "effect": "sent_68",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_59",
+      "effect": "sent_69",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_59",
+      "effect": "sent_70",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_59",
+      "effect": "sent_71",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_64",
+      "effect": "sent_66",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_64",
+      "effect": "sent_67",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_64",
+      "effect": "sent_68",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_64",
+      "effect": "sent_69",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_64",
+      "effect": "sent_70",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_64",
+      "effect": "sent_71",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_60",
+      "effect": "sent_61",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_60",
+      "effect": "sent_62",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_60",
+      "effect": "sent_63",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_60",
+      "effect": "sent_64",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_60",
+      "effect": "sent_65",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_60",
+      "effect": "sent_66",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_60",
+      "effect": "sent_67",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_60",
+      "effect": "sent_68",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_60",
+      "effect": "sent_69",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_60",
+      "effect": "sent_70",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_60",
+      "effect": "sent_71",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_67",
+      "effect": "sent_68",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_67",
+      "effect": "sent_69",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_67",
+      "effect": "sent_70",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_67",
+      "effect": "sent_71",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_68",
+      "effect": "sent_69",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_68",
+      "effect": "sent_70",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_68",
+      "effect": "sent_71",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_62",
+      "effect": "sent_65",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_62",
+      "effect": "sent_68",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_62",
+      "effect": "sent_69",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_62",
+      "effect": "sent_70",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_62",
+      "effect": "sent_71",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_71",
+      "effect": "sent_72",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_69",
+      "effect": "sent_70",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_69",
+      "effect": "sent_71",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_66",
+      "effect": "sent_68",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_66",
+      "effect": "sent_69",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_66",
+      "effect": "sent_70",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_66",
+      "effect": "sent_71",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_70",
+      "effect": "sent_71",
+      "strength": "direct"
+    }
+  ],
+  "reasons": {
+    "sent_0|sent_1": "Opening the stream naturally leads to Mercer introducing the cast and their characters.",
+    "sent_0|sent_2": "After welcoming viewers, he continues with the episode setup details like edition changes, house rules, and charity.",
+    "sent_5|sent_6": "Arriving inside Kraghammer enables the party to go to their first stop, the Iron Hearth Tavern.",
+    "sent_5|sent_8": "Being inside the city leads them to pay for rooms and learn about the Carvers and the lower levels.",
+    "sent_5|sent_12": "Once they have settled in and gathered initial information, the party splits up to investigate.",
+    "sent_5|sent_43": "Going down into Kraghammer leads to the description of the harsher lower industrial levels.",
+    "sent_2|sent_0": "Explaining the edition shift, house rules, and charity context helps set up the public stream introduction that follows.",
+    "sent_2|sent_1": "After introducing the game format and context, Matt moves on to introduce the cast and their characters.",
+    "sent_2|sent_3": "The rules/format explanation is followed by recapping the party\u2019s current mission.",
+    "sent_2|sent_72": "The session\u2019s setup and context culminate in Matt closing the first stream and thanking viewers.",
+    "sent_7|sent_14": "Adra running the tavern creates the setting where Scanlan and Grog stay behind and interact with the dwarven social scene she oversees.",
+    "sent_7|sent_15": "Her capable management of the tavern enables the lively atmosphere in which Grog and Scanlan gain respect and charm the locals.",
+    "sent_7|sent_16": "As the tavern owner, Adra\u2019s establishment leads the party to meet Balgus there while seeking information.",
+    "sent_7|sent_30": "Because Adra runs the tavern and its social/fighting culture, the evening there escalates into the fighting-ring chaos involving Trinket.",
+    "sent_7|sent_34": "Adra\u2019s tavern environment and oversight set up the crowd reaction that lets the party turn the conflict into entertainment instead of a brawl.",
+    "sent_7|sent_35": "The defused tavern situation under Adra\u2019s roof results in the party leaving with a better reputation among the dwarves.",
+    "sent_1|sent_3": "Introducing the cast and their characters naturally precedes the recap of the party\u2019s current mission.",
+    "sent_1|sent_4": "After the cast introduction, the summary moves into the party\u2019s prior travel to Kraghammer.",
+    "sent_1|sent_5": "The travel and entry into Kraghammer lead to the description of what they find inside the city.",
+    "sent_1|sent_6": "Once inside Kraghammer, the party\u2019s first stop is the tavern.",
+    "sent_1|sent_12": "After learning the city setup and mission context, the party splits up to gather information.",
+    "sent_1|sent_14": "The split sends Scanlan and Grog to stay behind at the tavern.",
+    "sent_1|sent_25": "Tiberius being introduced as the ambitious sorcerer leads into his separate attempt to visit House Thunderbrand.",
+    "sent_1|sent_30": "Scanlan and Grog\u2019s tavern-focused personalities set up the later tavern chaos involving Trinket and the dwarves.",
+    "sent_1|sent_36": "The party\u2019s earlier interactions and information gathering lead them to decide to pursue Greyspine Manor more directly.",
+    "sent_1|sent_42": "Their decision to pursue Greyspine Manor leads them to head down to the quarry.",
+    "sent_1|sent_49": "Their visit to Nostoc and the quarry directly leads to the disturbance emerging from below.",
+    "sent_1|sent_71": "The whole sequence of character introductions and ensuing events culminates in the session\u2019s closing summary of what they uncovered.",
+    "sent_1|sent_72": "The opening introduction of the cast is part of the session setup that concludes with Matt thanking viewers at the end.",
+    "sent_3|sent_4": "The recap of the mission follows from the explanation that Lady Kima vanished while investigating Kraghammer, which motivates the party\u2019s travel there.",
+    "sent_3|sent_5": "After being sent to Kraghammer, the narrative moves into their arrival inside the city.",
+    "sent_3|sent_6": "Once inside Kraghammer, the party\u2019s first stop is the Iron Hearth Tavern.",
+    "sent_3|sent_9": "The mission about Lady Kima leads to gathering information about where she stayed and where she went.",
+    "sent_3|sent_11": "Investigating the dark presence beneath Kraghammer leads to hearing rumors of goblins and worse coming from the mines.",
+    "sent_3|sent_42": "Learning that Nostoc is at the quarry and that Kima went into the mines leads the party to head down to the quarry.",
+    "sent_3|sent_46": "Their search for Lady Kima at Kraghammer leads to Nostoc confirming she caused trouble in his mines.",
+    "sent_3|sent_47": "Because they are looking for Lady Kima, Nostoc agrees to let them pass into the mine.",
+    "sent_3|sent_49": "Once allowed toward the mine, the party is present when the quarry disturbance erupts and fleeing dwarves are attacked.",
+    "sent_3|sent_57": "The discovery of the quarry attack prompts the guards to explain that strange abominations have been coming out of the mine.",
+    "sent_3|sent_71": "The mission to find Lady Kima and investigate the dark presence culminates in uncovering the quarry infestation and her trail deeper into the mountain.",
+    "sent_4|sent_5": "Successfully entering the dwarven city leads directly to the party being inside Kraghammer.",
+    "sent_4|sent_6": "Once inside Kraghammer, they go to the Iron Hearth Tavern as their first stop.",
+    "sent_4|sent_8": "Gaining entry lets them settle in the city and learn about the Carvers and the lower levels.",
+    "sent_4|sent_12": "After entering the city, the party splits up to gather information.",
+    "sent_4|sent_13": "The successful entry into Kraghammer enables Vex, Vax, and Tiberius to begin scouting different districts.",
+    "sent_4|sent_14": "Being inside the city also allows Scanlan and Grog to stay at the tavern and mingle with the dwarves.",
+    "sent_4|sent_19": "Entering the city and gathering initial information leads to Vex and Vax scouting Greyspine Manor.",
+    "sent_4|sent_25": "The party's arrival in Kraghammer sets up Tiberius's later attempt to visit House Thunderbrand.",
+    "sent_4|sent_36": "After getting into the city and learning more, the group later decides to pursue Greyspine Manor more directly.",
+    "sent_4|sent_42": "Their investigation after entering Kraghammer eventually leads them down to the quarry.",
+    "sent_4|sent_49": "Getting into the quarry and speaking with Nostoc leads to the escort out and the sudden outbreak from below.",
+    "sent_4|sent_71": "The successful entry into Kraghammer begins the chain of events that culminates in uncovering the deeper quarry threat and Kima's trail.",
+    "sent_8|sent_12": "Learning the city layout and law enforcement helps motivate the party to split up and gather information.",
+    "sent_8|sent_13": "Knowing the lower levels and city structure informs where different members go to investigate.",
+    "sent_8|sent_14": "After getting rooms and basic city information, some party members stay at the tavern while others scout.",
+    "sent_8|sent_36": "The information about the mines and lower levels helps lead the party to pursue Greyspine Manor and the quarry more directly.",
+    "sent_8|sent_42": "Knowing the mines and foundries are in the lower levels leads the group to head down toward the quarry.",
+    "sent_8|sent_43": "Going to the lower levels naturally results in encountering the harsher industrial area described here.",
+    "sent_6|sent_8": "Learning the tavern\u2019s rhythms and politics leads directly to paying for rooms and hearing about the Carvers and lower levels.",
+    "sent_6|sent_9": "At the tavern, Adra provides the information about Lady Kima\u2019s stay and descent into the mines.",
+    "sent_6|sent_10": "The tavern setting prompts the party to ask locals about Greyspine and his quarry business.",
+    "sent_6|sent_11": "Their time at the tavern also yields rumors about goblins and other threats coming from the mines.",
+    "sent_6|sent_12": "After gathering initial information at the tavern, the party splits up to learn more.",
+    "sent_6|sent_14": "The tavern is where Scanlan and Grog remain while the others scout, leading them into dwarf socializing.",
+    "sent_6|sent_15": "Being at the tavern and engaging the locals causes Grog and Scanlan to draw attention and start the party atmosphere.",
+    "sent_6|sent_16": "Their tavern socializing leads them to meet Balgus and offer wine for information.",
+    "sent_6|sent_30": "The tavern scene escalates into chaos when the evening\u2019s socializing leads to Trinket being dragged into the fighting ring.",
+    "sent_6|sent_35": "The tavern entertainment defuses the conflict and improves the party\u2019s reputation, which is the outcome of the scene at the Iron Hearth.",
+    "sent_9|sent_24": "Learning that Kima stayed at the inn and went into the mines helps the party infer the quarry/mines are the place to continue searching for her and leads to the later decision to seek Nostoc at the quarry.",
+    "sent_9|sent_46": "Adra\u2019s information about Kima going into the mines is directly confirmed later when Nostoc says she caused trouble in his mines.",
+    "sent_9|sent_47": "Because Kima went into the mines, Nostoc agrees to let the party pass into the mine to look for her.",
+    "sent_9|sent_71": "The information that Kima went down into the mines contributes to the conclusion that her trail leads deeper into the mountain.",
+    "sent_10|sent_17": "Learning that Nostoc owns the quarry and is tied to the Keystone Quarry leads directly to the later information about Greyspine Manor and his role in the mines.",
+    "sent_10|sent_24": "Because the group asks about Nostoc and learns his quarry connection, they are pointed toward the quarry as the place to find him.",
+    "sent_10|sent_44": "Knowing Nostoc is tied to the quarry sets up the party going there and presenting the wine to gain access to him.",
+    "sent_10|sent_45": "The inquiry about Nostoc leads to the party meeting him and learning his demeanor firsthand.",
+    "sent_10|sent_46": "Speaking with Nostoc results in his confirmation that Lady Kima caused trouble in his mines.",
+    "sent_10|sent_47": "Nostoc\u2019s response to their questions leads him to allow the party into the mine to look for Lady Kima.",
+    "sent_10|sent_48": "His businesslike warning follows from the party\u2019s request to enter and sets the terms of their access.",
+    "sent_14|sent_15": "Staying behind at the tavern leads to Grog and Scanlan engaging with the dwarves socially.",
+    "sent_14|sent_16": "Their socializing at the tavern leads them to meet Balgus and negotiate for information.",
+    "sent_14|sent_30": "Their time at the tavern sets up the later chaos when Trinket is dragged into the fighting ring there.",
+    "sent_11|sent_49": "Rumors that goblins and worse things are coming out of the mines are followed by the actual disturbance from below, with fleeing dwarves and goblins emerging.",
+    "sent_11|sent_57": "The rumors are later confirmed when the guards admit that strange abominations have been coming out of the mine.",
+    "sent_11|sent_71": "The rumor sets up the later discovery that the quarry is infested with something far worse than goblins.",
+    "sent_16|sent_17": "Balgus is offered wine in exchange for information, which leads him to share Greyspine Manor\u2019s location and background.",
+    "sent_16|sent_18": "During the same exchange for information, Balgus mentions House Thunderbrand as part of what he tells the party.",
+    "sent_15|sent_30": "Grog and Scanlan staying at the tavern leads directly to the evening chaos there when Trinket is dragged into the fighting ring.",
+    "sent_15|sent_34": "Scanlan\u2019s drinks and charm help turn the tavern into a party, which contributes to the crowd being won over instead of a brawl breaking out.",
+    "sent_15|sent_35": "The crowd being entertained and the situation defused follows from Grog and Scanlan drawing the tavern into social revelry.",
+    "sent_12|sent_13": "Splitting up to gather information directly leads to Vex/Vax and Tiberius taking separate scouting routes.",
+    "sent_12|sent_14": "The split also leaves Scanlan and Grog behind at the tavern.",
+    "sent_12|sent_19": "Dividing the party enables Vex and Vax to conduct reconnaissance of Greyspine Manor.",
+    "sent_12|sent_25": "The split sends Tiberius to House Thunderbrand, where his visit goes badly.",
+    "sent_12|sent_30": "Leaving Scanlan and Grog at the tavern sets up the later chaos there when Trinket is dragged into the ring.",
+    "sent_13|sent_19": "Splitting up to gather information directly leads Vex and Vax to scout Greyspine Manor.",
+    "sent_13|sent_25": "The split also sends Tiberius toward House Thunderbrand, leading to his failed visit.",
+    "sent_17|sent_24": "Learning where Greyspine Manor is and who controls the quarry helps the twins know the quarry is the place to go to speak with Nostoc Greyspine.",
+    "sent_17|sent_36": "Balgus\u2019s warning about the Greyspines being tied to the mines motivates the party to pursue Greyspine Manor more directly.",
+    "sent_17|sent_38": "Knowing the manor\u2019s location and the Greyspines\u2019 importance enables the party to return there and get past the Carvers with persuasion.",
+    "sent_17|sent_42": "After confirming Nostoc is at the quarry, the party heads down there to meet him.",
+    "sent_17|sent_44": "Because they know the quarry is tied to Nostoc Greyspine, they present the wine to the guards there to gain access.",
+    "sent_21|sent_30": "Trinket being brought into the district and causing a stir leads to the later tavern chaos when he is dragged into the fighting ring.",
+    "sent_22|sent_23": "Seeing Greyspine Manor leads the guards to explain the Greyspines\u2019 status and reputation.",
+    "sent_22|sent_24": "The reconnaissance of the manor leads the twins to learn the quarry is where Nostoc can be found.",
+    "sent_18|sent_13": "Mentioning House Thunderbrand as the arcane family motivates Tiberius to head there during the party split.",
+    "sent_18|sent_25": "Identifying House Thunderbrand sets up Tiberius\u2019s attempt to visit it.",
+    "sent_18|sent_29": "The House Thunderbrand mention is part of the encounter that leads Tiberius to learn about the city\u2019s arcane elite and their protections.",
+    "sent_19|sent_20": "The reconnaissance leads directly to being shadowed and questioned by the Carvers in the wealthy district.",
+    "sent_19|sent_21": "During the scouting, Trinket\u2019s presence causes the guards to object to him entering the district.",
+    "sent_19|sent_22": "The scouting lets the twins actually see Greyspine Manor.",
+    "sent_19|sent_23": "The guards\u2019 questioning during the reconnaissance reveals the Greyspines\u2019 status and reputation.",
+    "sent_19|sent_24": "The information gathered on the scouting run tells them the quarry is where Nostoc can be found.",
+    "sent_20|sent_21": "Being shadowed and questioned by the Carvers leads directly to their warning about Trinket in the district.",
+    "sent_20|sent_22": "The reconnaissance under guard scrutiny still allows the twins to see Greyspine Manor.",
+    "sent_20|sent_23": "The guards\u2019 questioning and shadowing lead to their explanation of the Greyspines\u2019 status and reputation.",
+    "sent_20|sent_24": "The Carvers\u2019 warning and questioning help direct the twins toward the quarry as the place to find Nostoc Greyspine.",
+    "sent_26|sent_28": "After the rune blasts him, the Carvers arrive and he talks his way out of arrest.",
+    "sent_26|sent_29": "The failed attempt and warding reveal that the Thunderbrands are heavily protected and not to be trifled with.",
+    "sent_23|sent_24": "Learning the Greyspines are powerful and tied to the mines leads the twins to seek the quarry as the place to speak with Nostoc Greyspine.",
+    "sent_23|sent_36": "The warning about the Greyspines' power and their connection to the mines motivates the party to pursue Greyspine Manor more directly.",
+    "sent_23|sent_38": "Their decision to approach Greyspine Manor leads them to return to the district and be received by the Greyspine servant.",
+    "sent_25|sent_26": "His attempt to visit House Thunderbrand directly leads to him stepping on the hidden rune and being blasted.",
+    "sent_25|sent_27": "After being blasted, he tries to force entry again with magic, which triggers the ward to repel him.",
+    "sent_25|sent_28": "The ward and approaching Carvers force him to talk his way out of arrest.",
+    "sent_25|sent_29": "The failed visit reveals how heavily protected the Thunderbrands and other elite families are.",
+    "sent_28|sent_29": "His successful bluffing and intimidation let him avoid arrest, leading to the realization that the Thunderbrands are heavily protected and dangerous to challenge.",
+    "sent_27|sent_28": "His failed attempt to force entry triggers the Carvers to arrive and arrest him, leading directly to his persuading them to back off.",
+    "sent_27|sent_29": "The warded, hostile encounter with House Thunderbrand results in him learning how protected and dangerous Kraghammer\u2019s elite are.",
+    "sent_24|sent_42": "Learning the quarry is where Nostoc can be found prompts the party to go there.",
+    "sent_24|sent_44": "Knowing the quarry is the right place leads them to present the wine and seek entry to see Nostoc.",
+    "sent_24|sent_47": "Their visit to the quarry and request to speak with Nostoc leads to his decision to let them pass into the mine.",
+    "sent_24|sent_49": "Being allowed toward the quarry/mine puts them in position to witness the disturbance and the fleeing dwarves.",
+    "sent_24|sent_71": "The quarry lead ultimately results in the party uncovering that the trail goes deeper into the mountain.",
+    "sent_29|sent_25": "Learning that House Thunderbrand is the arcane family motivates Tiberius\u2019s attempt to visit it.",
+    "sent_31|sent_32": "Keyleth rushing in to protect Trinket directly leads to her polymorphing him and joining the improvised bear performance.",
+    "sent_31|sent_34": "Her intervention to protect Trinket helps turn the confrontation into entertainment instead of a brawl.",
+    "sent_31|sent_35": "Keyleth\u2019s actions defuse the tavern chaos, allowing the party to leave with the crowd won over.",
+    "sent_32|sent_34": "Keyleth\u2019s polymorph and the bear performance directly turn the dangerous tavern confrontation into entertainment instead of a brawl.",
+    "sent_32|sent_35": "The bear performance and crowd-pleasing act defuse the situation, leading to the tavern cheering and the party leaving with a better reputation.",
+    "sent_30|sent_31": "Trinket being dragged into the fighting ring prompts Keyleth to rush in and protect him.",
+    "sent_30|sent_32": "Keyleth\u2019s intervention leads to the polymorph-and-bear performance that turns the chaos into a spectacle.",
+    "sent_30|sent_33": "The tavern chaos and fighting ring situation leads Vax to try to knock Balgus out in the fog.",
+    "sent_30|sent_34": "The confrontation in the tavern leads the party to defuse it by turning it into entertainment instead of a brawl.",
+    "sent_30|sent_35": "Once the crowd is won over and the situation is defused, the party leaves with a better reputation.",
+    "sent_33|sent_34": "Vax\u2019s failed attempt to knock out Balgus helps shift the scene away from a real brawl into the crowd-pleasing performance that follows.",
+    "sent_33|sent_35": "The crowd being won over after the tavern entertainment directly leads to the situation being defused and the party leaving on better terms.",
+    "sent_35|sent_36": "Defusing the tavern conflict and improving their reputation gives the party a safe opening to rest and then continue pursuing Greyspine Manor.",
+    "sent_35|sent_37": "Their improved standing after the successful tavern performance helps them return to the district with the wine as a friendly offering.",
+    "sent_34|sent_35": "Winning over the crowd with the bear performance directly defuses the tavern conflict and leads to the party leaving on better terms.",
+    "sent_37|sent_38": "Decorating and bringing the wine back helps them gain access to Greyspine Manor after persuasion.",
+    "sent_37|sent_44": "The wine they brought is later presented to the quarry guards, enabling entry to see Nostoc Greyspine.",
+    "sent_37|sent_42": "After successfully visiting the manor and learning Nostoc is at the quarry, they head down there.",
+    "sent_37|sent_43": "Going to the residential district and then onward toward the quarry leads them into the lower industrial levels of Kraghammer.",
+    "sent_40|sent_41": "After exploring the manor briefly, Scanlan gives up and rejoins the party.",
+    "sent_40|sent_42": "Once Scanlan rejoins the group, they proceed to head down to the quarry.",
+    "sent_39|sent_42": "Learning Nostoc is at the quarry and that the Ironkeeper is unavailable prompts the party to go directly to the quarry.",
+    "sent_39|sent_44": "Because Nostoc is at the quarry, the party goes there and presents the wine to gain access to him.",
+    "sent_39|sent_47": "Nostoc\u2019s confirmation that he is not taking visitors leads him to refuse discussion but still allow the party into the mine to look for Kima.",
+    "sent_39|sent_48": "In the same meeting, his refusal to be bothered leads him to warn them not to interfere with his business or steal anything.",
+    "sent_38|sent_39": "Magrim receiving the party at the manor leads directly to him confirming Nostoc\u2019s location and the Ironkeeper\u2019s unavailability.",
+    "sent_38|sent_40": "Being admitted to the manor gives Scanlan the opportunity to sneak inside and explore.",
+    "sent_38|sent_41": "After exploring the manor, Scanlan eventually gives up and rejoins the party.",
+    "sent_38|sent_42": "Once they finish at the manor, the group heads down to the quarry.",
+    "sent_41|sent_40": "After giving up on forcing entry, Scanlan rejoins the rest of the party at the manor.",
+    "sent_41|sent_42": "Once Scanlan rejoins the group, they proceed together to head down to the quarry.",
+    "sent_42|sent_43": "Heading down to the quarry leads directly to the lower industrial levels of Kraghammer.",
+    "sent_42|sent_44": "Arriving at the quarry enables them to present the wine to the guards and gain entry to see Nostoc.",
+    "sent_42|sent_45": "Getting into the quarry leads to meeting Nostoc Greyspine.",
+    "sent_42|sent_46": "Speaking with Nostoc leads him to confirm Lady Kima\u2019s actions in the mines.",
+    "sent_42|sent_47": "Nostoc\u2019s conversation with the party leads to his permission for them to pass into the mine.",
+    "sent_42|sent_48": "The quarry meeting leads Nostoc to set conditions that they stay out of his business and not steal.",
+    "sent_42|sent_49": "Being escorted out after the quarry meeting is followed by the bell and the goblin attack emerging from below.",
+    "sent_43|sent_5": "Describing the lower levels as industrial with foundries and tunnels directly supports the later depiction of Kraghammer as an underground metropolis carved into the mountain.",
+    "sent_43|sent_8": "The industrial lower levels are where the mines and foundries lie, which is why the party later learns that fact at the tavern.",
+    "sent_47|sent_49": "By agreeing to let the party into the mine, Nostoc\u2019s decision puts them in position to be escorted out and encounter the emergency below the quarry.",
+    "sent_47|sent_71": "His permission to enter the mine advances the investigation, which ultimately reveals that Lady Kima\u2019s trail leads deeper into the mountain.",
+    "sent_46|sent_47": "Nostoc\u2019s confirmation that Kima caused trouble leads him to agree to let the party pass into the mine to look for her.",
+    "sent_46|sent_48": "After hearing about Kima\u2019s intrusion, he sets conditions for their access and warns them not to interfere with his business or steal.",
+    "sent_48|sent_47": "Nostoc\u2019s warning that they must stay out of his business and not steal anything is followed by his decision to let them pass into the mine if they are looking for Lady Kima.",
+    "sent_48|sent_49": "After granting them access and escorting them out, the bell rings and the guards report an emergency from below, leading the party toward the disturbance.",
+    "sent_48|sent_71": "Nostoc\u2019s permission to enter the mine sets up the party\u2019s deeper investigation, which ultimately reveals the quarry\u2019s infestation and advances Lady Kima\u2019s trail.",
+    "sent_51|sent_52": "Percy\u2019s shot with Bad News is part of the ongoing combat and directly contributes to the party\u2019s attack sequence against the quarry threats.",
+    "sent_51|sent_55": "His devastating shot helps the party realize the fight is not over and that a larger threat is still approaching.",
+    "sent_51|sent_60": "The shot is one of the attacks in the battle that leads into the decisive fight against the stitched naga.",
+    "sent_51|sent_68": "Percy\u2019s attack contributes to wearing down the monster, helping set up its eventual defeat.",
+    "sent_52|sent_55": "Tiberius\u2019s Fireball and Telekinesis help defeat the ogres, but the narration immediately says the real threat is still coming, leading into the next phase of the battle.",
+    "sent_52|sent_56": "His area attack contributes to the party\u2019s control of the battlefield, enabling Keyleth to seal the tunnel and buy time.",
+    "sent_52|sent_59": "Knocking the ogres prone and clearing the first wave leads directly to the party bracing for the next phase of the fight.",
+    "sent_52|sent_60": "The Fireball/Telekinesis attack is part of the combat sequence that continues into the brutal but decisive battle against the stitched naga.",
+    "sent_53|sent_55": "Vex\u2019s shot helps defeat one ogre, but the narration immediately notes that a larger threat is still approaching.",
+    "sent_53|sent_56": "After dropping the ogre, the party responds to the ongoing danger by sealing the tunnel to buy time.",
+    "sent_53|sent_58": "The tunnel defense fails under pressure, allowing the stitched naga-like creature to burst through.",
+    "sent_53|sent_59": "Vex\u2019s attack is part of the first phase of combat that leads the party to brace for the next phase.",
+    "sent_53|sent_60": "Dropping one ogre contributes to the party winning the opening exchange and continuing into the larger battle.",
+    "sent_45|sent_46": "Nostoc\u2019s businesslike demeanor leads into his factual confirmation about Lady Kima\u2019s actions in the mines.",
+    "sent_45|sent_47": "His stern, no-nonsense attitude explains why he refuses to discuss motives but still grants passage if they are searching for her.",
+    "sent_45|sent_48": "His hard business demeanor directly results in him warning the party to stay out of his affairs and not steal.",
+    "sent_44|sent_45": "Being let into the quarry leads directly to meeting Nostoc Greyspine.",
+    "sent_44|sent_46": "Once they are admitted to see Nostoc, he explains what Lady Kima did in his mines.",
+    "sent_44|sent_47": "After hearing their purpose, Nostoc decides to allow them into the mine.",
+    "sent_44|sent_48": "The audience with Nostoc results in him warning them not to interfere or steal.",
+    "sent_44|sent_49": "After they are escorted out from seeing Nostoc, the alarm from below triggers the next disturbance.",
+    "sent_44|sent_50": "The fleeing dwarves and goblins emerging from the quarry directly start the combat.",
+    "sent_44|sent_51": "The battle beginning gives Percy the opening to fire Bad News.",
+    "sent_44|sent_52": "Once combat is underway, Tiberius follows up with Fireball and Telekinesis.",
+    "sent_44|sent_53": "The ongoing fight lets Vex target an ogre with Hunter\u2019s Mark and Lightning Arrow.",
+    "sent_44|sent_54": "The quarry battle continues, allowing Grog and Vax to finish off enemies.",
+    "sent_44|sent_55": "After the initial wave is handled, the narrative signals that a bigger threat is still approaching.",
+    "sent_44|sent_56": "Seeing the danger from the mine prompts Keyleth to seal the tunnel to buy time.",
+    "sent_44|sent_57": "Keyleth\u2019s attempt to hold the line leads the guards to explain they do not know what is coming out.",
+    "sent_44|sent_58": "Repeated impacts on the sealed tunnel cause the creature to burst through.",
+    "sent_44|sent_59": "The monster breaking through forces the party to brace for the next phase of the fight.",
+    "sent_44|sent_60": "The second-phase battle follows directly from the creature emerging.",
+    "sent_44|sent_61": "The ongoing fight against the stitched naga gives Percy another shot with Bad News.",
+    "sent_44|sent_62": "During the naga battle, Tiberius attacks it with Scorching Ray and Telekinesis.",
+    "sent_44|sent_63": "The same combat situation lets Vex keep firing on the creature.",
+    "sent_44|sent_64": "In the naga fight, Grog attacks by hurling his greataxe on a chain.",
+    "sent_44|sent_65": "The naga\u2019s retaliation is a direct part of the battle that follows its emergence.",
+    "sent_44|sent_66": "As the fight continues, Vax lands dagger strikes on the creature.",
+    "sent_44|sent_67": "The party\u2019s encouragement and the battle\u2019s climax inspire Scanlan to cast Lightning Bolt.",
+    "sent_44|sent_68": "Scanlan\u2019s Lightning Bolt directly destroys the stitched naga.",
+    "sent_44|sent_69": "The naga\u2019s defeat causes the dwarves to lower their weapons and acknowledge victory.",
+    "sent_44|sent_70": "The defeated monster prompts the guards to confirm it is the kind of thing coming from the mine.",
+    "sent_44|sent_71": "The quarry battle and Nostoc\u2019s permission together reveal the deeper infestation and Kima\u2019s trail.",
+    "sent_55|sent_56": "The mention that the real threat is still coming leads directly to Keyleth sealing the tunnel in response to the ongoing danger.",
+    "sent_55|sent_58": "The looming threat culminates in the creature bursting through the cracked wall.",
+    "sent_55|sent_59": "Once the creature emerges, the party braces for the next phase of the battle.",
+    "sent_55|sent_60": "The arrival of the real threat directly starts the brutal fight against the stitched naga.",
+    "sent_49|sent_50": "The alarm about something flushing out of the quarry directly leads the party to move toward the disturbance and begin the fight.",
+    "sent_49|sent_57": "The emerging attack prompts the guards to explain they do not know what is in the mine, only that strange abominations have been coming out.",
+    "sent_49|sent_58": "The repeated impacts and the ongoing disturbance lead to the wall breaking and the naga-like creature bursting through.",
+    "sent_49|sent_59": "The appearance of the fleeing dwarves and goblins signals the start of a larger battle phase, so the party braces for what comes next.",
+    "sent_49|sent_60": "The quarry disturbance escalates into the brutal fight against the stitched naga.",
+    "sent_49|sent_69": "The party\u2019s battle against the quarry threat ends with the dwarves lowering their weapons and acknowledging victory.",
+    "sent_49|sent_70": "The revealed quarry attack and monster encounter lead the guards to confirm that this is what has been coming out of the mine.",
+    "sent_49|sent_71": "The quarry attack and the discovery of the deeper threat directly shape the session\u2019s closing summary about the infested quarry and Lady Kima\u2019s trail.",
+    "sent_56|sent_57": "Sealing the tunnel buys time for the guards to explain what is coming out of the mine.",
+    "sent_56|sent_58": "The wall is meant to hold back the threat, but repeated impacts crack it and allow the creature to burst through.",
+    "sent_56|sent_59": "Once the creature breaks through the sealed tunnel, the party braces for the next phase of combat.",
+    "sent_56|sent_60": "Keyleth\u2019s wall only delays the threat, leading directly into the battle against the stitched naga.",
+    "sent_57|sent_58": "Their admission that only strange abominations have been coming out of the mine is immediately followed by the creature bursting through the wall.",
+    "sent_57|sent_59": "The revelation that something unknown and dangerous is coming from below prompts the party to brace for the next phase of combat.",
+    "sent_57|sent_70": "The guards\u2019 uncertainty about what is in the mine is resolved when they later confirm the abomination is the kind of thing coming out of it.",
+    "sent_57|sent_71": "The guards\u2019 report that abominations are coming from the mine contributes to the conclusion that the quarry is infested with something worse than goblins.",
+    "sent_54|sent_55": "Grog and Vax\u2019s kills clear the lesser enemies, but the narration immediately says the real threat is still coming.",
+    "sent_54|sent_56": "Their success against the goblins and ogres leads Keyleth to seal the tunnel to buy time and assess the larger threat.",
+    "sent_54|sent_58": "The ongoing battle and sealed tunnel are followed by the wall cracking and the larger abomination bursting through.",
+    "sent_54|sent_59": "Defeating the goblins and ogres sets up the party bracing for the next phase of the fight.",
+    "sent_54|sent_60": "Their initial combat actions directly lead into the full battle against the stitched naga.",
+    "sent_36|sent_37": "After deciding to pursue Greyspine Manor, they next return to the district prepared to approach it again.",
+    "sent_36|sent_38": "Their renewed decision to go to Greyspine Manor leads directly to them returning there and being admitted by the Carvers.",
+    "sent_36|sent_39": "Going to Greyspine Manor results in Magrim confirming Nostoc\u2019s location and the Ironkeeper\u2019s unavailability.",
+    "sent_36|sent_40": "Once at the manor, Scanlan sneaks inside to investigate while the party is there.",
+    "sent_36|sent_41": "After his brief exploration of the manor, Scanlan gives up and rejoins the group.",
+    "sent_36|sent_42": "Having finished at the manor, the group proceeds to the quarry to find Nostoc.",
+    "sent_36|sent_43": "Heading down to the quarry takes them into the harsher lower levels of Kraghammer.",
+    "sent_36|sent_44": "Their decision to go to the quarry leads them to present the wine and gain entry to see Nostoc.",
+    "sent_36|sent_45": "Being let in to see Nostoc results in his introduction and description.",
+    "sent_36|sent_46": "Meeting Nostoc leads to him confirming Lady Kima\u2019s actions in his mines.",
+    "sent_36|sent_47": "Because they are looking for Lady Kima, Nostoc agrees to let them pass into the mine.",
+    "sent_36|sent_48": "During the meeting, Nostoc sets conditions for their access and warns them not to interfere or steal.",
+    "sent_36|sent_49": "As they are escorted out after the meeting, the disturbance from below begins and the party moves toward it.",
+    "sent_36|sent_50": "Finding dwarves fleeing from the tunnels and goblins pouring out of the mine directly starts the fight.",
+    "sent_36|sent_51": "The opening of the battle gives Percy the chance to fire Bad News for the first time.",
+    "sent_36|sent_52": "Once combat begins, Tiberius follows up with Fireball and Telekinesis.",
+    "sent_36|sent_53": "The ongoing fight lets Vex target an ogre with Hunter\u2019s Mark and Lightning Arrow.",
+    "sent_36|sent_54": "As the battle continues, Grog and Vax finish off enemies in melee.",
+    "sent_36|sent_55": "After the initial wave is handled, the narration signals that a bigger threat is still approaching.",
+    "sent_36|sent_56": "Seeing the larger threat coming prompts Keyleth to seal the tunnel to buy time.",
+    "sent_36|sent_57": "Keyleth\u2019s attempt to hold the line leads the guards to admit they do not know what is below.",
+    "sent_36|sent_58": "The wall holding back the tunnel eventually breaks, allowing the stitched naga-like creature to burst through.",
+    "sent_36|sent_59": "The emergence of the creature forces the party to brace for a second phase of combat.",
+    "sent_36|sent_60": "Bracing for the second phase leads into the full fight against the stitched naga.",
+    "sent_36|sent_61": "The battle against the naga prompts Percy to take aim with Bad News.",
+    "sent_36|sent_62": "Once Percy engages, Tiberius follows with Scorching Ray and Telekinesis against the naga.",
+    "sent_36|sent_63": "The ongoing naga fight lets Vex keep up pressure with arrows and Hunter\u2019s Mark.",
+    "sent_36|sent_64": "As the fight continues, Grog attacks by hurling his greataxe on a chain.",
+    "sent_36|sent_65": "The naga\u2019s counterattacks during the fight poison Keyleth and wound Tiberius.",
+    "sent_36|sent_66": "After the naga retaliates, Vax lands dagger strikes that expose its seams.",
+    "sent_36|sent_67": "The party\u2019s encouragement during the battle inspires Scanlan to unleash Lightning Bolt.",
+    "sent_36|sent_68": "Scanlan\u2019s Lightning Bolt directly tears through the naga\u2019s heads and kills it.",
+    "sent_36|sent_69": "The naga\u2019s defeat causes the dwarves to lower their weapons and acknowledge the party\u2019s victory.",
+    "sent_36|sent_70": "The guards\u2019 confirmation follows from the battle and explains what has been coming out of the mine.",
+    "sent_36|sent_71": "The victory over the creature and the information from the guards lead to the session\u2019s closing summary of the quarry threat and Kima\u2019s trail.",
+    "sent_50|sent_51": "Once the goblins pour out and combat starts, Percy can fire Bad News for the first time.",
+    "sent_50|sent_52": "The ongoing fight enables Tiberius to respond with Fireball and Telekinesis.",
+    "sent_50|sent_53": "The battle gives Vex a target to mark and strike with Lightning Arrow.",
+    "sent_50|sent_54": "As the goblins and ogres are engaged, Grog and Vax can finish them off in melee.",
+    "sent_50|sent_55": "The initial wave of enemies is not the main danger, leading to the reveal that a bigger threat is still coming.",
+    "sent_50|sent_56": "Because the fight has begun and enemies are emerging, Keyleth seals the tunnel to buy time.",
+    "sent_50|sent_57": "Keyleth\u2019s attempt to hold the line prompts the guards to explain what they know about the mine.",
+    "sent_50|sent_58": "The wall holding back the tunnel eventually breaks, allowing the stitched naga to burst through.",
+    "sent_50|sent_59": "The appearance of the naga forces the party to brace for the next phase of combat.",
+    "sent_50|sent_60": "After the creature emerges, the party engages it in a brutal but decisive fight.",
+    "sent_50|sent_61": "The naga battle leads Percy to take aim again with Bad News.",
+    "sent_50|sent_62": "The ongoing naga fight enables Tiberius to attack with Scorching Ray and Telekinesis.",
+    "sent_50|sent_63": "The battle gives Vex another chance to keep pressure on the creature with arrows.",
+    "sent_50|sent_64": "In the same fight, Grog can hurl his greataxe at the monster.",
+    "sent_50|sent_65": "The naga\u2019s retaliation is part of the combat that follows the source event.",
+    "sent_50|sent_66": "The continued fight allows Vax to land dagger strikes on the creature.",
+    "sent_50|sent_67": "As the battle continues, Scanlan is able to unleash Lightning Bolt.",
+    "sent_50|sent_68": "Scanlan\u2019s Lightning Bolt directly tears through the monster and causes it to collapse.",
+    "sent_50|sent_69": "The monster\u2019s defeat causes the dwarves to lower their weapons and acknowledge victory.",
+    "sent_50|sent_70": "The battle reveals the kind of horror coming out of the mine, which the guards then confirm.",
+    "sent_50|sent_71": "The fight exposes that the quarry is infested with something worse than goblins, advancing the session\u2019s conclusion.",
+    "sent_58|sent_59": "The creature bursting through directly triggers the party to brace for the next phase of combat.",
+    "sent_58|sent_60": "Its emergence initiates the brutal fight against the stitched naga.",
+    "sent_58|sent_71": "The naga\u2019s appearance reveals the quarry contains something far worse than goblins, contributing to the session\u2019s concluding discovery.",
+    "sent_61|sent_51": "Percy taking aim with Bad News directly enables his subsequent devastating shot.",
+    "sent_61|sent_60": "Percy\u2019s opening shot is part of the combat sequence that leads into the full fight against the stitched naga.",
+    "sent_61|sent_68": "Percy\u2019s attack contributes to the damage that helps bring the stitched naga down.",
+    "sent_63|sent_68": "Vex\u2019s sustained arrow fire helps wear down the stitched naga, contributing to the damage that allows the party to finish it off.",
+    "sent_63|sent_69": "Her continued pressure on the creature helps the party defeat it, leading the dwarves to lower their weapons and acknowledge the victory.",
+    "sent_63|sent_70": "Her attacks are part of the combat against the quarry monster, which is the same threat the guards later identify as coming from the mine.",
+    "sent_63|sent_71": "Her damage contributes to the party\u2019s defeat of the abomination, which advances the discovery that the quarry is infested with something worse than goblins and that Kima\u2019s trail goes deeper.",
+    "sent_65|sent_66": "Keyleth\u2019s earlier Wall of Stone and the ongoing battle help set up the continued fight, leading directly to Vax\u2019s follow-up attacks on the naga.",
+    "sent_65|sent_67": "The naga\u2019s attack and the party\u2019s need to finish it off prompt Scanlan to unleash his Lightning Bolt in response.",
+    "sent_65|sent_68": "Scanlan\u2019s Lightning Bolt directly tears through the naga and causes it to collapse dead.",
+    "sent_65|sent_69": "The naga\u2019s defeat leads the dwarves to lower their weapons and acknowledge the party\u2019s victory.",
+    "sent_65|sent_70": "The creature\u2019s death reveals what has been coming out of the mine, so the guards confirm it is one of those horrors.",
+    "sent_65|sent_71": "The naga\u2019s defeat and the guards\u2019 confirmation reveal the quarry infestation and deepen the Lady Kima trail, which is why the session ends with that conclusion.",
+    "sent_59|sent_60": "Bracing for the second phase directly leads into the ensuing fight against the stitched naga.",
+    "sent_59|sent_61": "Once the second phase begins, Percy takes aim as part of that battle.",
+    "sent_59|sent_62": "The second-phase battle enables Tiberius to attack the naga with Scorching Ray and Telekinesis.",
+    "sent_59|sent_63": "The ongoing second phase leads Vex to continue attacking the creature.",
+    "sent_59|sent_64": "The battle continuation leads Grog to keep fighting the naga.",
+    "sent_59|sent_65": "Facing the second-phase threat causes the naga to retaliate with bites and venomous strikes.",
+    "sent_59|sent_66": "The prolonged fight leads Vax to land follow-up dagger strikes on the creature.",
+    "sent_59|sent_67": "As the party braces for the second phase, Scanlan is able to unleash his Lightning Bolt in the fight.",
+    "sent_59|sent_68": "Scanlan\u2019s Lightning Bolt directly tears through the naga and causes it to collapse.",
+    "sent_59|sent_69": "The naga\u2019s defeat causes the dwarves to lower their weapons and acknowledge the party\u2019s victory.",
+    "sent_59|sent_70": "The battle\u2019s outcome leads the guards to confirm that the creature came from the mine.",
+    "sent_59|sent_71": "The second-phase battle and its aftermath reveal the quarry\u2019s infestation and deepen the trail toward Lady Kima.",
+    "sent_64|sent_66": "Grog\u2019s axe attack helps damage and destabilize the stitched naga, enabling Vax\u2019s follow-up dagger strikes to carve into its seams.",
+    "sent_64|sent_67": "By ripping the greataxe free and continuing the assault, Grog contributes to the pressure on the monster that sets up Scanlan\u2019s finishing spell.",
+    "sent_64|sent_68": "Grog\u2019s attack is part of the sequence of blows that weakens the abomination and leads to its collapse.",
+    "sent_64|sent_69": "Grog\u2019s damage contributes to the party\u2019s overall success in defeating the monster, after which the dwarves acknowledge their victory.",
+    "sent_64|sent_70": "Grog\u2019s strike is one of the attacks in the battle that reveals and confirms the kind of creature coming from the mine.",
+    "sent_64|sent_71": "Because Grog helps defeat the stitched naga, the party uncovers that the quarry contains something far worse than goblins.",
+    "sent_60|sent_61": "The naga fight being underway enables Percy to take aim and continue the battle.",
+    "sent_60|sent_62": "The ongoing fight against the stitched naga leads Tiberius to attack it with Scorching Ray and Telekinesis.",
+    "sent_60|sent_63": "Because the naga battle continues, Vex keeps firing on the creature with Hunter\u2019s Mark.",
+    "sent_60|sent_64": "The decisive fight prompts Grog and Vax to keep attacking the naga until it is defeated.",
+    "sent_60|sent_65": "The naga\u2019s continued resistance causes it to retaliate with bites and venomous strikes.",
+    "sent_60|sent_66": "The battle\u2019s progression leads Vax to land finishing dagger strikes on the creature.",
+    "sent_60|sent_67": "As the fight nears its climax, Scanlan is prompted to unleash Lightning Bolt.",
+    "sent_60|sent_68": "Scanlan\u2019s Lightning Bolt directly tears through the naga and causes it to collapse dead.",
+    "sent_60|sent_69": "The naga\u2019s defeat causes the dwarves to lower their weapons and acknowledge the party\u2019s victory.",
+    "sent_60|sent_70": "The party\u2019s victory over the stitched naga leads the guards to confirm that this is what has been coming out of the mine.",
+    "sent_60|sent_71": "Defeating the naga and learning its origin leads to the session\u2019s conclusion that the quarry holds something worse than goblins and that Kima\u2019s trail goes deeper.",
+    "sent_67|sent_68": "Scanlan\u2019s Lightning Bolt directly finishes the stitched naga, causing it to collapse and die.",
+    "sent_67|sent_69": "The monster\u2019s defeat from Scanlan\u2019s spell leads the dwarves to lower their weapons and acknowledge the party\u2019s victory.",
+    "sent_67|sent_70": "Killing the abomination prompts the guards to confirm that this is the kind of creature coming out of the mine.",
+    "sent_67|sent_71": "The battle\u2019s resolution and the revelation about the creature lead into the session\u2019s closing summary about the quarry\u2019s infestation and Kima\u2019s trail.",
+    "sent_68|sent_69": "The abomination collapsing dead directly causes the dwarves to lower their weapons and acknowledge the party's victory.",
+    "sent_68|sent_70": "The creature's defeat leads the guards to confirm that this is the kind of threat coming out of the mine.",
+    "sent_68|sent_71": "Killing the abomination reveals the quarry is infested with something worse than goblins and advances Lady Kima's trail deeper into the mountain, which is why the session ends on that discovery.",
+    "sent_62|sent_65": "Tiberius\u2019s attack weakens the stitched naga, prompting its retaliation with bites and venomous strikes that wound him and Keyleth.",
+    "sent_62|sent_68": "Tiberius\u2019s Scorching Ray and Telekinesis contribute to damaging and destabilizing the naga, helping set up its eventual defeat.",
+    "sent_62|sent_69": "His attack is part of the party\u2019s damage output that leads to the monster being killed and the dwarves acknowledging victory.",
+    "sent_62|sent_70": "By helping defeat the abomination, his attack contributes to revealing that this is the kind of creature coming from the mine.",
+    "sent_62|sent_71": "His damage to the stitched naga is part of the battle that uncovers the quarry\u2019s deeper infestation and advances the trail toward Lady Kima.",
+    "sent_71|sent_72": "Discovering the quarry infestation and Kima\u2019s deeper trail leads into the session\u2019s wrap-up, where Matt closes the stream and promises more next week.",
+    "sent_69|sent_70": "The dwarves lowering their weapons after the victory leads directly to the guards confirming what has been coming out of the mine.",
+    "sent_69|sent_71": "The party\u2019s victory and the guards\u2019 confirmation reveal the quarry\u2019s deeper threat, which is what the session ends on.",
+    "sent_66|sent_68": "Vax\u2019s dagger strikes expose the creature\u2019s weak seams, helping set up its collapse in the next beat.",
+    "sent_66|sent_69": "The creature being fatally weakened by the party\u2019s attacks leads the dwarves to lower their weapons and acknowledge the victory.",
+    "sent_66|sent_70": "The abomination\u2019s defeat prompts the guards to identify it as the kind of thing coming from the mine.",
+    "sent_66|sent_71": "The monster\u2019s defeat and the guards\u2019 confirmation reveal the quarry\u2019s deeper infestation and push the investigation further into the mountain.",
+    "sent_70|sent_71": "The guards\u2019 confirmation that the creature came from the mine supports the conclusion that the quarry is infested with something worse than goblins."
+  }
+}

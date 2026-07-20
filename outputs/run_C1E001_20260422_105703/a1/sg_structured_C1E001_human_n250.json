@@ -1,3 +1,1664 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:003582e5ac364d3299f1432d2a590f4a19c9e43a52e4f88b3bd8c26e8b14cd70
-size 58732
+{
+  "events": [
+    {
+      "id": "sent_0",
+      "description": "Matthew Mercer introduces himself and the concept of Critical Role."
+    },
+    {
+      "id": "sent_1",
+      "description": "The introduction videos for Grog, Keyleth, Percy, Scanlan, Tiberius, Vax'ildan, and Vex'ahlia are shown."
+    },
+    {
+      "id": "sent_2",
+      "description": "Matt explains how their eight-player game has been switched over from Pathfinder to Dungeons & Dragons 5th Edition."
+    },
+    {
+      "id": "sent_3",
+      "description": "One of the players, Ashley Johnson, who plays the gnome cleric Pike Trickfoot, is not present because she is in London at the BAFTA awards."
+    },
+    {
+      "id": "sent_4",
+      "description": "Donations will be accepted in the following weeks to support the crew."
+    },
+    {
+      "id": "sent_5",
+      "description": "Half of the donations will go to the charity 826LA."
+    },
+    {
+      "id": "sent_6",
+      "description": "Marisha Ray explains how 826LA helps children learn creativity, storytelling, and art."
+    },
+    {
+      "id": "sent_7",
+      "description": "She also talks about the 826LA storefront, where all proceeds go to the charity."
+    },
+    {
+      "id": "sent_8",
+      "description": "The cast introduce themselves and their roles:\n Matthew Mercer is the Dungeon Master."
+    },
+    {
+      "id": "sent_9",
+      "description": "Travis Willingham plays Grog, the goliath barbarian."
+    },
+    {
+      "id": "sent_10",
+      "description": "Laura Bailey plays Vex'ahlia, the half-elven ranger who has a pet bear named Trinket."
+    },
+    {
+      "id": "sent_11",
+      "description": "Liam O'Brien plays Vax'ildan, the half-elven rogue and twin of Vex'ahlia."
+    },
+    {
+      "id": "sent_12",
+      "description": "Taliesin Jaffe plays Percy, the human gunslinger."
+    },
+    {
+      "id": "sent_13",
+      "description": "Marisha Ray plays Keyleth, the half-elven druid."
+    },
+    {
+      "id": "sent_14",
+      "description": "Orion Acaba plays Tiberius, the dragonborn sorceror."
+    },
+    {
+      "id": "sent_15",
+      "description": "Sam Riegel plays Scanlan Shorthalt, the gnome bard."
+    },
+    {
+      "id": "sent_16",
+      "description": "\"The party had completed a large venture in saving the nearby city of Emon, one of the capitals of this human civilization of Tal'Dorei."
+    },
+    {
+      "id": "sent_17",
+      "description": "They managed to halt a demonic insurrection within the throne and as such were greeted to a heroes' celebration and had a keep built in their honor."
+    },
+    {
+      "id": "sent_18",
+      "description": "\"Over the six month period of the keep being constructed, they went on their own ways and then returned to see its final creation."
+    },
+    {
+      "id": "sent_19",
+      "description": "However, they did not have a chance to really enjoy it immediately, as one of their good friends and allies, Arcanist Allura Vysoren of the Tal'Dorei Council, came to them requesting their aid, saying that a long-time friend of hers, Lady Kima of Vord \u2014who is a very well-known and very well-respected halfing paladin of Bahamut, the platinum dragon\u2014had been gone on a pilgrimage for a while, essentially a vision quest as part of her own development as a paladin."
+    },
+    {
+      "id": "sent_20",
+      "description": "\"As part of this, she let the information go to Allura that a dark vision had come to her, saying that some sort of evil root is beginning to breed beneath Kraghammer and the mountains within."
+    },
+    {
+      "id": "sent_21",
+      "description": "Kraghammer of which is the nearby dwarven civilization that [the party] had previously not been allowed entry to, because the dwarves weren't fans of anyone without any political means of entering."
+    },
+    {
+      "id": "sent_22",
+      "description": "However, [Allura] managed to acquire the necessary documentation, offered [the party] a very substantial reward should [they] find the whereabouts of Lady Kima of Vord, and hopefully bring her back safely."
+    },
+    {
+      "id": "sent_23",
+      "description": "On the pathway to the dwarven citadel of Kraghammer, [they] were ambushed by a group of roaming barbarian goliaths, of which partway through the battle Grog managed to recognize one of them as a previous ally\u2014and no-longer-ally at this time."
+    },
+    {
+      "id": "sent_24",
+      "description": "The barbarian, for his first and only time so far, managed to avert battle through a social encounter and rolled pretty damn well on a persuasion check."
+    },
+    {
+      "id": "sent_25",
+      "description": "[...] [ He] managed to not turn it into complete bloodshed and [the party] continued on [their] way to Kraghammer, presented [their] paperwork, were given entry into the city, and that is where we begin this adventure.\"\nVox Machina have just entered the dwarven city of Kraghammer for the first time on their quest to find Lady Kima of Vord."
+    },
+    {
+      "id": "sent_26",
+      "description": "They know that she was headed for the mithral mine owned by Nostoc Greyspine, but they decide to find somewhere to sleep first."
+    },
+    {
+      "id": "sent_27",
+      "description": "The party notices a group of armored dwarves awkwardly watching them."
+    },
+    {
+      "id": "sent_28",
+      "description": "Tiberius \u2014the only one besides Pike who can speak Dwarvish\u2014asks them where they can find suitable lodgings."
+    },
+    {
+      "id": "sent_29",
+      "description": "One of the dwarves, Thompson, tells them in Common to go to \"The Pig Pits\"."
+    },
+    {
+      "id": "sent_30",
+      "description": "Vex'ahlia guesses that the Pig Pits are actual pits for pigs."
+    },
+    {
+      "id": "sent_31",
+      "description": "Thompson weakly denies this."
+    },
+    {
+      "id": "sent_32",
+      "description": "Scanlan asks for directions to the Pig Pits and the dwarf points to a distant slop of mud where livestock are kept."
+    },
+    {
+      "id": "sent_33",
+      "description": "Vex'ahlia gives a piece of gold to Thompson to show them to actual lodgings."
+    },
+    {
+      "id": "sent_34",
+      "description": "The dwarf gladly accepts the bribe and directs the group to the Iron Hearth Tavern, telling them to listen for laughter and people who are very, very drunk."
+    },
+    {
+      "id": "sent_35",
+      "description": "Vex gives him a thank you and a wink, and the party heads to the tavern."
+    },
+    {
+      "id": "sent_36",
+      "description": "Music, cheers, and arguments can be heard flowing from the tavern from several buildings away."
+    },
+    {
+      "id": "sent_37",
+      "description": "Vox Machina enters, although Grog has to duck slightly to avoid hitting his head."
+    },
+    {
+      "id": "sent_38",
+      "description": "Several nearby dwarves give strange looks to the very non-dwarven group that just entered."
+    },
+    {
+      "id": "sent_39",
+      "description": "Grog is delighted by the offer of a free drink."
+    },
+    {
+      "id": "sent_40",
+      "description": "To Vex's horror, Vax'ildan offers everyone in the tavern a round of drinks."
+    },
+    {
+      "id": "sent_41",
+      "description": "The tavern owner, Adra, appreciates his generosity."
+    },
+    {
+      "id": "sent_42",
+      "description": "Scanlan inquires about some rooms for the night."
+    },
+    {
+      "id": "sent_43",
+      "description": "After they settle their accounts, Adra warns them not to do any thing \"stupid\" near the Carvers."
+    },
+    {
+      "id": "sent_44",
+      "description": "Tiberius asks her to elaborate saying, \"I do things like that all the time.\""
+    }
+  ],
+  "causal_links": [
+    {
+      "cause": "sent_5",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_44",
+      "strength": "direct"
+    }
+  ],
+  "reasons": {
+    "sent_5|sent_6": "The donation announcement leads into explaining the charity receiving half of the donations.",
+    "sent_5|sent_7": "Stating that half the donations go to 826LA naturally leads to more details about the charity and its storefront.",
+    "sent_6|sent_7": "Explaining how 826LA helps children learn creativity, storytelling, and art naturally leads into mentioning the 826LA storefront and its proceeds.",
+    "sent_6|sent_4": "Describing the charity support motivates the announcement that donations will be accepted in the following weeks to support the crew.",
+    "sent_6|sent_5": "The explanation of 826LA directly supports the statement that half of the donations will go to that charity.",
+    "sent_3|sent_8": "Ashley\u2019s absence is part of the cast introduction segment, where the players and their roles are introduced.",
+    "sent_3|sent_15": "Her absence is mentioned while introducing the cast, including Sam Riegel and the other players.",
+    "sent_7|sent_5": "Explaining the storefront\u2019s proceeds go to the charity directly supports the earlier donation announcement.",
+    "sent_7|sent_6": "Talking about the storefront and its proceeds leads into Marisha\u2019s explanation of how 826LA benefits children.",
+    "sent_1|sent_8": "The introduction videos showing each character lead into the cast introducing themselves and their roles.",
+    "sent_1|sent_9": "Grog's introduction video directly leads to Travis identifying himself as the player for Grog.",
+    "sent_1|sent_10": "Vex'ahlia's introduction video directly leads to Laura Bailey introducing her role.",
+    "sent_1|sent_11": "Vax'ildan's introduction video directly leads to Liam O'Brien introducing his role.",
+    "sent_1|sent_12": "Percy's introduction video directly leads to Taliesin Jaffe introducing his role.",
+    "sent_1|sent_13": "Keyleth's introduction video directly leads to Marisha Ray introducing her role.",
+    "sent_1|sent_14": "Tiberius's introduction video directly leads to Orion Acaba introducing his role.",
+    "sent_1|sent_15": "Scanlan's introduction video directly leads to Sam Riegel introducing his role.",
+    "sent_0|sent_1": "After introducing Critical Role, the show proceeds to the introduction videos for the cast members.",
+    "sent_0|sent_2": "The introduction of the show leads into Matt explaining the game system change.",
+    "sent_0|sent_3": "The opening introduction is followed by Matt noting Ashley Johnson is absent.",
+    "sent_0|sent_4": "The introduction segment includes the announcement that donations will be accepted.",
+    "sent_0|sent_5": "The donation announcement leads to the explanation that half will go to 826LA.",
+    "sent_0|sent_6": "The mention of 826LA leads to Marisha explaining what the charity does.",
+    "sent_0|sent_7": "Marisha's explanation of 826LA leads to her describing the storefront and proceeds.",
+    "sent_0|sent_8": "After introducing the concept of Critical Role, the cast introduce themselves and their roles.",
+    "sent_4|sent_5": "The donation announcement directly leads to the statement about where half of the donations will go.",
+    "sent_9|sent_1": "Grog is one of the cast members whose introduction video is shown.",
+    "sent_9|sent_8": "The source is part of the cast introductions, leading into the full list of who plays which role.",
+    "sent_8|sent_9": "The cast introducing themselves and their roles directly leads to Travis Willingham being identified as Grog.",
+    "sent_8|sent_10": "The cast introducing themselves and their roles directly leads to Laura Bailey being identified as Vex'ahlia.",
+    "sent_8|sent_11": "The cast introducing themselves and their roles directly leads to Liam O'Brien being identified as Vax'ildan.",
+    "sent_8|sent_12": "The cast introducing themselves and their roles directly leads to Taliesin Jaffe being identified as Percy.",
+    "sent_8|sent_13": "The cast introducing themselves and their roles directly leads to Marisha Ray being identified as Keyleth.",
+    "sent_8|sent_14": "The cast introducing themselves and their roles directly leads to Orion Acaba being identified as Tiberius.",
+    "sent_8|sent_15": "The cast introducing themselves and their roles directly leads to Sam Riegel being identified as Scanlan Shorthalt.",
+    "sent_2|sent_8": "Explaining the switch to D&D 5e sets up the cast introducing their characters and roles in that system.",
+    "sent_2|sent_9": "The rules change to D&D 5e directly leads into the cast describing the characters they play, including Grog.",
+    "sent_2|sent_10": "The switch to D&D 5e leads into the cast introducing their characters, including Vex'ahlia.",
+    "sent_2|sent_11": "The system change is part of the setup for the cast introducing their characters, including Vax'ildan.",
+    "sent_2|sent_12": "The switch to D&D 5e directly precedes the cast introducing their characters, including Percy.",
+    "sent_2|sent_13": "The rules change leads into the cast introducing their characters, including Keyleth.",
+    "sent_2|sent_14": "The switch to D&D 5e leads into the cast introducing their characters, including Tiberius.",
+    "sent_2|sent_15": "The system change directly sets up the cast introducing their characters, including Scanlan.",
+    "sent_11|sent_1": "Vax'ildan being one of the cast members is part of the introduction videos being shown.",
+    "sent_11|sent_8": "The cast introduction segment includes Liam O'Brien introducing Vax'ildan as his role.",
+    "sent_10|sent_1": "Vex'ahlia is one of the cast members introduced in the character introduction videos.",
+    "sent_10|sent_8": "The cast introduction segment includes Laura Bailey introducing herself and her role as Vex'ahlia.",
+    "sent_13|sent_1": "Marisha Ray is introduced as Keyleth in the cast introductions, so this role announcement is part of the introduction videos being shown.",
+    "sent_13|sent_8": "The cast introduction segment leads directly to the full list of cast members and their roles, including Marisha Ray as Keyleth.",
+    "sent_12|sent_1": "Percy\u2019s role is part of the cast introduction videos being shown.",
+    "sent_12|sent_8": "Percy being introduced is part of the cast introducing themselves and their roles.",
+    "sent_14|sent_1": "Tiberius is one of the cast members introduced in the player introduction videos.",
+    "sent_14|sent_8": "The cast introduction segment includes Orion Acaba being introduced as the player for Tiberius.",
+    "sent_18|sent_19": "The keep being finished and the party returning to see it sets up the next event where they are interrupted by Allura asking for help.",
+    "sent_15|sent_1": "Scanlan is one of the cast members whose introduction video is shown.",
+    "sent_15|sent_8": "The cast introduction sentence includes Sam Riegel's role as Scanlan, so this source contributes to that introduction.",
+    "sent_15|sent_40": "Scanlan is part of the party, so his presence in the tavern scene enables the later group action of offering drinks.",
+    "sent_15|sent_42": "Scanlan's role in the party leads to him asking about rooms for the night in the tavern scene.",
+    "sent_22|sent_25": "Allura\u2019s reward and documentation enable the party to enter Kraghammer and continue the quest.",
+    "sent_17|sent_18": "After the insurrection was halted, the keep was built over the following six months.",
+    "sent_17|sent_19": "Because they had just been celebrated and given a keep, Allura came to them requesting their aid.",
+    "sent_17|sent_22": "Allura\u2019s request led to her securing documentation and offering a reward for finding Lady Kima.",
+    "sent_17|sent_23": "Their mission to reach Kraghammer followed from the quest to find Lady Kima.",
+    "sent_17|sent_25": "The encounter on the road was resolved, allowing the party to continue to Kraghammer and enter the city.",
+    "sent_17|sent_26": "Entering Kraghammer on the quest leads directly to deciding to find lodging before going to the mine.",
+    "sent_20|sent_22": "Allura\u2019s dark vision about an evil root beneath Kraghammer leads her to seek the party\u2019s help and offer a reward for finding Lady Kima.",
+    "sent_20|sent_25": "The warning about the evil root beneath Kraghammer motivates the party\u2019s journey to Kraghammer and entry into the city to begin the adventure.",
+    "sent_20|sent_26": "The information about Kima\u2019s disappearance and the threat beneath Kraghammer leads the party to continue their quest by heading toward the mine and looking for lodging first.",
+    "sent_23|sent_24": "The ambush leads directly to Grog recognizing a former ally and using a social encounter to avert battle.",
+    "sent_23|sent_25": "Because the encounter is defused, the party continues to Kraghammer and gains entry, setting up the next scene.",
+    "sent_23|sent_26": "Entering Kraghammer is the immediate result of being allowed into the city after the ambush.",
+    "sent_24|sent_25": "By averting the battle through persuasion, the party is able to continue on to Kraghammer and gain entry, leading directly into the adventure.",
+    "sent_19|sent_20": "Allura comes to the party requesting aid because Lady Kima\u2019s vision and disappearance prompt the search.",
+    "sent_19|sent_21": "The mention of Kraghammer follows from Allura\u2019s report that the evil root is beneath Kraghammer.",
+    "sent_19|sent_22": "After learning of Kima\u2019s situation, Allura secures paperwork and offers a reward for finding her.",
+    "sent_19|sent_23": "The request to help find Kima leads the party to travel toward Kraghammer, where the ambush occurs.",
+    "sent_19|sent_24": "The ambush sets up the social encounter in which Grog persuades the goliaths to avoid battle.",
+    "sent_19|sent_25": "Because the encounter is resolved and they continue to Kraghammer, they are able to present paperwork and enter the city.",
+    "sent_19|sent_26": "Entering Kraghammer on the quest to find Lady Kima directly leads to their decision to look for lodging first.",
+    "sent_21|sent_22": "Because Kraghammer had previously barred them entry, Allura had to obtain the necessary documentation to get them in and offer a reward for finding Kima.",
+    "sent_21|sent_23": "Their prior lack of access to Kraghammer leads into the journey toward the city, where they are ambushed on the way.",
+    "sent_21|sent_25": "The paperwork and prior entry restrictions are directly resolved when they are finally given entry into Kraghammer.",
+    "sent_30|sent_32": "Vex's guess prompts Scanlan to ask for directions to the Pig Pits, leading the dwarf to point out the muddy livestock area.",
+    "sent_29|sent_30": "Being told to go to the Pig Pits prompts Vex'ahlia to guess what that place means.",
+    "sent_29|sent_31": "Vex'ahlia's guess about the Pig Pits leads Thompson to deny it.",
+    "sent_29|sent_32": "The directions to the Pig Pits are a direct response to Thompson's instruction.",
+    "sent_29|sent_33": "After being directed to the Pig Pits, Vex offers gold to get actual lodging instead.",
+    "sent_29|sent_34": "The bribe causes Thompson to accept and direct them to the Iron Hearth Tavern.",
+    "sent_29|sent_35": "Thompson's directions lead the party to head to the tavern.",
+    "sent_31|sent_32": "Thompson's denial prompts Scanlan to ask for directions to the Pig Pits, leading to the dwarf pointing them out.",
+    "sent_31|sent_33": "His weak denial makes Vex suspect the Pig Pits are not real lodgings, prompting her to bribe him for proper directions.",
+    "sent_31|sent_34": "The bribe causes Thompson to accept and direct the party to the Iron Hearth Tavern.",
+    "sent_31|sent_35": "After Thompson gives them the tavern location, the party heads there.",
+    "sent_26|sent_27": "After deciding to find somewhere to sleep first, they enter Kraghammer and then notice the dwarves watching them.",
+    "sent_26|sent_28": "Their choice to sleep first leads them to look for lodgings, prompting Tiberius to ask the dwarves where to stay.",
+    "sent_26|sent_29": "Seeking lodging causes the dwarves to direct them to The Pig Pits.",
+    "sent_26|sent_33": "Because they want actual lodgings instead of the Pig Pits, Vex offers gold to get better directions.",
+    "sent_26|sent_35": "The bribe leads to directions to the Iron Hearth Tavern, and the party heads there.",
+    "sent_26|sent_36": "Heading to the tavern results in hearing its music, cheers, and arguments from nearby.",
+    "sent_26|sent_37": "Their decision to go to the tavern leads to Vox Machina entering it.",
+    "sent_26|sent_42": "Once inside and looking for a place to stay, Scanlan asks about rooms for the night.",
+    "sent_25|sent_26": "Entering Kraghammer on the quest to find Lady Kima leads directly to the party knowing her destination and deciding to look for lodging first.",
+    "sent_25|sent_27": "Once they enter the city, they notice the armored dwarves watching them.",
+    "sent_25|sent_28": "Seeing the dwarves and needing lodging prompts Tiberius to ask where they can stay.",
+    "sent_25|sent_29": "Tiberius's question leads Thompson to answer with 'The Pig Pits.'",
+    "sent_25|sent_33": "The misleading directions prompt Vex to offer gold so Thompson will show them proper lodgings.",
+    "sent_25|sent_35": "After Thompson accepts the bribe and directs them to the tavern, the party heads there.",
+    "sent_25|sent_36": "Arriving at the tavern leads them to hear the music, cheers, and arguments coming from inside.",
+    "sent_25|sent_37": "The party's arrival at the tavern causes Vox Machina to enter, with Grog ducking to avoid the doorway.",
+    "sent_25|sent_38": "Their entrance into the tavern causes nearby dwarves to stare at the non-dwarven group.",
+    "sent_25|sent_39": "Being offered a free drink at the tavern makes Grog delighted.",
+    "sent_25|sent_40": "Once inside the tavern, Vax offers everyone a round of drinks.",
+    "sent_25|sent_41": "Vax's offer of drinks leads Adra to appreciate his generosity.",
+    "sent_25|sent_42": "After settling in at the tavern, Scanlan asks about rooms for the night.",
+    "sent_25|sent_43": "Their settling accounts and staying at the tavern leads Adra to warn them about the Carvers.",
+    "sent_25|sent_44": "Adra's warning prompts Tiberius to ask her to elaborate.",
+    "sent_28|sent_29": "Because Tiberius asks where they can find lodgings, the dwarf responds by telling them to go to the Pig Pits.",
+    "sent_28|sent_33": "Tiberius asking for lodging leads the party to seek directions, which prompts Vex to bribe Thompson for actual lodgings.",
+    "sent_28|sent_34": "Vex's request and bribe cause Thompson to direct the group to the Iron Hearth Tavern.",
+    "sent_28|sent_35": "After Thompson gives directions to the tavern, the party heads there.",
+    "sent_28|sent_36": "Going to the tavern leads to them hearing the music, cheers, and arguments coming from inside.",
+    "sent_28|sent_37": "Arriving at the tavern causes Vox Machina to enter, with Grog ducking to fit through the doorway.",
+    "sent_28|sent_38": "The group's entry into the tavern causes nearby dwarves to stare at them.",
+    "sent_28|sent_39": "Once inside the tavern, the free drink offer delights Grog.",
+    "sent_28|sent_40": "Their presence in the tavern leads Vax to offer everyone a round of drinks.",
+    "sent_28|sent_41": "Vax's offer of drinks causes the tavern owner Adra to appreciate his generosity.",
+    "sent_28|sent_42": "After settling in at the tavern, Scanlan asks about rooms for the night.",
+    "sent_28|sent_43": "Their settling accounts and room inquiry lead Adra to warn them about doing anything stupid near the Carvers.",
+    "sent_28|sent_44": "Adra's warning prompts Tiberius to ask her to elaborate.",
+    "sent_27|sent_28": "The dwarves watching them prompts Tiberius to ask them where to find lodgings.",
+    "sent_27|sent_29": "Their request for lodging leads one of the dwarves to answer with directions to 'The Pig Pits'.",
+    "sent_27|sent_30": "Thompson's answer about the Pig Pits leads Vex'ahlia to guess they are literal pig pits.",
+    "sent_27|sent_31": "Vex'ahlia's guess prompts Thompson to weakly deny it.",
+    "sent_27|sent_32": "The confusion over the Pig Pits leads Scanlan to ask for directions, and the dwarf points them out.",
+    "sent_27|sent_33": "The poor directions motivate Vex'ahlia to bribe Thompson for actual lodging.",
+    "sent_27|sent_34": "Vex'ahlia's bribe causes Thompson to accept and direct them to the Iron Hearth Tavern.",
+    "sent_27|sent_35": "After being directed to the tavern, the party heads there.",
+    "sent_27|sent_36": "Their arrival at the tavern is followed by hearing music, cheers, and arguments from inside.",
+    "sent_27|sent_37": "The tavern directions and arrival lead Vox Machina to enter the tavern.",
+    "sent_27|sent_38": "Their entrance causes nearby dwarves to stare at the non-dwarven group.",
+    "sent_27|sent_39": "Being offered a free drink makes Grog delighted.",
+    "sent_27|sent_40": "Once inside, Vax'ildan offers everyone a round of drinks.",
+    "sent_27|sent_41": "Vax'ildan's generosity leads the tavern owner Adra to appreciate him.",
+    "sent_27|sent_42": "After settling in, Scanlan asks about rooms for the night.",
+    "sent_27|sent_43": "After they settle their accounts, Adra warns them not to do anything stupid near the Carvers.",
+    "sent_27|sent_44": "Adra's warning prompts Tiberius to ask her to elaborate.",
+    "sent_16|sent_17": "Saving Emon led to the heroes' celebration and the keep being built in their honor.",
+    "sent_16|sent_18": "Because the keep was built after their victory, they spent six months while it was being constructed.",
+    "sent_16|sent_19": "After returning to see the keep, they were approached by Allura requesting their aid.",
+    "sent_16|sent_20": "Allura's request about Lady Kima led into the explanation of the dark vision beneath Kraghammer.",
+    "sent_16|sent_21": "The dark vision concerns Kraghammer, identifying it as the nearby dwarven civilization.",
+    "sent_16|sent_22": "Allura's request and the situation around Kima led her to secure documentation and offer a reward for the party's help.",
+    "sent_16|sent_23": "Their mission to Kraghammer led them onto the pathway where they were ambushed by goliaths.",
+    "sent_16|sent_24": "The ambush led to the social encounter where Grog persuaded the goliaths to avoid battle.",
+    "sent_16|sent_25": "Because the encounter was resolved peacefully, the party continued to Kraghammer and gained entry, beginning the adventure.",
+    "sent_16|sent_26": "Entering Kraghammer on the quest to find Lady Kima led them to decide to find lodging first.",
+    "sent_16|sent_27": "Their arrival in the city led to the party noticing the armored dwarves watching them.",
+    "sent_16|sent_28": "Seeing the dwarves led Tiberius to ask where they could find lodgings.",
+    "sent_16|sent_29": "Tiberius's question led Thompson to answer with directions to 'The Pig Pits'.",
+    "sent_16|sent_30": "Thompson's answer led Vex'ahlia to infer that the Pig Pits were literal pig pits.",
+    "sent_16|sent_31": "Vex'ahlia's guess prompted Thompson to deny it.",
+    "sent_16|sent_32": "The confusion over the Pig Pits led Scanlan to ask for directions, prompting the dwarf to point out the muddy livestock area.",
+    "sent_16|sent_33": "The misleading directions led Vex'ahlia to bribe Thompson for actual lodgings.",
+    "sent_16|sent_34": "Vex'ahlia's bribe led Thompson to direct them to the Iron Hearth Tavern.",
+    "sent_16|sent_35": "After being directed to the tavern, the party headed there.",
+    "sent_16|sent_36": "Arriving near the tavern led them to hear the music, cheers, and arguments coming from inside.",
+    "sent_16|sent_37": "The tavern destination led Vox Machina to enter the building.",
+    "sent_16|sent_38": "Their entrance into the tavern led nearby dwarves to give them strange looks.",
+    "sent_16|sent_39": "The free drink offer led Grog to be delighted.",
+    "sent_16|sent_40": "The tavern setting led Vax'ildan to offer everyone a round of drinks.",
+    "sent_16|sent_41": "Vax'ildan's generosity led Adra to appreciate him.",
+    "sent_16|sent_42": "Being in the tavern led Scanlan to ask about rooms for the night.",
+    "sent_16|sent_43": "After they settled their accounts, Adra warned them about the Carvers.",
+    "sent_16|sent_44": "Adra's warning led Tiberius to ask her to elaborate.",
+    "sent_32|sent_33": "After asking for directions, Scanlan\u2019s question leads Vex to seek actual lodgings and bribe Thompson for help.",
+    "sent_32|sent_34": "Vex\u2019s bribe causes Thompson to accept and direct them to the Iron Hearth Tavern.",
+    "sent_32|sent_35": "Thompson\u2019s directions lead the party to head to the tavern.",
+    "sent_32|sent_36": "Being directed to the tavern leads to the party approaching a place where the music and noise can be heard.",
+    "sent_32|sent_37": "The directions to the tavern lead Vox Machina to enter it.",
+    "sent_32|sent_38": "The party entering the tavern causes the nearby dwarves to stare at them.",
+    "sent_32|sent_39": "Entering the tavern leads to Grog being offered a free drink, which delights him.",
+    "sent_32|sent_40": "Once in the tavern, Vax offers everyone drinks.",
+    "sent_32|sent_41": "Vax\u2019s offer of drinks causes the tavern owner to appreciate his generosity.",
+    "sent_32|sent_42": "After arriving at the tavern, Scanlan asks about rooms for the night.",
+    "sent_32|sent_43": "Their settling accounts and staying at the tavern leads Adra to warn them about the Carvers.",
+    "sent_32|sent_44": "Adra\u2019s warning prompts Tiberius to ask her to elaborate.",
+    "sent_33|sent_34": "Giving Thompson gold causes him to accept the bribe and direct the party to the Iron Hearth Tavern.",
+    "sent_33|sent_35": "After Thompson directs them to the tavern, the party heads there.",
+    "sent_33|sent_36": "Their decision to go to the tavern leads to them hearing its noise from nearby.",
+    "sent_33|sent_37": "Arriving at the tavern leads to Vox Machina entering it.",
+    "sent_33|sent_38": "Their entrance into the tavern causes nearby dwarves to stare at the non-dwarven group.",
+    "sent_33|sent_39": "Once inside the tavern, the offer of a free drink delights Grog.",
+    "sent_33|sent_40": "Being in the tavern leads to Vax offering everyone a round of drinks.",
+    "sent_33|sent_41": "Vax's offer of drinks causes the tavern owner to appreciate his generosity.",
+    "sent_33|sent_42": "After arriving at the tavern, Scanlan asks about rooms for the night.",
+    "sent_33|sent_43": "Their settling accounts and staying at the tavern leads Adra to warn them about the Carvers.",
+    "sent_33|sent_44": "Adra's warning prompts Tiberius to ask her to elaborate.",
+    "sent_39|sent_40": "Grog being delighted by a free drink helps set up the tavern scene where Vax offers drinks to everyone.",
+    "sent_36|sent_37": "Hearing the tavern\u2019s music, cheers, and arguments leads the party to enter the tavern.",
+    "sent_36|sent_38": "Once they enter the tavern, the nearby dwarves react by giving them strange looks.",
+    "sent_36|sent_39": "The lively tavern atmosphere includes the offer of a free drink, which delights Grog.",
+    "sent_36|sent_40": "The tavern\u2019s bustling environment sets up Vax'ildan offering everyone a round of drinks.",
+    "sent_36|sent_41": "Vax'ildan\u2019s drink offer prompts the tavern owner Adra to appreciate his generosity.",
+    "sent_36|sent_42": "After arriving at the tavern, the party asks about rooms for the night.",
+    "sent_35|sent_36": "After Vex leads the party to the tavern, they arrive near it and can hear the music, cheers, and arguments coming from inside.",
+    "sent_35|sent_37": "Being directed to the Iron Hearth Tavern leads the party to enter it.",
+    "sent_35|sent_38": "The party entering the tavern causes the nearby dwarves to react with strange looks.",
+    "sent_35|sent_39": "Entering the tavern leads to the free drink offer that delights Grog.",
+    "sent_35|sent_40": "Once in the tavern, Vax offers everyone a round of drinks.",
+    "sent_35|sent_41": "Vax's offer of drinks causes the tavern owner Adra to appreciate his generosity.",
+    "sent_35|sent_42": "After arriving at the tavern, the party asks about rooms for the night.",
+    "sent_35|sent_43": "Their settling accounts and staying at the tavern leads Adra to warn them about the Carvers.",
+    "sent_35|sent_44": "Adra's warning prompts Tiberius to ask her to elaborate.",
+    "sent_34|sent_35": "After the dwarf directs them to the Iron Hearth Tavern, Vex thanks him and the party heads there.",
+    "sent_34|sent_36": "Being directed to the tavern leads to the party approaching it, where the sounds can be heard from outside.",
+    "sent_34|sent_37": "The directions to the tavern lead to Vox Machina entering it.",
+    "sent_34|sent_38": "Entering the tavern leads nearby dwarves to react with strange looks.",
+    "sent_34|sent_39": "Once inside the tavern, the free drink offer prompts Grog's delighted reaction.",
+    "sent_34|sent_40": "Arriving at the tavern leads to Vax offering everyone a round of drinks.",
+    "sent_34|sent_41": "Vax's offer of drinks leads the tavern owner to appreciate his generosity.",
+    "sent_34|sent_42": "After entering the tavern, Scanlan asks about rooms for the night.",
+    "sent_34|sent_43": "Their stay and settling accounts at the tavern lead Adra to warn them about the Carvers.",
+    "sent_34|sent_44": "Adra's warning prompts Tiberius to ask her to elaborate.",
+    "sent_37|sent_38": "Entering the tavern causes the nearby dwarves to notice and stare at the non-dwarven party.",
+    "sent_37|sent_39": "Once inside the tavern, Grog is presented with a free drink, which makes him delighted.",
+    "sent_37|sent_40": "After entering the tavern, Vax offers everyone a round of drinks.",
+    "sent_37|sent_41": "Vax's offer of drinks leads the tavern owner to appreciate his generosity.",
+    "sent_37|sent_42": "After entering the tavern, the party begins asking about rooms for the night.",
+    "sent_37|sent_43": "Their settling accounts at the tavern leads Adra to warn them about the Carvers.",
+    "sent_37|sent_44": "Adra's warning prompts Tiberius to ask her to elaborate.",
+    "sent_38|sent_39": "The dwarves' strange looks prompt the group to interact socially, leading into the tavern scene where Grog is offered a free drink.",
+    "sent_38|sent_40": "The group's awkward reception by the dwarves contributes to the tavern interaction, where Vax offers drinks to everyone.",
+    "sent_38|sent_41": "The tavern interaction that follows the dwarves' reaction leads to Adra appreciating Vax's generosity.",
+    "sent_38|sent_42": "After entering the tavern and being watched oddly, the party proceeds to ask about rooms for the night.",
+    "sent_38|sent_43": "Their request for rooms and settling accounts leads Adra to warn them about the Carvers.",
+    "sent_38|sent_44": "Adra's warning about the Carvers prompts Tiberius to ask her to elaborate.",
+    "sent_43|sent_44": "Adra\u2019s warning prompts Tiberius to ask her to elaborate.",
+    "sent_44|sent_43": "Tiberius asks for clarification, which prompts Adra to explain and warn them about the Carvers.",
+    "sent_41|sent_43": "Adra appreciating Vax'ildan's generosity leads into the party settling accounts and her warning them afterward.",
+    "sent_42|sent_33": "Scanlan asking for rooms leads Vex to seek actual lodgings from the dwarf.",
+    "sent_42|sent_34": "His request prompts Thompson to direct them to the Iron Hearth Tavern.",
+    "sent_42|sent_35": "After getting directions to lodging, the party heads to the tavern.",
+    "sent_40|sent_41": "Vax'ildan offering a round of drinks directly leads Adra to appreciate his generosity.",
+    "sent_40|sent_42": "After the drinks are offered, the party continues the tavern interaction by asking about rooms for the night.",
+    "sent_40|sent_43": "Their settling accounts at the tavern leads Adra to warn them about the Carvers.",
+    "sent_40|sent_44": "Adra's warning prompts Tiberius to ask her to elaborate."
+  }
+}

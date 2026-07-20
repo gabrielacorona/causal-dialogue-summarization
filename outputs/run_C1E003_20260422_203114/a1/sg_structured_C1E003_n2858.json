@@ -1,3 +1,2580 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:c863df9f502df9f5ed91b560081bcd81c32b2d30aeef5168bf7dcadfb3a93e62
-size 100184
+{
+  "events": [
+    {
+      "id": "sent_0",
+      "description": "The session resumed in the depths beneath Kraghammer, with Matt recapping the party\u2019s mission: they had come to find Lady Kima of Vord, the halfling paladin of Bahamut who had vanished after sensing evil below the city."
+    },
+    {
+      "id": "sent_1",
+      "description": "Their search had led them into the Mithril mines and then into a vast subterranean cavern system, where they had already fought umber hulks, duergar, and a terrifying intellect devourer that had reduced Grog to a brain-dead, catatonic state."
+    },
+    {
+      "id": "sent_2",
+      "description": "The episode opened with introductions and some light banter, but the mood quickly returned to the crisis at hand."
+    },
+    {
+      "id": "sent_3",
+      "description": "Grog lay motionless on the cavern floor while the party examined him and the remains of the brain creature."
+    },
+    {
+      "id": "sent_4",
+      "description": "Percy\u2019s medical inspection confirmed that Grog had suffered no obvious physical trauma\u2014his mind had simply been emptied."
+    },
+    {
+      "id": "sent_5",
+      "description": "The group realized they needed a magical solution, and Keyleth, though not prepared with the spell at hand, eventually undertook a difficult ritual after the party rested."
+    },
+    {
+      "id": "sent_6",
+      "description": "Before that, they interrogated a wounded duergar prisoner, a female warrior who mocked them, claimed Lady Kima was dead, and revealed the name of the force behind the underground invasion: K\u2019varn."
+    },
+    {
+      "id": "sent_7",
+      "description": "She described him as the ruler of these caverns, a being who \u201ctinkers with the fleshlings,\u201d and pointed deeper into the darkness."
+    },
+    {
+      "id": "sent_8",
+      "description": "The party killed her and let her body tumble into the waterfall below."
+    },
+    {
+      "id": "sent_9",
+      "description": "They then established a camp in the duergar\u2019s abandoned cavern, using an Anti-Life Shell for protection while Keyleth studied."
+    },
+    {
+      "id": "sent_10",
+      "description": "During the watch, they discovered a carved symbol on the cavern wall\u2014Bahamut\u2019s mark\u2014suggesting Lady Kima had camped there and used it as a protective ward."
+    },
+    {
+      "id": "sent_11",
+      "description": "The symbol, along with the duergar\u2019s camp layout, reinforced the sense that they were following Kima\u2019s trail."
+    },
+    {
+      "id": "sent_12",
+      "description": "After a quiet night, Keyleth completed a powerful Greater Restoration ritual, drawing on earth and nature, aided by the party\u2019s encouragement and a kiss from Vex."
+    },
+    {
+      "id": "sent_13",
+      "description": "The spell succeeded: Grog\u2019s mind returned, his intelligence restored, and he woke confused but alive."
+    },
+    {
+      "id": "sent_14",
+      "description": "The party celebrated, and Grog, once himself again, immediately wanted to get back to killing things."
+    },
+    {
+      "id": "sent_15",
+      "description": "With Grog recovered, the group pressed onward through the cavern."
+    },
+    {
+      "id": "sent_16",
+      "description": "Vex tracked signs of movement and found evidence of a larger underground settlement: goblin corpses, dwarven remains, and signs of a brutal massacre."
+    },
+    {
+      "id": "sent_17",
+      "description": "They discovered a magical +2 studded leather armor on one of the dwarven bodies, which Vax claimed."
+    },
+    {
+      "id": "sent_18",
+      "description": "The party also found goblins with puncture wounds in their skulls and empty brains, confirming that the intellect devourer was only one part of a much larger horror."
+    },
+    {
+      "id": "sent_19",
+      "description": "Liam\u2019s character recalled old stories from Syngorn about illithids\u2014mind flayers\u2014creatures that stole minds and lived in colonies."
+    },
+    {
+      "id": "sent_20",
+      "description": "The party realized they were dealing with something far worse than a single monster."
+    },
+    {
+      "id": "sent_21",
+      "description": "They advanced toward a massive rope bridge spanning a thousand-foot crevasse."
+    },
+    {
+      "id": "sent_22",
+      "description": "On the far side lay a duergar war camp, and they watched a line of duergar escorting chained dwarf miners across the bridge."
+    },
+    {
+      "id": "sent_23",
+      "description": "Scanlan, using invisibility and stealth, infiltrated the camp and witnessed the full horror: trolls and ogres with blank, white eyes, duergar in military formation, and a tall, robed mind flayer-like figure that beckoned a dwarf forward and devoured its brain in front of the others."
+    },
+    {
+      "id": "sent_24",
+      "description": "The creature\u2019s presence seemed to dominate the duergar, who obeyed it without question."
+    },
+    {
+      "id": "sent_25",
+      "description": "Scanlan returned and reported everything, including the existence of a larger war camp and the fact that the captives were being taken somewhere inside it."
+    },
+    {
+      "id": "sent_26",
+      "description": "The party debated their options and settled on a risky ambush."
+    },
+    {
+      "id": "sent_27",
+      "description": "Keyleth cast Hallucinatory Terrain to make the far side of the bridge appear to extend farther than it really did, while Tiberius used his Deck of Illusions to conjure a lich, a warrior, and a duplicate of himself."
+    },
+    {
+      "id": "sent_28",
+      "description": "Vax, enhanced by Keyleth and inspired by Scanlan, ran out to bait the duergar while Tiberius\u2019s illusions drew their attention."
+    },
+    {
+      "id": "sent_29",
+      "description": "The plan worked spectacularly: trolls, ogres, and several duergar charged after the illusions and ran straight off the cliff into the abyss."
+    },
+    {
+      "id": "sent_30",
+      "description": "More duergar followed."
+    },
+    {
+      "id": "sent_31",
+      "description": "But the elite guards cut the bridge, sending Vax and the carpet plummeting."
+    },
+    {
+      "id": "sent_32",
+      "description": "Tiberius flew down and caught Vax just before he was lost, though the flying carpet disappeared into the darkness below."
+    },
+    {
+      "id": "sent_33",
+      "description": "With the bridge destroyed and the enemy retreating, Percy shot the mind flayer across the chasm, wounding it badly."
+    },
+    {
+      "id": "sent_34",
+      "description": "The party then discovered the carpet had snagged on the bridge far below."
+    },
+    {
+      "id": "sent_35",
+      "description": "Tiberius flew down to retrieve it and found something unexpected: the \u201clava\u201d below was actually a vast underground water system, with lava flows feeding into it from the walls and ceiling."
+    },
+    {
+      "id": "sent_36",
+      "description": "Keyleth used Control Water to push back the waterfall and cool some of the lava, revealing a hidden tunnel behind the falling water."
+    },
+    {
+      "id": "sent_37",
+      "description": "The group argued over whether to pursue the lava tunnel or the water tunnel, but eventually Vex and Keyleth descended to investigate the hidden passage behind the waterfall."
+    },
+    {
+      "id": "sent_38",
+      "description": "There, in a small, cramped alcove, they found a strange, wounded creature: a mind flayer, but one unlike the one in the camp."
+    },
+    {
+      "id": "sent_39",
+      "description": "It was scarred, filthy, and wearing a crude metal cap over its head."
+    },
+    {
+      "id": "sent_40",
+      "description": "It initially threatened them telepathically and raised a barrier, but Keyleth and Vex cautiously appealed to it with kindness and the promise of revenge against its enemies."
+    },
+    {
+      "id": "sent_41",
+      "description": "The creature, who introduced itself as Clarota, explained that it had been cast out from its hive because of its arcane mark."
+    },
+    {
+      "id": "sent_42",
+      "description": "More importantly, it revealed that its hive had been taken over by an alien mind\u2014an outside intelligence controlling its people."
+    },
+    {
+      "id": "sent_43",
+      "description": "Clarota had escaped that influence and wanted help freeing its hive from the creature that had enslaved them."
+    },
+    {
+      "id": "sent_44",
+      "description": "The party, sensing both desperation and opportunity, agreed to ally with it."
+    },
+    {
+      "id": "sent_45",
+      "description": "Scanlan\u2019s attempt to soothe Clarota with a song unexpectedly worked well enough to earn a grudging acceptance."
+    },
+    {
+      "id": "sent_46",
+      "description": "Clarota agreed to guide them and help them kill K\u2019varn, the force behind the corruption."
+    },
+    {
+      "id": "sent_47",
+      "description": "The session ended on that note: the party had gained a dangerous but potentially invaluable ally, learned that the true enemy was deeper and stranger than they had imagined, and set their sights on confronting K\u2019varn and the mind-controlling force behind the underground war."
+    },
+    {
+      "id": "sent_48",
+      "description": "The closing moments shifted briefly to stream announcements and community shout-outs, but the story\u2019s major turning point was clear: Vox Machina had moved from a rescue mission into a war against an underground hive, with a mind flayer ally at their side and a much larger threat waiting below."
+    }
+  ],
+  "causal_links": [
+    {
+      "cause": "sent_1",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_46",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_46",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_45",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_45",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_45",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_47",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_48",
+      "effect": "sent_47",
+      "strength": "direct"
+    }
+  ],
+  "reasons": {
+    "sent_1|sent_3": "The intellect devourer attack in the source directly caused Grog to be left motionless on the cavern floor.",
+    "sent_1|sent_4": "Because Grog was reduced to a catatonic state by the intellect devourer, Percy examined him and found his mind had been emptied.",
+    "sent_1|sent_5": "Grog\u2019s brain-dead condition led the party to seek a magical cure and prompted Keyleth\u2019s restoration ritual.",
+    "sent_1|sent_20": "Discovering that the intellect devourer was part of a larger subterranean threat led the party to realize they were facing something far worse than a single monster.",
+    "sent_1|sent_21": "After moving through the cavern system described in the source, the party advanced toward the rope bridge.",
+    "sent_1|sent_23": "Their exploration of the cavern system led them to the duergar war camp, where Scanlan infiltrated and witnessed the mind flayer-like figure.",
+    "sent_1|sent_24": "The mind flayer-like creature seen in the camp was part of the larger cavern threat introduced in the source, and its presence explained the duergar\u2019s obedience.",
+    "sent_1|sent_25": "Scanlan\u2019s infiltration of the larger cavern system and war camp led him to return and report what he had seen.",
+    "sent_1|sent_26": "The discovery of the war camp and captive miners led the party to debate their options and choose an ambush.",
+    "sent_1|sent_33": "The bridge confrontation that followed the source\u2019s cavern exploration culminated in the enemy retreating, allowing Percy to shoot the mind flayer.",
+    "sent_1|sent_47": "The broader underground threat uncovered from the source ultimately fed into the session\u2019s conclusion that the party was now confronting a much larger enemy.",
+    "sent_1|sent_48": "The realization that the intellect devourer was only part of a larger horror contributed to the shift from rescue mission to war against an underground hive.",
+    "sent_0|sent_1": "Their mission to find Lady Kima led them into the mines and cavern system where these earlier events occurred.",
+    "sent_0|sent_6": "Because they were searching for Kima, they interrogated the duergar prisoner for information about her and the underground threat.",
+    "sent_0|sent_10": "The search for Kima led them to inspect the cavern, where they found Bahamut\u2019s mark and evidence of her trail.",
+    "sent_0|sent_11": "Finding Bahamut\u2019s mark during the Kima search reinforced that they were following her trail.",
+    "sent_0|sent_47": "The original rescue mission ultimately evolved into the larger confrontation described here.",
+    "sent_0|sent_48": "The mission to find Kima set up the broader shift from rescue to underground war summarized in the closing note.",
+    "sent_3|sent_4": "Examining Grog after he lies motionless leads Percy to confirm his mind was emptied.",
+    "sent_3|sent_5": "Seeing Grog catatonic prompts the party to seek a magical cure and Keyleth to attempt Greater Restoration later.",
+    "sent_3|sent_13": "The examination of Grog\u2019s condition sets up the restoration ritual that ultimately restores his mind.",
+    "sent_3|sent_14": "Once Grog is examined and later recovered, the party celebrates and he wants to fight again.",
+    "sent_2|sent_3": "The episode returning to the crisis leads directly into the party focusing on Grog lying motionless.",
+    "sent_2|sent_4": "Returning to the crisis prompts the party to examine Grog, which leads to Percy\u2019s medical inspection.",
+    "sent_2|sent_5": "The crisis focus leads the group to seek a magical cure for Grog.",
+    "sent_2|sent_6": "The renewed focus on the crisis leads them to interrogate the duergar prisoner for information.",
+    "sent_4|sent_5": "Percy\u2019s finding that Grog\u2019s mind was emptied led the party to conclude they needed magical restoration.",
+    "sent_4|sent_13": "The medical diagnosis prompted Keyleth\u2019s Greater Restoration ritual, which restored Grog\u2019s mind.",
+    "sent_4|sent_14": "Once Grog was restored, the party celebrated and he immediately rejoined the action.",
+    "sent_4|sent_15": "Grog\u2019s recovery enabled the group to continue onward through the cavern.",
+    "sent_8|sent_9": "Killing the prisoner led the party to move on and establish camp in the abandoned cavern.",
+    "sent_8|sent_10": "After disposing of her body, the party continued their watch in the cavern, during which they found Bahamut\u2019s mark.",
+    "sent_8|sent_11": "The body disposal and subsequent camp setup kept them in the same area, where they found clues that reinforced Kima\u2019s trail.",
+    "sent_10|sent_11": "Finding Bahamut\u2019s mark and Kima\u2019s campsite directly reinforces that they are on Kima\u2019s trail.",
+    "sent_6|sent_7": "The prisoner\u2019s interrogation revealed K\u2019varn as the ruler behind the invasion and pointed the party deeper into the caverns.",
+    "sent_6|sent_8": "After the interrogation, the party executed the prisoner and dropped her body into the waterfall.",
+    "sent_6|sent_9": "Following the interrogation and kill, they set up camp in the abandoned cavern to rest and let Keyleth study.",
+    "sent_6|sent_10": "The prisoner\u2019s claim about Kima and the party\u2019s continued search led them to notice Bahamut\u2019s mark in the cavern during watch.",
+    "sent_6|sent_11": "The interrogation and the discovered mark together reinforced that they were on Kima\u2019s trail.",
+    "sent_6|sent_47": "Learning K\u2019varn\u2019s name and role set up the later realization that he was the central enemy they would ultimately confront.",
+    "sent_6|sent_48": "The revelation about K\u2019varn contributed to the broader shift from rescue mission to war against the underground hive.",
+    "sent_5|sent_12": "Realizing they needed a magical cure led Keyleth to prepare and complete the Greater Restoration ritual after resting.",
+    "sent_5|sent_13": "The ritual directly restored Grog\u2019s mind, so the source action enabled this outcome.",
+    "sent_5|sent_14": "Once Grog was restored, the party celebrated and he immediately returned to his usual fighting mindset.",
+    "sent_5|sent_15": "Grog\u2019s recovery removed the immediate crisis, allowing the group to press onward.",
+    "sent_7|sent_8": "After she finishes revealing K\u2019varn and pointing them onward, the party kills the prisoner.",
+    "sent_7|sent_9": "Her interrogation and the information she gave set up the party\u2019s decision to camp in the abandoned cavern afterward.",
+    "sent_7|sent_46": "By identifying K\u2019varn as the force behind the underground invasion, her information later motivates Clarota and the party to focus on killing him.",
+    "sent_7|sent_47": "The revelation of K\u2019varn as the underground ruler contributes to the party\u2019s realization that the true enemy lies deeper below.",
+    "sent_7|sent_48": "Her description of K\u2019varn as the ruler behind the caverns helps drive the shift from rescue mission to a broader war against the underground threat.",
+    "sent_9|sent_10": "Camping in the cavern led to the watch that discovered Bahamut\u2019s mark on the wall.",
+    "sent_9|sent_11": "The camp setup and watch directly enabled the discovery of clues that reinforced Kima\u2019s trail.",
+    "sent_9|sent_12": "Establishing camp gave Keyleth the time and safety to study and later complete the ritual.",
+    "sent_13|sent_14": "Grog\u2019s restoration directly enables the party to celebrate and for him to rejoin them.",
+    "sent_13|sent_15": "Once Grog is recovered, the group is able to press onward through the cavern.",
+    "sent_12|sent_13": "Completing the Greater Restoration ritual directly restored Grog\u2019s mind and woke him.",
+    "sent_12|sent_14": "Once Grog was restored, the party celebrated his recovery.",
+    "sent_12|sent_15": "Grog\u2019s recovery enabled the group to continue onward through the cavern.",
+    "sent_15|sent_16": "Once Grog was recovered, the party could continue deeper into the cavern and resume their exploration, leading to Vex tracking signs of movement.",
+    "sent_15|sent_21": "Pressing onward through the cavern brought the group to the next major obstacle, the rope bridge over the crevasse.",
+    "sent_14|sent_15": "Grog\u2019s recovery enabled the party to continue onward through the cavern.",
+    "sent_14|sent_16": "Once Grog was recovered, the group pressed onward and Vex tracked signs of movement, leading to the discovery of the underground settlement.",
+    "sent_14|sent_18": "Continuing the search after Grog\u2019s recovery led them to the goblin bodies with empty brains.",
+    "sent_14|sent_20": "The evidence of multiple brain-devouring victims made the party realize they were facing something larger than a single monster.",
+    "sent_14|sent_21": "After understanding the larger threat, the party advanced toward the rope bridge.",
+    "sent_14|sent_22": "Moving toward the bridge led them to see the duergar war camp and chained miners on the far side.",
+    "sent_14|sent_23": "Their approach to the bridge and camp set up Scanlan\u2019s infiltration and observation of the mind flayer-like figure.",
+    "sent_14|sent_24": "Scanlan\u2019s report of the camp\u2019s mind flayer-like leader showed that the creature dominated the duergar.",
+    "sent_14|sent_25": "After infiltrating the camp, Scanlan returned and reported what he had seen.",
+    "sent_14|sent_26": "Scanlan\u2019s report of the war camp and captives prompted the party to debate and choose an ambush.",
+    "sent_14|sent_27": "The decision to ambush led Keyleth and Tiberius to prepare illusions for the bridge trap.",
+    "sent_14|sent_28": "The illusion setup enabled Vax to run out and bait the duergar.",
+    "sent_14|sent_29": "Vax baiting the duergar and the illusions drawing them in caused the enemies to charge off the cliff.",
+    "sent_14|sent_30": "The initial ambush success led more duergar to follow after the illusions.",
+    "sent_14|sent_31": "As the ambush unfolded, the elite guards responded by cutting the bridge.",
+    "sent_14|sent_32": "The bridge being cut caused Vax and the carpet to fall, prompting Tiberius to catch him.",
+    "sent_14|sent_33": "With the bridge destroyed and the enemy retreating, Percy was able to shoot the mind flayer across the chasm.",
+    "sent_14|sent_34": "The carpet\u2019s fall and loss led the party to discover it had snagged on the bridge below.",
+    "sent_14|sent_35": "Retrieving the snagged carpet led Tiberius to discover the underground water system beneath the lava.",
+    "sent_14|sent_36": "Learning the true layout below prompted Keyleth to use Control Water and reveal the hidden tunnel.",
+    "sent_14|sent_37": "The revealed hidden tunnel led the group to debate and then descend to investigate it.",
+    "sent_14|sent_38": "Investigating the hidden passage led Vex and Keyleth to find Clarota in the alcove.",
+    "sent_14|sent_40": "Finding the wounded mind flayer led to the cautious attempt to calm it with kindness and promises of revenge.",
+    "sent_14|sent_41": "Their appeal to the creature led it to introduce itself as Clarota and explain its exile.",
+    "sent_14|sent_42": "Clarota\u2019s explanation of its exile led to the revelation that its hive was controlled by an alien mind.",
+    "sent_14|sent_43": "Revealing the hive\u2019s corruption led Clarota to ask for help freeing it.",
+    "sent_14|sent_44": "Clarota\u2019s plea for help and the party\u2019s sense of opportunity led them to ally with it.",
+    "sent_14|sent_45": "Clarota\u2019s guarded state led Scanlan to try soothing it with a song, which earned grudging acceptance.",
+    "sent_14|sent_46": "After gaining some trust, Clarota agreed to guide them and help kill K\u2019varn.",
+    "sent_14|sent_47": "Grog\u2019s recovery and the subsequent discoveries set up the session\u2019s end state: the party\u2019s new ally and new mission against K\u2019varn.",
+    "sent_14|sent_48": "The recovery and renewed momentum contributed to the broader shift from rescue mission to war against the underground hive.",
+    "sent_16|sent_18": "Finding the massacre evidence led them to inspect the bodies and discover the goblins with empty brains.",
+    "sent_16|sent_19": "The discovery of brain-extracted victims prompted Liam to recall old stories about mind flayers.",
+    "sent_16|sent_20": "The empty-brained corpses and mind flayer lore led the party to realize the threat was larger than one monster.",
+    "sent_16|sent_21": "After recognizing a bigger danger, they pressed onward toward the bridge and deeper into the cavern.",
+    "sent_16|sent_22": "Advancing to the bridge brought them to the view of the duergar war camp and chained miners on the far side.",
+    "sent_16|sent_23": "Seeing the war camp led Scanlan to infiltrate it and witness the mind flayer devouring a dwarf.",
+    "sent_16|sent_24": "Scanlan\u2019s observation of the mind flayer in command showed that its presence dominated the duergar.",
+    "sent_16|sent_25": "After infiltrating the camp, Scanlan returned and reported the larger war camp and the captives being taken inside.",
+    "sent_16|sent_26": "Scanlan\u2019s report of the camp and captives led the party to debate and choose an ambush.",
+    "sent_16|sent_27": "Choosing the ambush caused Keyleth and Tiberius to prepare illusions for the bridge trap.",
+    "sent_16|sent_28": "The illusion setup enabled Vax to run out and bait the duergar while the decoys drew attention.",
+    "sent_16|sent_29": "Vax\u2019s bait-and-illusion plan caused the trolls, ogres, and duergar to charge off the cliff.",
+    "sent_16|sent_30": "Once the ambush worked, more duergar followed the fleeing enemies toward the edge.",
+    "sent_16|sent_31": "The ongoing ambush prompted the elite guards to cut the bridge, sending Vax and the carpet down.",
+    "sent_16|sent_32": "The bridge being cut caused Vax to fall until Tiberius flew down and caught him.",
+    "sent_16|sent_33": "With the bridge destroyed and the enemy retreating, Percy was able to shoot and wound the mind flayer across the chasm.",
+    "sent_16|sent_34": "The fall of the carpet led the party to discover it had snagged on the bridge below.",
+    "sent_16|sent_35": "Retrieving the snagged carpet led Tiberius to discover the underground water system beneath the lava.",
+    "sent_16|sent_36": "Discovering the water system enabled Keyleth to use Control Water and reveal the hidden tunnel.",
+    "sent_16|sent_37": "The hidden tunnel discovery led the group to debate and then descend to investigate it.",
+    "sent_16|sent_38": "Investigating the passage behind the waterfall led Vex and Keyleth to find Clarota.",
+    "sent_16|sent_39": "Finding the creature led them to observe its scarred, filthy condition and metal cap.",
+    "sent_16|sent_40": "Clarota\u2019s initial threat prompted Keyleth and Vex to appeal to it with kindness and revenge.",
+    "sent_16|sent_41": "Their appeal led Clarota to introduce itself and explain its exile from the hive.",
+    "sent_16|sent_42": "Clarota\u2019s explanation led to the revelation that its hive was controlled by an alien mind.",
+    "sent_16|sent_43": "Learning about the hive\u2019s takeover led Clarota to ask for help freeing it.",
+    "sent_16|sent_44": "Clarota\u2019s plea for help led the party to agree to ally with it.",
+    "sent_16|sent_45": "Clarota\u2019s guarded response made Scanlan try a song, which earned grudging acceptance.",
+    "sent_16|sent_46": "After gaining acceptance, Clarota agreed to guide them and help kill K\u2019varn.",
+    "sent_16|sent_47": "The alliance and revelations from this sequence led to the session ending with the party focused on K\u2019varn and the deeper threat.",
+    "sent_16|sent_48": "The discovery of the larger underground settlement and threat set up the broader shift from rescue mission to war against the hive.",
+    "sent_17|sent_15": "Finding the armor is part of the loot and progress that follows the party\u2019s continued advance through the cavern.",
+    "sent_20|sent_19": "Realizing the enemy was bigger than one monster is what prompts Liam\u2019s character to recall the old Syngorn stories about mind flayers.",
+    "sent_20|sent_23": "That realization motivates the party to keep investigating deeper, which leads them to Scanlan\u2019s infiltration of the war camp and the revelation of the mind flayer-like leader.",
+    "sent_20|sent_24": "Seeing the larger organized threat and the mind flayer-like figure explains why the duergar appear dominated by it.",
+    "sent_20|sent_25": "Scanlan\u2019s discovery of the larger war camp and captive procession is a direct consequence of the party realizing there is a bigger threat to investigate.",
+    "sent_20|sent_26": "Learning they face a much larger horror pushes the party to debate tactics and choose a risky ambush.",
+    "sent_20|sent_47": "The realization that the enemy is far bigger than a single monster is later reflected in the conclusion that the true enemy was deeper and stranger than they had imagined.",
+    "sent_20|sent_48": "That realization underlies the shift from a rescue mission to a war against an underground hive with a larger threat below.",
+    "sent_21|sent_22": "Advancing to the bridge directly leads to seeing the duergar war camp on the far side.",
+    "sent_21|sent_23": "Reaching the bridge area enables Scanlan to infiltrate the camp and observe its horrors.",
+    "sent_21|sent_24": "Scanlan\u2019s observation of the mind flayer-like figure leads to the realization that it dominates the duergar.",
+    "sent_21|sent_25": "After approaching the bridge and camp, Scanlan returns to report what he saw.",
+    "sent_21|sent_26": "Seeing the war camp and captives prompts the party to debate and choose an ambush.",
+    "sent_21|sent_27": "The ambush plan leads Keyleth and Tiberius to cast illusions to execute it.",
+    "sent_21|sent_28": "The chosen ambush plan leads Vax to bait the duergar while the illusions distract them.",
+    "sent_21|sent_29": "Vax and the illusions drawing the duergar causes them to charge off the cliff.",
+    "sent_21|sent_30": "The initial success of the ambush causes more duergar to follow after the illusions.",
+    "sent_21|sent_31": "The ongoing ambush and duergar pursuit lead the elite guards to cut the bridge.",
+    "sent_21|sent_32": "The bridge being cut causes Vax and the carpet to fall, requiring Tiberius to catch him.",
+    "sent_21|sent_33": "Once the bridge is destroyed and the enemy retreats, Percy can shoot the mind flayer across the chasm.",
+    "sent_21|sent_34": "The carpet falling from the bridge leads the party to later discover it snagged below.",
+    "sent_21|sent_35": "Retrieving the carpet from below leads Tiberius to discover the underground water system.",
+    "sent_21|sent_36": "Discovering the water system and waterfall enables Keyleth to use Control Water and reveal the hidden tunnel.",
+    "sent_21|sent_37": "The revealed hidden tunnel prompts the group to descend and investigate behind the waterfall.",
+    "sent_21|sent_38": "Investigating the hidden passage leads Vex and Keyleth to find Clarota.",
+    "sent_21|sent_39": "Finding the creature leads to the description of its scarred, filthy appearance.",
+    "sent_21|sent_40": "Clarota\u2019s initial threat leads Keyleth and Vex to respond with kindness and a promise of revenge.",
+    "sent_21|sent_41": "Their cautious appeal causes the creature to introduce itself as Clarota and explain its exile.",
+    "sent_21|sent_42": "Clarota\u2019s explanation of its exile leads it to reveal that its hive is controlled by an alien mind.",
+    "sent_21|sent_43": "Learning about the hive\u2019s takeover leads Clarota to ask for help freeing it.",
+    "sent_21|sent_44": "Clarota\u2019s plea and the opportunity it presents lead the party to ally with it.",
+    "sent_21|sent_45": "Clarota\u2019s guarded response is softened by Scanlan\u2019s song, earning grudging acceptance.",
+    "sent_21|sent_46": "After gaining some trust, Clarota agrees to guide them and help kill K\u2019varn.",
+    "sent_21|sent_47": "Allying with Clarota and learning about the larger threat leads to the session\u2019s concluding realization and new objective.",
+    "sent_21|sent_48": "The shift from rescue mission to war against the underground hive follows from the bridge encounter, Clarota alliance, and revelation of the larger threat.",
+    "sent_19|sent_20": "Hearing about illithids that steal minds and live in colonies leads the party to realize the threat is bigger than a single monster.",
+    "sent_19|sent_23": "The lore about mind flayers sets up Scanlan later recognizing and reporting the mind flayer-like figure in the war camp.",
+    "sent_19|sent_42": "Learning that illithids live in colonies and steal minds connects directly to Clarota\u2019s revelation that its hive was controlled by an outside intelligence.",
+    "sent_19|sent_47": "The recalled lore about colony-dwelling mind flayers contributes to the later realization that the true enemy is a larger hive-like force.",
+    "sent_19|sent_48": "The mind flayer lore helps drive the shift from a rescue mission to a broader war against an underground hive.",
+    "sent_24|sent_25": "The mind flayer\u2019s domination of the duergar is what Scanlan later reports back to the party.",
+    "sent_24|sent_26": "Seeing the mind flayer control the duergar helps motivate the party to debate their options and choose an ambush.",
+    "sent_24|sent_33": "The revealed presence of the mind flayer leads directly to Percy targeting and shooting it across the chasm.",
+    "sent_24|sent_42": "The mind flayer-like control theme foreshadows the later revelation that Clarota\u2019s hive is controlled by an outside intelligence.",
+    "sent_24|sent_47": "The discovery that the creature dominates the duergar contributes to the party realizing the enemy is a larger mind-controlling force.",
+    "sent_24|sent_48": "The creature\u2019s domination of the duergar is part of the chain that shifts the mission into a broader war against an underground hive.",
+    "sent_25|sent_26": "Scanlan\u2019s report of the larger war camp and captive movement gave the party the information they needed to debate their next move and choose an ambush.",
+    "sent_25|sent_27": "The report of the camp and captives prompted the party to prepare a trap using illusions and terrain magic.",
+    "sent_25|sent_28": "After hearing Scanlan\u2019s report, Vax was sent out to bait the duergar as part of the ambush plan.",
+    "sent_25|sent_29": "Scanlan\u2019s intelligence enabled the ambush setup that led the duergar to chase the illusions and fall off the cliff.",
+    "sent_25|sent_30": "The initial ambush success and Scanlan\u2019s report of the camp led to more duergar joining the pursuit.",
+    "sent_25|sent_31": "The escalating ambush against the camp\u2019s forces led the elite guards to cut the bridge.",
+    "sent_25|sent_33": "Scanlan\u2019s report identified the mind flayer presence in the camp, which set up the later attack on it after the bridge fight.",
+    "sent_25|sent_47": "His report of a larger war camp and captives being moved deeper helped shift the party\u2019s understanding toward a broader underground threat.",
+    "sent_25|sent_48": "The report of the larger war camp and captive transport contributed to the realization that the mission had become a wider war against an underground hive.",
+    "sent_18|sent_20": "Finding goblins with empty brains showed the intellect devourer was part of a broader threat, leading the party to realize the danger was much larger.",
+    "sent_18|sent_23": "The discovery of brainless goblins prompted the party to investigate further, which led them to the war camp where they witnessed the mind flayer-like figure.",
+    "sent_18|sent_24": "Seeing the empty-brained goblins set up the later realization that the duergar and other creatures were being controlled by a larger force.",
+    "sent_18|sent_25": "The evidence of a larger horror pushed Scanlan and the party to continue scouting and report back on the bigger camp and captive movement.",
+    "sent_18|sent_19": "The brainless goblins reinforced that mind-stealing creatures were involved, which connects to Liam recalling stories about illithids.",
+    "sent_26|sent_27": "After debating their options, they chose the ambush plan, which directly led to Keyleth and Tiberius setting up the bridge illusion trap.",
+    "sent_26|sent_28": "The decision to ambush enabled Vax to bait the duergar while the others executed the illusion-based distraction.",
+    "sent_26|sent_29": "The risky ambush plan caused the enemies to chase the illusions and fall off the cliff.",
+    "sent_26|sent_30": "Once the ambush succeeded, additional duergar continued to follow the illusions into the abyss.",
+    "sent_26|sent_31": "The ambush escalated until the elite guards responded by cutting the bridge, which sent Vax and the carpet falling.",
+    "sent_26|sent_32": "Vax falling from the bridge directly prompted Tiberius to fly down and catch him.",
+    "sent_26|sent_33": "The bridge fight and enemy retreat created the opening for Percy to shoot the mind flayer across the chasm.",
+    "sent_26|sent_34": "The chaos from the bridge ambush and the carpet falling led the party to discover the carpet had snagged below.",
+    "sent_26|sent_35": "Retrieving the snagged carpet caused Tiberius to descend, where he discovered the underground water system.",
+    "sent_26|sent_36": "Discovering the hidden water system and waterfall led Keyleth to use Control Water to reveal the tunnel behind it.",
+    "sent_26|sent_37": "Revealing the hidden tunnel prompted the group to debate and then investigate the passage behind the waterfall.",
+    "sent_26|sent_38": "Investigating the hidden passage directly led Vex and Keyleth to find Clarota in the alcove.",
+    "sent_26|sent_39": "Finding the wounded mind flayer led to the observation of its scarred appearance and metal cap.",
+    "sent_26|sent_40": "Clarota's initial hostility caused Keyleth and Vex to respond with kindness and an offer of revenge to calm it.",
+    "sent_26|sent_41": "Their appeal to Clarota led it to introduce itself and explain its exile.",
+    "sent_26|sent_42": "Clarota's explanation of its situation led to the revelation that its hive was controlled by an outside intelligence.",
+    "sent_26|sent_43": "Learning about the hive's takeover led Clarota to ask for help freeing it.",
+    "sent_26|sent_44": "Clarota's plea and the party's assessment of the situation led them to agree to ally with it.",
+    "sent_26|sent_45": "Clarota's guarded response was eased by Scanlan's song, which earned its grudging acceptance.",
+    "sent_26|sent_46": "Once accepted, Clarota agreed to guide the party and help them kill K'varn.",
+    "sent_26|sent_47": "The alliance with Clarota and the new information about K'varn directly led to the session ending with the party focused on confronting the deeper threat.",
+    "sent_26|sent_48": "The ambush and its aftermath set up the broader shift from rescue mission to war against the underground hive described in the closing summary.",
+    "sent_27|sent_29": "The illusions were cast to lure enemies into the ambush, directly enabling the duergar and trolls to chase them off the cliff.",
+    "sent_27|sent_30": "The initial illusion bait caused more duergar to continue pursuing the decoys.",
+    "sent_27|sent_31": "The ambush using the illusions led the elite guards to cut the bridge in response.",
+    "sent_27|sent_32": "Once the bridge was cut during the ambush, Vax and the carpet fell, requiring Tiberius to catch him.",
+    "sent_27|sent_33": "The bridge ambush and ensuing enemy retreat created the opening for Percy to shoot the mind flayer across the chasm.",
+    "sent_23|sent_24": "Scanlan witnessing the mind flayer dominating the camp directly supports the conclusion that the creature controlled the duergar.",
+    "sent_23|sent_25": "After infiltrating the camp and seeing the larger operation, Scanlan returned to report what he had learned.",
+    "sent_23|sent_26": "Scanlan\u2019s report of the camp and mind flayer threat prompted the party to debate and choose an ambush plan.",
+    "sent_23|sent_33": "Seeing the mind flayer in the camp led to the later attack on it across the chasm once the bridge fight unfolded.",
+    "sent_23|sent_42": "The mind flayer Scanlan observed in the camp is the same kind of creature whose existence Clarota later explains as an alien controlling intelligence.",
+    "sent_23|sent_47": "Scanlan\u2019s discovery of the mind flayer and its control over the duergar contributes to the party learning the true enemy was a larger mind-controlling force.",
+    "sent_23|sent_48": "The camp infiltration revealed the broader hive threat, helping drive the shift from rescue mission to war against an underground hive.",
+    "sent_22|sent_23": "Seeing the war camp and captives on the far side led Scanlan to infiltrate it and observe what was happening inside.",
+    "sent_22|sent_24": "The mind flayer-like figure in the camp was shown dominating the duergar, so the source situation directly explains their obedience.",
+    "sent_22|sent_25": "After watching the camp and the chained miners, Scanlan returned to report the larger war camp and the captives being taken inside.",
+    "sent_22|sent_26": "Learning about the war camp and captives prompted the party to debate their options and choose an ambush.",
+    "sent_22|sent_27": "The decision to ambush the camp led Keyleth and Tiberius to prepare illusions for the bridge trap.",
+    "sent_22|sent_28": "The ambush setup led Vax to run out and bait the duergar while the illusions drew them in.",
+    "sent_22|sent_29": "Vax and the illusions lured the duergar, causing them to charge off the cliff.",
+    "sent_22|sent_30": "Once the first wave fell, more duergar followed after the same bait.",
+    "sent_22|sent_31": "The ongoing ambush and duergar response led the elite guards to cut the bridge.",
+    "sent_22|sent_32": "When the bridge was cut, Vax and the carpet fell until Tiberius caught him.",
+    "sent_22|sent_33": "With the bridge destroyed and the enemy retreating, Percy was able to shoot the mind flayer across the chasm.",
+    "sent_29|sent_30": "The ambush caused more duergar to chase the illusions after the initial group fell.",
+    "sent_29|sent_31": "The duergar charging after the illusions led the elite guards to cut the bridge, dropping Vax and the carpet.",
+    "sent_29|sent_32": "Vax falling from the cut bridge directly prompted Tiberius to fly down and catch him.",
+    "sent_29|sent_33": "Once the bridge was destroyed and the enemy was retreating, Percy was able to shoot the mind flayer across the chasm.",
+    "sent_29|sent_34": "The carpet\u2019s fall during the bridge collapse led the party to later discover it snagged on the bridge below.",
+    "sent_29|sent_35": "Retrieving the snagged carpet led Tiberius to discover the underground water system beneath the apparent lava.",
+    "sent_29|sent_36": "Seeing the hidden water system and waterfall prompted Keyleth to use Control Water to reveal what was behind it.",
+    "sent_29|sent_37": "The hidden tunnel revealed by Control Water led the group to debate and then investigate the passage behind the waterfall.",
+    "sent_29|sent_38": "Investigating the hidden passage led Vex and Keyleth to find the wounded mind flayer in the alcove.",
+    "sent_29|sent_40": "Finding the wounded creature led to the cautious attempt to communicate with it instead of attacking immediately.",
+    "sent_29|sent_41": "Their appeal to the creature led it to introduce itself as Clarota and explain its situation.",
+    "sent_29|sent_42": "Clarota\u2019s explanation led to the revelation that its hive had been taken over by an alien mind.",
+    "sent_29|sent_43": "Learning about the hive\u2019s takeover led Clarota to ask for help freeing it from enslavement.",
+    "sent_29|sent_44": "Clarota\u2019s plea for help led the party to agree to ally with it.",
+    "sent_29|sent_45": "Clarota\u2019s guarded response made Scanlan\u2019s soothing song relevant, and it earned grudging acceptance.",
+    "sent_29|sent_46": "The party\u2019s alliance and Clarota\u2019s trust led it to agree to guide them and help kill K\u2019varn.",
+    "sent_29|sent_47": "Clarota agreeing to help and the new alliance led to the session\u2019s concluding realization about the larger enemy.",
+    "sent_29|sent_48": "The alliance with Clarota and the revealed larger threat led to the final framing of the story as a war against an underground hive.",
+    "sent_32|sent_34": "Vax falling with the carpet led the party to notice the carpet had snagged on the bridge below.",
+    "sent_32|sent_35": "Recovering the snagged carpet prompted Tiberius to fly down, where he discovered the underground water system.",
+    "sent_32|sent_36": "Discovering the hidden water system and waterfall enabled Keyleth to use Control Water to reveal the tunnel.",
+    "sent_32|sent_37": "Revealing the hidden tunnel led the group to debate and then descend to investigate it.",
+    "sent_32|sent_38": "Investigating the hidden passage behind the waterfall led Vex and Keyleth to find Clarota.",
+    "sent_32|sent_39": "Finding the creature in the alcove led to the description of its scarred, filthy appearance and metal cap.",
+    "sent_32|sent_40": "Encountering Clarota led to the initial telepathic threat and the party's attempt to calm it with kindness.",
+    "sent_32|sent_41": "Their cautious appeal led Clarota to introduce itself and explain its exile.",
+    "sent_32|sent_42": "Clarota's explanation of its exile led it to reveal that its hive was controlled by an outside intelligence.",
+    "sent_32|sent_43": "Learning about the hive's takeover led Clarota to ask for help freeing it.",
+    "sent_32|sent_44": "Clarota's plea for help led the party to agree to ally with it.",
+    "sent_32|sent_45": "Clarota's guarded response led Scanlan to try soothing it with a song, which earned acceptance.",
+    "sent_32|sent_46": "Once accepted, Clarota agreed to guide the party and help them kill K'varn.",
+    "sent_32|sent_47": "Clarota's alliance and revelations led the party to set their sights on K'varn and the deeper threat.",
+    "sent_32|sent_48": "The alliance with Clarota and the new understanding of the enemy led to the session's major turning point toward an underground war.",
+    "sent_30|sent_31": "The duergar following the illusions prompted the elite guards to respond by cutting the bridge.",
+    "sent_30|sent_32": "Once the bridge was cut, Vax and the carpet fell, leading Tiberius to catch him.",
+    "sent_30|sent_33": "With the bridge destroyed and the enemy retreating, Percy was able to shoot the mind flayer across the chasm.",
+    "sent_28|sent_29": "Vax\u2019s baiting run and the illusions directly caused the duergar and monsters to chase them and fall off the cliff.",
+    "sent_28|sent_30": "The initial ambush led to additional duergar continuing the pursuit.",
+    "sent_28|sent_31": "The ongoing ambush prompted the elite guards to cut the bridge, which sent Vax and the carpet plummeting.",
+    "sent_28|sent_32": "Once the bridge was cut and Vax fell, Tiberius flew down to catch him.",
+    "sent_28|sent_33": "The bridge fight and enemy retreat created the opening for Percy to shoot the mind flayer across the chasm.",
+    "sent_28|sent_34": "Vax\u2019s fall with the carpet led to the later discovery that the carpet had snagged on the bridge below.",
+    "sent_28|sent_35": "Retrieving the snagged carpet led Tiberius to inspect below and discover the underground water system.",
+    "sent_28|sent_36": "Finding the water system enabled Keyleth to use Control Water and reveal the hidden tunnel.",
+    "sent_28|sent_37": "Revealing the hidden tunnel led the group to debate and then descend to investigate it.",
+    "sent_28|sent_38": "Investigating the passage behind the waterfall led Vex and Keyleth to find the wounded mind flayer.",
+    "sent_28|sent_39": "Their discovery of the creature is directly followed by the description of its scarred, filthy appearance and metal cap.",
+    "sent_28|sent_40": "Encountering the hostile creature led Keyleth and Vex to try calming it with kindness and promises of revenge.",
+    "sent_28|sent_41": "Their appeal caused the creature to identify itself as Clarota and explain its exile.",
+    "sent_28|sent_42": "Clarota\u2019s explanation led to the revelation that its hive was controlled by an outside intelligence.",
+    "sent_28|sent_43": "Learning about the hive\u2019s takeover led Clarota to ask for help freeing it.",
+    "sent_28|sent_44": "Clarota\u2019s plea and the party\u2019s assessment of the situation led them to agree to ally with it.",
+    "sent_28|sent_45": "Clarota\u2019s guarded acceptance was the result of Scanlan\u2019s song soothing it.",
+    "sent_28|sent_46": "After gaining some trust, Clarota agreed to guide the party and help them kill K\u2019varn.",
+    "sent_28|sent_47": "The ambush and its aftermath set up the later realization that the party had entered a larger conflict and were now focused on K\u2019varn.",
+    "sent_28|sent_48": "The ambush was a key step in the broader shift from rescue mission to war against the underground hive.",
+    "sent_31|sent_32": "Cutting the bridge caused Vax and the carpet to fall, which directly led to Tiberius catching him.",
+    "sent_31|sent_34": "The carpet falling into the darkness led the party to later discover it snagged on the bridge below.",
+    "sent_31|sent_35": "Retrieving the fallen carpet led Tiberius to the lower area where he discovered the underground water system.",
+    "sent_31|sent_36": "Finding the hidden water system and waterfall below enabled Keyleth to use Control Water and reveal the tunnel.",
+    "sent_31|sent_37": "Revealing the hidden tunnel prompted the group to debate and then descend to investigate it.",
+    "sent_31|sent_38": "Investigating the hidden passage behind the waterfall led Vex and Keyleth to find Clarota.",
+    "sent_34|sent_35": "Discovering the carpet snagged below led Tiberius to fly down and retrieve it, where he learned what lay beneath the bridge.",
+    "sent_34|sent_36": "Finding the carpet below and the hidden water system enabled Keyleth to use Control Water and reveal the tunnel behind the waterfall.",
+    "sent_34|sent_37": "Revealing the hidden tunnel prompted the group to debate which passage to follow and then investigate behind the waterfall.",
+    "sent_34|sent_38": "Investigating the hidden passage behind the waterfall led them to find the wounded mind flayer in the alcove.",
+    "sent_33|sent_34": "Percy\u2019s shot wounded the mind flayer, which is why the party then checked what had happened to the carpet and discovered it snagged below.",
+    "sent_33|sent_35": "The wounded mind flayer and destroyed bridge led Tiberius to go retrieve the carpet, during which he discovered the underground water system.",
+    "sent_33|sent_36": "Finding the hidden water system and waterfall below enabled Keyleth to use Control Water and reveal the tunnel.",
+    "sent_33|sent_37": "Revealing the hidden tunnel prompted the group to debate and then descend to investigate it.",
+    "sent_33|sent_38": "Investigating the hidden passage behind the waterfall led Vex and Keyleth to find Clarota.",
+    "sent_33|sent_39": "The discovery of the wounded mind flayer in the alcove is what the next sentence describes in more detail.",
+    "sent_33|sent_40": "Clarota\u2019s initial threat and barrier followed directly from Vex and Keyleth finding and approaching it.",
+    "sent_33|sent_41": "Their cautious appeal caused Clarota to lower its guard enough to introduce itself and explain its situation.",
+    "sent_33|sent_42": "Clarota\u2019s explanation of being cast out led into its larger revelation that the hive was controlled by an outside intelligence.",
+    "sent_33|sent_43": "After revealing the hive\u2019s takeover, Clarota explained that it had escaped and wanted help freeing its people.",
+    "sent_33|sent_44": "Clarota\u2019s plea for help and the party\u2019s assessment of the situation led them to agree to ally with it.",
+    "sent_33|sent_45": "Clarota\u2019s tentative acceptance was the result of Scanlan\u2019s song soothing it.",
+    "sent_33|sent_46": "Once Clarota accepted them, it agreed to guide the party and help them kill K\u2019varn.",
+    "sent_33|sent_47": "Clarota agreeing to help and the new information about the hive directly led to the session\u2019s concluding realization about the larger enemy.",
+    "sent_33|sent_48": "The alliance with Clarota and the revelation of the underground hive set up the broader war described in the closing summary.",
+    "sent_35|sent_36": "Discovering the underground water system and lava flows enabled Keyleth to use Control Water and reveal the hidden tunnel behind the waterfall.",
+    "sent_35|sent_37": "Finding the hidden tunnel behind the waterfall led the group to debate and then descend to investigate it.",
+    "sent_35|sent_38": "Investigating the hidden passage behind the waterfall directly led to finding the wounded mind flayer in the alcove.",
+    "sent_35|sent_39": "The discovery of the creature in the alcove led to the description of its scarred appearance and metal cap.",
+    "sent_35|sent_40": "Encountering the wounded mind flayer led to the cautious attempt to calm it with kindness and promises of revenge.",
+    "sent_35|sent_41": "Their appeal to the creature led it to introduce itself as Clarota and explain its exile.",
+    "sent_35|sent_42": "Clarota's explanation led to the revelation that its hive had been taken over by an alien mind.",
+    "sent_35|sent_43": "Learning about the hive's takeover led Clarota to state that it wanted help freeing its people.",
+    "sent_35|sent_44": "Clarota's plea for help led the party to agree to ally with it.",
+    "sent_35|sent_45": "The encounter with Clarota led Scanlan to try soothing it with a song, which earned acceptance.",
+    "sent_35|sent_46": "Clarota's acceptance and the alliance led it to agree to guide the party and help them kill K'varn.",
+    "sent_35|sent_47": "Clarota agreeing to help and guide them led to the session ending with the party focused on confronting K'varn and the larger threat.",
+    "sent_35|sent_48": "The alliance with Clarota and the revelation of the larger enemy led to the closing shift in the story's direction toward war against the underground hive.",
+    "sent_36|sent_37": "By revealing the hidden tunnel behind the waterfall, Keyleth\u2019s spell gave the party a new passage to investigate.",
+    "sent_36|sent_38": "The hidden tunnel exposed by Control Water led Vex and Keyleth to descend and find the wounded mind flayer in the alcove.",
+    "sent_36|sent_39": "Once they found the creature in the alcove, they observed its scarred, filthy appearance and metal cap.",
+    "sent_36|sent_40": "Discovering the wounded mind flayer prompted them to approach it cautiously and try to calm it with kindness.",
+    "sent_36|sent_41": "Their cautious appeal led the creature to identify itself as Clarota and explain its situation.",
+    "sent_36|sent_42": "Clarota\u2019s explanation followed from their conversation and revealed the hive\u2019s takeover by an alien mind.",
+    "sent_36|sent_43": "After revealing the hive\u2019s corruption, Clarota stated that it wanted help freeing its enslaved people.",
+    "sent_36|sent_44": "Clarota\u2019s plea for help led the party to agree to ally with it.",
+    "sent_36|sent_45": "Their attempt to befriend Clarota set up Scanlan\u2019s song, which helped earn its acceptance.",
+    "sent_36|sent_46": "Once accepted, Clarota agreed to guide the party and help them kill K\u2019varn.",
+    "sent_36|sent_47": "Finding the hidden tunnel and then Clarota downstream contributed to the party learning the true enemy and setting their sights on K\u2019varn.",
+    "sent_36|sent_48": "The discovery of the tunnel ultimately led into the larger revelation that Vox Machina had entered a war against an underground hive.",
+    "sent_38|sent_39": "Finding the creature in the alcove directly leads to noticing its appearance and condition.",
+    "sent_38|sent_40": "Encountering the wounded mind flayer leads to the initial telepathic threat and the party\u2019s attempt to calm it.",
+    "sent_38|sent_41": "Their cautious approach and conversation lead the creature to identify itself as Clarota and explain its situation.",
+    "sent_38|sent_42": "Clarota\u2019s explanation follows from the encounter and conversation with the party.",
+    "sent_38|sent_43": "Once Clarota explains the hive\u2019s takeover, it follows that it asks for help freeing its hive.",
+    "sent_38|sent_44": "Clarota\u2019s plea and the party\u2019s assessment of the situation lead them to agree to ally with it.",
+    "sent_38|sent_45": "The meeting with Clarota creates the opportunity for Scanlan\u2019s song to soothe it.",
+    "sent_38|sent_46": "After gaining Clarota\u2019s trust, it agrees to guide them and help them kill K\u2019varn.",
+    "sent_38|sent_47": "Discovering Clarota and learning about the hive directly leads to the session\u2019s new objective of confronting K\u2019varn and the larger threat.",
+    "sent_38|sent_48": "The discovery of Clarota and the larger underground enemy causes the story to shift from rescue mission to war against the hive.",
+    "sent_40|sent_41": "Their kindness and promise of revenge calmed the creature enough for it to identify itself as Clarota and explain its situation.",
+    "sent_40|sent_42": "Once Clarota was engaged peacefully, it revealed that its hive had been taken over by an alien mind.",
+    "sent_40|sent_43": "After being approached with kindness, Clarota explained it had escaped the hive\u2019s control and wanted help freeing its people.",
+    "sent_40|sent_44": "Clarota\u2019s threatened-but-convinced response led the party to decide to ally with it.",
+    "sent_40|sent_45": "The creature\u2019s guarded state and the party\u2019s attempt to win it over set up Scanlan\u2019s song, which earned its acceptance.",
+    "sent_40|sent_46": "Because the party had won Clarota\u2019s trust, it agreed to guide them and help them kill K\u2019varn.",
+    "sent_40|sent_47": "Clarota\u2019s shift from hostility to cooperation directly contributed to the party gaining an ally and setting their sights on K\u2019varn.",
+    "sent_40|sent_48": "Clarota\u2019s acceptance and alliance helped drive the broader shift from rescue mission to war against the underground hive.",
+    "sent_37|sent_38": "Investigating the hidden passage behind the waterfall directly led Vex and Keyleth to find Clarota in the alcove.",
+    "sent_37|sent_39": "Once they descended into the hidden passage, they encountered the wounded mind flayer described here.",
+    "sent_37|sent_40": "Their decision to investigate the passage put them face-to-face with Clarota, prompting the initial telepathic threat and their attempt to calm it.",
+    "sent_37|sent_41": "The encounter in the hidden passage led to Clarota introducing itself and explaining its situation.",
+    "sent_37|sent_42": "Speaking with Clarota after finding it in the hidden passage led to the revelation about the hive being controlled by an outside intelligence.",
+    "sent_37|sent_43": "Clarota\u2019s explanation of its exile and the hive\u2019s corruption led to its request for help freeing the hive.",
+    "sent_37|sent_44": "After meeting Clarota behind the waterfall, the party decided to ally with it.",
+    "sent_37|sent_45": "Their cautious engagement with Clarota created the opening for Scanlan\u2019s song to soothe it and earn acceptance.",
+    "sent_37|sent_46": "Because they found Clarota in the hidden passage and won its trust, it agreed to guide them and help against K\u2019varn.",
+    "sent_37|sent_47": "Discovering the hidden tunnel and meeting Clarota contributed directly to the session\u2019s ending shift toward confronting K\u2019varn and the larger threat.",
+    "sent_37|sent_48": "The investigation behind the waterfall led to the alliance with Clarota, which is the turning point described in the closing summary.",
+    "sent_42|sent_43": "Learning the hive was controlled by an outside intelligence directly leads to Clarota explaining it had escaped that influence and wanted help freeing the hive.",
+    "sent_42|sent_44": "Clarota\u2019s revelation that its hive was enslaved motivates the party to ally with it.",
+    "sent_42|sent_46": "Once Clarota explains the hive\u2019s corruption and its desire for help, it agrees to guide the party and help them kill K\u2019varn.",
+    "sent_42|sent_47": "The revelation that the hive is controlled by an alien mind is part of what makes the party realize the true enemy is deeper and stranger, setting up the confrontation with K\u2019varn.",
+    "sent_42|sent_48": "The discovery of a mind-controlling force behind the hive drives the shift from a rescue mission to a broader war against the underground hive.",
+    "sent_43|sent_44": "Clarota\u2019s request for help freeing its hive leads the party to decide to ally with it.",
+    "sent_43|sent_46": "Because Clarota wants help against the creature that enslaved its hive, it agrees to guide the party and help them kill K\u2019varn.",
+    "sent_43|sent_47": "Clarota\u2019s plea for aid sets up the alliance and the new objective of confronting K\u2019varn and the controlling force.",
+    "sent_43|sent_48": "Clarota\u2019s desire to free its hive contributes to the shift from rescue mission to a broader war against the underground hive.",
+    "sent_41|sent_42": "Clarota\u2019s explanation that it was cast out because of its arcane mark leads directly into the further revelation about its hive being controlled by an alien mind.",
+    "sent_41|sent_43": "Being cast out from the hive because of its mark explains why Clarota escaped and wanted help freeing its hive.",
+    "sent_41|sent_44": "Clarota\u2019s account of its exile and desire for help prompted the party to ally with it.",
+    "sent_41|sent_46": "Clarota\u2019s explanation of its situation led to its agreement to guide the party and help them kill K\u2019varn.",
+    "sent_41|sent_47": "Clarota\u2019s revelation about its hive and the party\u2019s response contributed to the session\u2019s shift toward confronting K\u2019varn and the larger threat.",
+    "sent_41|sent_48": "Clarota\u2019s disclosure helped reveal the larger underground hive threat, supporting the broader turning point described here.",
+    "sent_39|sent_41": "The creature\u2019s appearance as scarred, filthy, and capped directly leads to the later identification and explanation of who it is.",
+    "sent_39|sent_42": "Its unusual condition prompts the party to learn more, leading to the revelation that its hive is controlled by an outside intelligence.",
+    "sent_39|sent_43": "The wounded, marked state of the mind flayer is part of why it explains it was cast out and seeks help freeing its hive.",
+    "sent_39|sent_44": "Seeing the creature as vulnerable and unusual helps the party decide to ally with it.",
+    "sent_39|sent_45": "The creature\u2019s guarded initial state sets up the need for Scanlan\u2019s soothing song to win its acceptance.",
+    "sent_39|sent_46": "Once the party has identified and engaged with the creature, it agrees to guide them and help them kill K\u2019varn.",
+    "sent_39|sent_47": "The discovery of this strange, wounded mind flayer contributes to the session\u2019s turning point toward confronting the deeper enemy.",
+    "sent_39|sent_48": "Finding the wounded mind flayer is part of the chain that shifts Vox Machina from rescue mission to a larger war against the underground hive.",
+    "sent_46|sent_47": "Clarota agreeing to guide them and help kill K\u2019varn directly leads to the party gaining an ally and setting their sights on confronting K\u2019varn.",
+    "sent_46|sent_48": "Clarota\u2019s alliance and promise to help against K\u2019varn contribute to the shift from a rescue mission into a broader war against the underground hive.",
+    "sent_45|sent_46": "Scanlan\u2019s successful song helped Clarota accept the party, which led to Clarota agreeing to guide them and help kill K\u2019varn.",
+    "sent_45|sent_47": "Clarota\u2019s grudging acceptance was a step toward the party allying with it and setting their sights on K\u2019varn.",
+    "sent_45|sent_48": "Clarota\u2019s acceptance contributed to the party gaining a mind flayer ally and shifting from rescue to a larger war.",
+    "sent_44|sent_45": "Agreeing to ally with Clarota enabled Scanlan\u2019s soothing song to be accepted, leading to Clarota\u2019s grudging acceptance.",
+    "sent_44|sent_46": "The alliance with Clarota directly led to Clarota agreeing to guide the party and help them kill K\u2019varn.",
+    "sent_44|sent_47": "Allying with Clarota set up the party gaining an ally and shifting focus toward confronting K\u2019varn and the larger threat.",
+    "sent_44|sent_48": "The new alliance and Clarota\u2019s guidance marked the turning point that moved Vox Machina from rescue mission to broader war.",
+    "sent_47|sent_48": "By gaining Clarota as an ally and learning about the deeper hive threat, the party\u2019s mission shifted into the larger underground war described here.",
+    "sent_48|sent_47": "The source states the major turning point: the party now has a mind flayer ally and faces a larger underground threat, which directly matches the session-ending setup in sent_47."
+  }
+}

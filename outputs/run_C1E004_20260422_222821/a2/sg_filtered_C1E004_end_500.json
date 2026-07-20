@@ -1,3 +1,829 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:21b15c71a2712780c319de133461041291e74465cad662c4da8b35c312230569
-size 24709
+{
+  "events": [
+    {
+      "id": "sent_0",
+      "description": "The latter portion of the session is less about the immediate adventure and more like a warm, chaotic post-game Q&A, but it still reveals a lot about the campaign, the characters, and the group\u2019s chemistry."
+    },
+    {
+      "id": "sent_1",
+      "description": "The conversation opens with a reminder of one of the campaign\u2019s earlier horrors: the aboleth they had encountered underground."
+    },
+    {
+      "id": "sent_2",
+      "description": "Matt recalls how the creature\u2019s slime had altered breathing so that Marisha\u2019s character could only breathe water, leading to the memorable moment where she tried to be clever by turning into a shark and immediately started drowning anyway."
+    },
+    {
+      "id": "sent_3",
+      "description": "From there, the cast drifts into a broader discussion of game balance, with Orion joking about constantly trying to make Tiberius more overpowered while Matt explains that the answer to powerful player characters is simply to make the monsters more powerful too."
+    },
+    {
+      "id": "sent_4",
+      "description": "The party\u2019s abilities are impressive, he says, but so are the challenges and enemies they face."
+    },
+    {
+      "id": "sent_5",
+      "description": "The tone then shifts into fandom and pop-culture banter."
+    },
+    {
+      "id": "sent_6",
+      "description": "Liam asks about Stephen King playing D&D, and the group briefly riffs on the idea of getting him involved."
+    },
+    {
+      "id": "sent_7",
+      "description": "Taliesin brings up what he considers the group\u2019s worst decision: the dragon incident, especially Grog\u2019s infamous \u201crage looting\u201d moment."
+    },
+    {
+      "id": "sent_8",
+      "description": "Travis defends it as a gold-driven necessity, while Matt gleefully recounts how Grog, in a rage, kept looting even after the dragon revealed itself."
+    },
+    {
+      "id": "sent_9",
+      "description": "It becomes one of those defining Grog moments\u2014reckless, hilarious, and somehow still endearing."
+    },
+    {
+      "id": "sent_10",
+      "description": "The cast then launches into a series of \u201cwhich do you prefer?\u201d questions."
+    },
+    {
+      "id": "sent_11",
+      "description": "Lord of the Rings versus Game of Thrones becomes a near-unanimous Lord of the Rings victory, though several admit they love both."
+    },
+    {
+      "id": "sent_12",
+      "description": "The discussion expands into fantasy worlds they\u2019d want to live in: Travis says Marvel, Orion chooses the Star Trek: The Next Generation universe, Ashley leans toward Lord of the Rings and Rivendell, Marisha picks Final Fantasy X, and Matt says he\u2019d choose Myst or Amber so he could keep creating worlds forever."
+    },
+    {
+      "id": "sent_13",
+      "description": "He also suggests Grey Havens as the safest Lord of the Rings destination, far enough from Mordor to avoid trouble."
+    },
+    {
+      "id": "sent_14",
+      "description": "The group jokes about Marvel\u2019s absurdity, especially the idea of living in New York there, where rent would be cheap but survival would be questionable."
+    },
+    {
+      "id": "sent_15",
+      "description": "Matt then explains a bit about the show\u2019s origins and schedule."
+    },
+    {
+      "id": "sent_16",
+      "description": "Before the stream, their D&D sessions happened only once every month or month and a half, and each one lasted six to eight hours."
+    },
+    {
+      "id": "sent_17",
+      "description": "Because they were so infrequent, everyone had to be reminded of the story each time, and scheduling was difficult."
+    },
+    {
+      "id": "sent_18",
+      "description": "The stream, he says, made it easier to play regularly because it became work, which gave those with families and children a reason to show up more often."
+    },
+    {
+      "id": "sent_19",
+      "description": "This leads into a discussion of nerdy shirts, with everyone sharing favorites: Taliesin\u2019s Sons of Anarchy/Doctor Who mashup, Marisha\u2019s Chimera Corps shirt, Matt\u2019s beloved \u201cShine on Me\u201d shirt inspired by the gloriously bizarre Chris Dane Owens music video, and more."
+    },
+    {
+      "id": "sent_20",
+      "description": "The cast also talks about Scanlan\u2019s first kill\u2014the naga\u2014and Ashley jokes that Pike might be so impressed by that feat that it could seal the deal romantically."
+    },
+    {
+      "id": "sent_21",
+      "description": "The conversation turns to betrayals and party conflict, but the group insists there haven\u2019t really been betrayals so much as disagreements, tripping, beatdowns, and the occasional stolen flying carpet."
+    },
+    {
+      "id": "sent_22",
+      "description": "Ashley recalls a private game moment where Vax tried to spy on her character changing clothes, leading to a stealth roll, a successful peek, and then a retaliatory foot stomp when she found out."
+    },
+    {
+      "id": "sent_23",
+      "description": "The whole exchange is treated as a ridiculous little character moment rather than a serious conflict."
+    },
+    {
+      "id": "sent_24",
+      "description": "Orion then explains one of the campaign\u2019s deeper structural ideas: each player wrote backstories for Matt to use in building the world."
+    },
+    {
+      "id": "sent_25",
+      "description": "Tiberius, in particular, was designed around a quest for mysterious artifacts\u2014five of them, each with unknown powers."
+    },
+    {
+      "id": "sent_26",
+      "description": "Orion compares the setup to Mulder from The X-Files: a character chasing truths nobody else believes in."
+    },
+    {
+      "id": "sent_27",
+      "description": "Matt confirms that all the characters\u2019 storylines are woven into the world, though not all will be resolved immediately."
+    },
+    {
+      "id": "sent_28",
+      "description": "Some have already had personal encounters, like Vex and Vax meeting their father again in Emon and discovering he has a new family and a half-sister."
+    },
+    {
+      "id": "sent_29",
+      "description": "The discussion then turns to voices and NPCs."
+    },
+    {
+      "id": "sent_30",
+      "description": "Matt admits that doing monster voices for too long can strain his throat, but he also reveals that many of his NPC voices began as characters he invented back in high school and later reused professionally."
+    },
+    {
+      "id": "sent_31",
+      "description": "Taliesin teases that the group still hasn\u2019t heard his favorite voice from the campaign because they haven\u2019t returned to the city where that character appears."
+    },
+    {
+      "id": "sent_32",
+      "description": "That leads to Gilmore, the flamboyant magical shopkeeper in Emon, whom Liam describes as a wonderful magician with a crush on him."
+    },
+    {
+      "id": "sent_33",
+      "description": "Matt says Gilmore is very Broadway, almost like a John Waters character, and the group delights in imagining him with a pencil-thin mustache."
+    },
+    {
+      "id": "sent_34",
+      "description": "The Q&A continues with questions about the hive mind they\u2019re currently dealing with, and Ashley hints that she may have had a vision or some mushroom-induced insight into what\u2019s behind it."
+    },
+    {
+      "id": "sent_35",
+      "description": "Liam shares a funny anecdote about how game developers and writers sometimes recognize the show and watch it, including one writer who had seen every episode of the stream."
+    },
+    {
+      "id": "sent_36",
+      "description": "The cast is delighted by the idea that their D&D game has become something people in the industry follow."
+    },
+    {
+      "id": "sent_37",
+      "description": "Monster talk follows."
+    },
+    {
+      "id": "sent_38",
+      "description": "Matt refuses to name his favorite monster because he might use it later, but he does say he loves the tarrasque as the ultimate campaign-ending Godzilla-like threat."
+    },
+    {
+      "id": "sent_39",
+      "description": "Liam says he\u2019s always been fascinated by mind flayers, and Matt notes that the party had just stealth-killed one in a single round, black-ops style, during the session."
+    },
+    {
+      "id": "sent_40",
+      "description": "Marisha declares the beholder her favorite monster, describing its floating head, central eye, and eye-stalk rays, and everyone agrees it\u2019s one of the signature creatures of Dungeons & Dragons."
+    },
+    {
+      "id": "sent_41",
+      "description": "Matt also explains that the enlarged dwarves they fought were actually duergar using a racial ability to increase their size and damage output."
+    },
+    {
+      "id": "sent_42",
+      "description": "The cast then veers into travel and personal trivia."
+    },
+    {
+      "id": "sent_43",
+      "description": "Matt talks about visiting Gothenburg, Sweden, and how beautiful it was, with old gothic architecture repurposed into modern spaces like a 7-Eleven."
+    },
+    {
+      "id": "sent_44",
+      "description": "Ashley mentions her father was from Sweden, and the group jokes about pale, blonde ancestry."
+    },
+    {
+      "id": "sent_45",
+      "description": "Another question asks whether they\u2019d choose an extra level or Matt\u2019s hair; the answer is overwhelmingly Matt\u2019s hair, which prompts jokes about unicorn blood and Samson-like power."
+    },
+    {
+      "id": "sent_46",
+      "description": "Matt jokes that if he shaved his head he\u2019d wither into a raisin and become David Tennant."
+    },
+    {
+      "id": "sent_47",
+      "description": "They also revisit some of the campaign\u2019s most dramatic moments."
+    },
+    {
+      "id": "sent_48",
+      "description": "The most outrageous natural 20?"
+    },
+    {
+      "id": "sent_49",
+      "description": "Scanlan as Burt Reynolds."
+    },
+    {
+      "id": "sent_50",
+      "description": "The most nail-biting moment?"
+    },
+    {
+      "id": "sent_51",
+      "description": "Matt says he\u2019d love to keep the campaign going as long as possible, possibly into epic or mythic levels, but acknowledges that life and schedules may eventually force a new campaign."
+    },
+    {
+      "id": "sent_52",
+      "description": "He explains the music used on the stream: Kevin MacLeod\u2019s royalty-free tracks from Incompetech, plus soundscapes from Platemail Games."
+    },
+    {
+      "id": "sent_53",
+      "description": "He also confirms the characters rolled their stats using 4d6 drop lowest, arranged as desired, making for a powerful starting party."
+    },
+    {
+      "id": "sent_54",
+      "description": "The conversation turns to Matt\u2019s own preferences as a player."
+    },
+    {
+      "id": "sent_55",
+      "description": "He says he rarely gets to play, but if he did, he\u2019d want to be a bard who literally conducts battle like a symphony\u2014cymbals, drums, and musical cues tied to every action."
+    },
+    {
+      "id": "sent_56",
+      "description": "When asked about evil characters, he says he\u2019s cautious about them unless they have a strong reason and won\u2019t derail the game."
+    },
+    {
+      "id": "sent_57",
+      "description": "Evil characters are fine in an evil campaign, but not if they\u2019re just there to troll the table."
+    },
+    {
+      "id": "sent_58",
+      "description": "He gives Edwin from Baldur\u2019s Gate as an example of a compelling evil character."
+    },
+    {
+      "id": "sent_59",
+      "description": "He also explains that he keeps detailed notes and audio files for NPC voices so he can remember accents, textures, and weird vocal choices later."
+    },
+    {
+      "id": "sent_60",
+      "description": "Marisha notes how much prep Matt puts into each session\u2014often as much time preparing as they spend playing."
+    },
+    {
+      "id": "sent_61",
+      "description": "Matt agrees, saying that for the older, longer sessions he spent roughly as much time preparing as the group spent at the table."
+    },
+    {
+      "id": "sent_62",
+      "description": "Liam mentions a video recap Matt is working on: a narrated synopsis of the campaign up to the start of the stream, with simple visuals and background slides."
+    },
+    {
+      "id": "sent_63",
+      "description": "The group also reminisces about the flying carpet discovery, which happened during the collapse of Allura\u2019s tower."
+    },
+    {
+      "id": "sent_64",
+      "description": "The tower had been attacked, the party triggered its defense system, and it began compacting into a tiny pearl."
+    },
+    {
+      "id": "sent_65",
+      "description": "Tiberius jumped out and feather-fell away, while others tried to escape the collapsing structure."
+    },
+    {
+      "id": "sent_66",
+      "description": "The carpet was initially treated like a parachute before they realized it was magical."
+    },
+    {
+      "id": "sent_67",
+      "description": "As the session winds down, Matt and the cast answer a few final rapid-fire questions: Grog weighs about 600 pounds, mostly muscle; the group has run charity games and convention games before; and they\u2019d be open to running games for fans if time and venue allowed."
+    },
+    {
+      "id": "sent_68",
+      "description": "They joke about Grog\u2019s \u201c500 pounds and a hundred-pound wang,\u201d and the mood stays playful and affectionate."
+    },
+    {
+      "id": "sent_69",
+      "description": "Liam closes with a reminder of how lucky they all are to have such a good group of friends, and Matt responds with a heartfelt reflection on how fortunate they were to find each other through strange circumstances."
+    },
+    {
+      "id": "sent_70",
+      "description": "He encourages people not to close themselves off to the possibility of finding good people."
+    },
+    {
+      "id": "sent_71",
+      "description": "Finally, Zac steps in to thank viewers and call out fans who sent gifts to improve the studio\u2014microphones, lights, Wii controllers, and other tech supplies."
+    },
+    {
+      "id": "sent_72",
+      "description": "The cast thanks each donor by name, clearly touched by the support."
+    },
+    {
+      "id": "sent_73",
+      "description": "Zac also invites some of them to appear on his show, Honesty Hour, which he describes as a no-holds-barred Monday night program where he answers anything, often including surprisingly personal or emotional questions."
+    },
+    {
+      "id": "sent_74",
+      "description": "The cast jokes about the premise, but Zac emphasizes that many of the questions are thoughtful and even inspirational."
+    },
+    {
+      "id": "sent_75",
+      "description": "He also mentions his Noncompliant tattoo and the upcoming WonderCon appearances."
+    },
+    {
+      "id": "sent_76",
+      "description": "The segment ends with more gratitude, a joke about the robot voice from the charity drive saying \u201cwe less than three,\u201d and a final round of goodbyes as the cast signs off warmly."
+    }
+  ],
+  "causal_links": [
+    {
+      "cause": "sent_5",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_69",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_67",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_68",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_61",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_59",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_61",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_45",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_45",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_47",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_46",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_48",
+      "effect": "sent_50",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_47",
+      "effect": "sent_50",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_54",
+      "effect": "sent_56",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_54",
+      "effect": "sent_58",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_48",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_53",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_54",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_54",
+      "effect": "sent_57",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_53",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_52",
+      "effect": "sent_59",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_57",
+      "effect": "sent_58",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_60",
+      "effect": "sent_61",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_56",
+      "effect": "sent_58",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_63",
+      "effect": "sent_66",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_56",
+      "effect": "sent_57",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_62",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_71",
+      "effect": "sent_76",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_71",
+      "effect": "sent_75",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_69",
+      "effect": "sent_70",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_71",
+      "effect": "sent_73",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_68",
+      "effect": "sent_76",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_64",
+      "effect": "sent_65",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_71",
+      "effect": "sent_72",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_70",
+      "effect": "sent_69",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_67",
+      "effect": "sent_68",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_67",
+      "effect": "sent_69",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_68",
+      "effect": "sent_69",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_72",
+      "effect": "sent_76",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_67",
+      "effect": "sent_71",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_73",
+      "effect": "sent_75",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_75",
+      "effect": "sent_76",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_73",
+      "effect": "sent_74",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_74",
+      "effect": "sent_75",
+      "strength": "direct"
+    }
+  ],
+  "metadata": {
+    "pre_filter_links": 219,
+    "post_filter_links": 102,
+    "filter_model": "gpt-5.4-mini"
+  }
+}

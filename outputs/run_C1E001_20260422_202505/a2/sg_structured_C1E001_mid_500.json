@@ -1,3 +1,3252 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:025bee11a407cf7860b30f6ec52992103ee49e7c9ec4958bf576fa023c9ddbac
-size 119634
+{
+  "events": [
+    {
+      "id": "sent_0",
+      "description": "The party\u2019s night in Kraghammer begins with a split in the group and a pair of very different approaches to diplomacy."
+    },
+    {
+      "id": "sent_1",
+      "description": "Vex, ever the smoother talker, manages to charm one of the city guards into giving her a private tour of the town, while Vax slips away into the shadows to do his own scouting."
+    },
+    {
+      "id": "sent_2",
+      "description": "Meanwhile, Tiberius heads off alone toward House Thunderbrand, the dwarven family estate he\u2019s been trying to reach."
+    },
+    {
+      "id": "sent_3",
+      "description": "What follows is a very dwarven lesson in security."
+    },
+    {
+      "id": "sent_4",
+      "description": "Tiberius spends hours asking for directions through the city, only to be sent the wrong way more than once before finally finding the alabaster Thunderbrand manor."
+    },
+    {
+      "id": "sent_5",
+      "description": "The place is striking: a white-domed structure with elegant spires, set behind an open lawn that looks almost pastoral compared to the cavernous city around it."
+    },
+    {
+      "id": "sent_6",
+      "description": "But the lawn is protected by hidden dwarven runes."
+    },
+    {
+      "id": "sent_7",
+      "description": "Tiberius, failing to notice them, steps onto the ward and is blasted backward by thunderous magical force."
+    },
+    {
+      "id": "sent_8",
+      "description": "He tries to get attention with a Mage Hand knock, then with a Glacial Blast, but both attempts are stopped by the warding magic."
+    },
+    {
+      "id": "sent_9",
+      "description": "Before he can retreat, four Carver guards rush him, accusing him of attacking one of Kraghammer\u2019s great families."
+    },
+    {
+      "id": "sent_10",
+      "description": "Tiberius responds with bluster, then quickly pivots into apology and explanation, claiming he only wanted to ask about artifacts and had been trying to leave when they confronted him."
+    },
+    {
+      "id": "sent_11",
+      "description": "His intimidation and persuasion both land well enough that the guards let him off with a warning, though not before one of them makes it very clear that insulting dwarves in Kraghammer is a bad idea."
+    },
+    {
+      "id": "sent_12",
+      "description": "Tiberius backs down and returns to the tavern."
+    },
+    {
+      "id": "sent_13",
+      "description": "Vax, meanwhile, scouts the manor from a distance and confirms what Tiberius has already learned the hard way: the place is heavily watched."
+    },
+    {
+      "id": "sent_14",
+      "description": "Carvers patrol the streets in pairs, and the building itself is under constant observation because it houses both the Ironkeeper of Kraghammer and one of the city\u2019s powerful families."
+    },
+    {
+      "id": "sent_15",
+      "description": "Deciding not to \u201cpoke the bear,\u201d Vax heads back as well."
+    },
+    {
+      "id": "sent_16",
+      "description": "When the group reconvenes at the tavern, the mood is rowdy and amused."
+    },
+    {
+      "id": "sent_17",
+      "description": "They compare notes, joke about hickies and comment cards, and generally revel in the absurdity of the evening."
+    },
+    {
+      "id": "sent_18",
+      "description": "Then the real chaos begins."
+    },
+    {
+      "id": "sent_19",
+      "description": "Adra appears at their room door, worriedly asking whether the bear downstairs belongs to them."
+    },
+    {
+      "id": "sent_20",
+      "description": "It turns out Trinket has been dragged into the tavern\u2019s fighting ring by a crowd of dwarves eager for entertainment."
+    },
+    {
+      "id": "sent_21",
+      "description": "Vex rushes down to stop it, but the dwarves are already cheering and shoving the bear into the ring."
+    },
+    {
+      "id": "sent_22",
+      "description": "Rather than simply pull Trinket out, Vex leaps in herself and declares she\u2019ll take on the bear."
+    },
+    {
+      "id": "sent_23",
+      "description": "Keyleth responds by casting Fog Cloud over the ring, turning the whole tavern into a smoky, chaotic mess."
+    },
+    {
+      "id": "sent_24",
+      "description": "In the confusion, she first polymorphs Trinket into a tiny mouse and hands him off to Scanlan, then transforms herself into a bear."
+    },
+    {
+      "id": "sent_25",
+      "description": "The result is a bizarre spectacle: a bear where Trinket used to be, another bear in the ring, and a fog-filled tavern full of shouting dwarves."
+    },
+    {
+      "id": "sent_26",
+      "description": "Vax uses the cover to sneak up on Balgus, the drunken dwarf who had been goading the bear fight."
+    },
+    {
+      "id": "sent_27",
+      "description": "He strikes him with the butt of his dagger, aiming for a nonlethal takedown, but Balgus is built like a stone wall and barely reacts."
+    },
+    {
+      "id": "sent_28",
+      "description": "When Vax tries again, Balgus grabs him, but Vax slips free with a near-perfect acrobatic escape."
+    },
+    {
+      "id": "sent_29",
+      "description": "Rather than escalate, the party pivots hard into performance."
+    },
+    {
+      "id": "sent_30",
+      "description": "Vex, now in bear form, starts dancing and doing tricks in the fog while Scanlan plays jaunty music on his shawm and Tiberius adds fireworks with Prestidigitation."
+    },
+    {
+      "id": "sent_31",
+      "description": "The whole tavern shifts from brawl to spectacle."
+    },
+    {
+      "id": "sent_32",
+      "description": "The dwarves roar with laughter, Balgus is delighted, and the crowd\u2019s hostility melts into drunken celebration."
+    },
+    {
+      "id": "sent_33",
+      "description": "Vax seizes the moment and buys Balgus a drink, praising him as an impressive fighter and promising more rounds later."
+    },
+    {
+      "id": "sent_34",
+      "description": "Balgus, now fully won over, accepts the ale as a sign of dwarven hospitality and wanders off to drink at a table."
+    },
+    {
+      "id": "sent_35",
+      "description": "The tavern settles back into a warm, boisterous mood."
+    },
+    {
+      "id": "sent_36",
+      "description": "The party collects tips for the \u201cbear,\u201d and the evening ends with everyone heading upstairs to rest."
+    },
+    {
+      "id": "sent_37",
+      "description": "There\u2019s a brief logistical scramble over Trinket\u2019s size, since the rooms are built for dwarves and not for bears."
+    },
+    {
+      "id": "sent_38",
+      "description": "Adra offers the storage room downstairs as a place for him to stay, and Trinket\u2014after being turned back into a bear\u2014settles in happily enough, immediately rummaging through dried meat and adding it to the bill."
+    },
+    {
+      "id": "sent_39",
+      "description": "The party turns in for the night, and before bed they dutifully hand in their comment cards for Balan, the tavern\u2019s proprietor, treating the whole thing like a bizarre but successful customer service exercise."
+    },
+    {
+      "id": "sent_40",
+      "description": "The session then cuts to a playful \u201ccommercial break\u201d style recap of the characters\u2019 backstories, with each player delivering a dramatic summary of their hero\u2019s life."
+    },
+    {
+      "id": "sent_41",
+      "description": "Grog is introduced as a barbarian with a love of ale and combat, Keyleth as a sheltered but powerful druid on her Aramente, Percy as a noble survivor driven by vengeance, Scanlan as a charming bard with a tragic past and a lot of swagger, Tiberius as a proud dragonborn scholar and seeker of artifacts, Vax as a cunning outsider and blade-wielder, and Vex as the sharp-eyed ranger whose bond with Trinket is both practical and affectionate."
+    },
+    {
+      "id": "sent_42",
+      "description": "After the break, the party wakes in the dim red glow of Kraghammer and begins planning the next day."
+    },
+    {
+      "id": "sent_43",
+      "description": "Tiberius recounts his failed attempt to enter House Thunderbrand, insisting that the hidden warding rune must mean something important."
+    },
+    {
+      "id": "sent_44",
+      "description": "The others agree they\u2019ll return there eventually, though not necessarily immediately."
+    },
+    {
+      "id": "sent_45",
+      "description": "They also joke about the comment cards, with Grog proudly admitting he filled his out with only a few letters and an ink-covered hand."
+    },
+    {
+      "id": "sent_46",
+      "description": "The group decides to head toward the Greyspine Manor with their gift: a cask of fancy ale or wine intended as an offering."
+    },
+    {
+      "id": "sent_47",
+      "description": "On the way, Tiberius polymorphs himself into a dwarf, prompting a round of teasing and a callback to an earlier troll incident involving a female troll disguise and a severed troll appendage."
+    },
+    {
+      "id": "sent_48",
+      "description": "The explanation is as ridiculous as it sounds, and the table revels in the memory."
+    },
+    {
+      "id": "sent_49",
+      "description": "At the residential district, the same Carver guards from the previous night stop them."
+    },
+    {
+      "id": "sent_50",
+      "description": "Thompson is absent, apparently given the day off, and the remaining guards question the party\u2019s business."
+    },
+    {
+      "id": "sent_51",
+      "description": "Tiberius, in his dwarf form, introduces himself as \u201cTiberius Kraghammer,\u201d then hastily corrects himself to \u201cStronghammer\u201d when challenged."
+    },
+    {
+      "id": "sent_52",
+      "description": "He claims to have been drinking since waking, which somehow helps his case."
+    },
+    {
+      "id": "sent_53",
+      "description": "Vex explains that they\u2019ve brought a gift for the Greyspines and want to present it properly."
+    },
+    {
+      "id": "sent_54",
+      "description": "The guards are intrigued by the cask and ask for a taste, but Vex cleverly points out that opening it would ruin the barrel."
+    },
+    {
+      "id": "sent_55",
+      "description": "She offers to save them some later if they can wait, and with a strong persuasion roll, the guards agree."
+    },
+    {
+      "id": "sent_56",
+      "description": "They warn the party that if they don\u2019t come back with the promised drink, they\u2019ll report them to their supervisor."
+    },
+    {
+      "id": "sent_57",
+      "description": "The scene ends with the party having successfully talked their way past another checkpoint, carrying their gift deeper into the city and one step closer to the Greyspines."
+    }
+  ],
+  "causal_links": [
+    {
+      "cause": "sent_2",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_0",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_50",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_52",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_53",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_56",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_57",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_50",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_52",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_53",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_56",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_57",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_50",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_52",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_53",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_56",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_57",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_53",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_56",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_57",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_46",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_46",
+      "effect": "sent_50",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_46",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_46",
+      "effect": "sent_52",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_46",
+      "effect": "sent_53",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_46",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_46",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_46",
+      "effect": "sent_56",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_46",
+      "effect": "sent_57",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_47",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_50",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_52",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_53",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_56",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_57",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_45",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_45",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_47",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_47",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_47",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_47",
+      "effect": "sent_52",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_52",
+      "effect": "sent_53",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_52",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_52",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_52",
+      "effect": "sent_56",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_52",
+      "effect": "sent_57",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_48",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_48",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_48",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_54",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_54",
+      "effect": "sent_56",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_54",
+      "effect": "sent_57",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_51",
+      "effect": "sent_52",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_51",
+      "effect": "sent_53",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_51",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_51",
+      "effect": "sent_56",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_51",
+      "effect": "sent_57",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_52",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_53",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_56",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_57",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_53",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_53",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_53",
+      "effect": "sent_56",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_53",
+      "effect": "sent_57",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_56",
+      "effect": "sent_57",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_49",
+      "effect": "sent_50",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_49",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_49",
+      "effect": "sent_52",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_49",
+      "effect": "sent_53",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_49",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_49",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_49",
+      "effect": "sent_56",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_49",
+      "effect": "sent_57",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_57",
+      "effect": "sent_49",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_57",
+      "effect": "sent_50",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_57",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_57",
+      "effect": "sent_52",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_57",
+      "effect": "sent_53",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_57",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_57",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_57",
+      "effect": "sent_56",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_55",
+      "effect": "sent_56",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_55",
+      "effect": "sent_57",
+      "strength": "direct"
+    }
+  ],
+  "reasons": {
+    "sent_2|sent_3": "Tiberius heading alone to House Thunderbrand sets up the ensuing security-focused encounter.",
+    "sent_2|sent_4": "Going to the estate leads directly to his long search through the city for the manor.",
+    "sent_2|sent_5": "Finding the manor after heading there results in the description of the Thunderbrand estate.",
+    "sent_2|sent_6": "Approaching the manor leads to the reveal that its lawn is warded.",
+    "sent_2|sent_7": "His attempt to reach House Thunderbrand causes him to step on the ward and be blasted back.",
+    "sent_2|sent_8": "After being repelled at the manor, he tries other methods to get attention.",
+    "sent_2|sent_9": "His failed attempts at the warded manor prompt the guards to rush out and confront him.",
+    "sent_2|sent_10": "Being confronted by the guards causes Tiberius to explain and apologize.",
+    "sent_2|sent_11": "His apology and persuasion lead the guards to let him off with a warning.",
+    "sent_2|sent_12": "Once released by the guards, Tiberius returns to the tavern.",
+    "sent_2|sent_13": "Tiberius's visit to the manor gives Vax a basis to scout it and confirm the heavy security.",
+    "sent_2|sent_14": "The attempt to reach House Thunderbrand is what reveals the manor is heavily watched.",
+    "sent_1|sent_0": "Vex and Vax splitting off in different ways is part of the group split and contrasting diplomacy described there.",
+    "sent_1|sent_13": "Vax\u2019s scouting of the manor is a direct continuation of him slipping away into the shadows to scout.",
+    "sent_1|sent_16": "After Vex\u2019s tour and Vax\u2019s scouting, the group later reconvenes at the tavern.",
+    "sent_1|sent_17": "Their separate excursions lead them to compare notes and joke once they regroup.",
+    "sent_1|sent_18": "The split scouting/diplomacy sequence is followed by the next major event, introduced as the start of the chaos.",
+    "sent_0|sent_1": "The split in the group leads directly to Vex and Vax taking separate diplomatic/scouting approaches.",
+    "sent_0|sent_2": "The group split also leads Tiberius to head off alone toward House Thunderbrand.",
+    "sent_0|sent_3": "The different approaches to diplomacy set up the ensuing security-focused encounter at Thunderbrand.",
+    "sent_4|sent_7": "Finding the manor leads directly to Tiberius stepping onto the hidden ward and being blasted back.",
+    "sent_4|sent_8": "After reaching the manor, he attempts to get attention with spells, but the warding magic stops them.",
+    "sent_4|sent_9": "His failed approach and magical attempts trigger the guards to rush out and accuse him.",
+    "sent_4|sent_10": "Being confronted by the guards causes Tiberius to switch to apology and explanation.",
+    "sent_4|sent_11": "His apology and persuasion lead the guards to let him off with a warning.",
+    "sent_4|sent_12": "Once the guards release him, Tiberius backs down and returns to the tavern.",
+    "sent_4|sent_13": "Tiberius\u2019s difficult approach to the manor motivates Vax to scout it from a distance and verify the security.",
+    "sent_4|sent_14": "Vax\u2019s scouting confirms the manor is heavily watched, including patrols and constant observation.",
+    "sent_3|sent_4": "The lesson in security is illustrated by Tiberius being sent the wrong way repeatedly before finding the manor.",
+    "sent_3|sent_6": "The manor\u2019s appearance leads into the reveal that its lawn is protected by hidden runes, showing the security measures.",
+    "sent_3|sent_7": "The hidden runes cause Tiberius to be blasted backward when he steps onto the ward.",
+    "sent_3|sent_8": "Because the ward blocks his first contact attempts, he tries Mage Hand and Glacial Blast, both stopped by the magic.",
+    "sent_3|sent_9": "The ward\u2019s blast and blocked attempts trigger the guards to rush out and accuse him of attacking the family estate.",
+    "sent_3|sent_10": "Being confronted by the guards causes Tiberius to switch from bluster to apology and explanation.",
+    "sent_3|sent_11": "His apology and persuasion lead the guards to let him off with a warning.",
+    "sent_3|sent_12": "After being warned and released, Tiberius backs down and returns to the tavern.",
+    "sent_3|sent_13": "Tiberius\u2019s failed approach and the manor\u2019s defenses prompt Vax to scout it from a distance and verify the heavy watch.",
+    "sent_3|sent_14": "Vax\u2019s scouting confirms the security setup: Carver patrols and constant observation of the building.",
+    "sent_3|sent_15": "Seeing the heavy security leads Vax to decide not to push further and head back.",
+    "sent_3|sent_43": "Tiberius\u2019s failed attempt at House Thunderbrand motivates him to recount it later and emphasize the warding rune.",
+    "sent_3|sent_44": "His report of the failed attempt leads the others to agree they\u2019ll return eventually.",
+    "sent_3|sent_49": "The earlier lesson about security is echoed when the same Carver guards stop the party at the residential district checkpoint.",
+    "sent_3|sent_50": "The checkpoint encounter naturally leads to the guards questioning the party\u2019s business.",
+    "sent_3|sent_51": "Being challenged by the guards causes Tiberius to introduce himself in dwarf form and then correct himself.",
+    "sent_3|sent_52": "The guard scrutiny prompts Tiberius to claim he has been drinking since waking as part of his cover.",
+    "sent_3|sent_53": "The guards\u2019 questioning leads Vex to explain the gift for the Greyspines.",
+    "sent_3|sent_54": "Their interest in the cask causes the guards to ask for a taste, which Vex counters.",
+    "sent_3|sent_55": "Vex\u2019s offer and persuasion directly lead the guards to agree to let them pass.",
+    "sent_3|sent_56": "The guards\u2019 agreement is followed by their warning about reporting the party if the promised drink does not come through.",
+    "sent_3|sent_57": "Successfully talking past the checkpoint results in the party carrying the gift deeper into the city toward the Greyspines.",
+    "sent_7|sent_8": "After being blasted by the ward, Tiberius tries other ways to get attention, leading directly to these failed attempts.",
+    "sent_7|sent_9": "The ward blast and attempted magical knocks draw the guards\u2019 attention, causing them to rush him and accuse him of attacking the manor.",
+    "sent_7|sent_10": "Being confronted by the guards prompts Tiberius to explain himself and backpedal.",
+    "sent_7|sent_11": "His apology and persuasion in response to the guards\u2019 confrontation leads them to let him off with a warning.",
+    "sent_7|sent_12": "Once the guards release him, Tiberius backs down and returns to the tavern.",
+    "sent_7|sent_13": "Tiberius\u2019s failed approach and the warding incident motivate Vax to scout the manor and verify the security.",
+    "sent_7|sent_14": "Vax\u2019s scouting confirms the manor is heavily watched, which is the information described here.",
+    "sent_7|sent_15": "After confirming the heavy security, Vax decides not to push further and heads back.",
+    "sent_7|sent_43": "Tiberius\u2019s failed attempt at the manor is later recounted as the reason he believes the warding rune matters.",
+    "sent_7|sent_44": "His report of the failed attempt leads the others to agree they\u2019ll return there eventually.",
+    "sent_8|sent_9": "Because the warding magic blasts Tiberius back, it alerts the guards and leads them to rush in and accuse him.",
+    "sent_8|sent_10": "The guards confronting him after the warding blast prompts Tiberius to explain and apologize.",
+    "sent_8|sent_11": "His apology and persuasion in response to the ward lead the guards to let him off with a warning.",
+    "sent_8|sent_12": "Once the guards release him, Tiberius backs down and returns to the tavern.",
+    "sent_8|sent_13": "His failed attempt at the manor motivates Vax to scout it and verify the security.",
+    "sent_8|sent_14": "Vax\u2019s scouting confirms the manor is heavily watched, including patrols and constant observation.",
+    "sent_8|sent_15": "After confirming the heavy security, Vax decides not to push further and heads back.",
+    "sent_8|sent_43": "Tiberius\u2019s failed attempt at House Thunderbrand is later recounted as the reason he believes the warding rune matters.",
+    "sent_8|sent_44": "His report of the failed attempt leads the others to agree they will return there eventually.",
+    "sent_9|sent_10": "Being confronted by the guards prompts Tiberius to explain himself and shift from bluster to apology.",
+    "sent_9|sent_11": "His response to the accusation persuades the guards to let him go with only a warning.",
+    "sent_9|sent_12": "Once the guards release him, Tiberius backs down and returns to the tavern.",
+    "sent_9|sent_13": "The guard confrontation leads Vax to scout the manor and verify the security Tiberius encountered.",
+    "sent_9|sent_14": "Vax\u2019s scouting reveals the manor is heavily watched, explaining the guard response.",
+    "sent_5|sent_6": "The striking manor and open lawn directly set up the reveal that the lawn is warded.",
+    "sent_5|sent_7": "Because the lawn is protected by hidden runes, Tiberius steps onto the ward and is blasted back.",
+    "sent_5|sent_8": "The warding magic causes his knock and blast attempts to be stopped.",
+    "sent_5|sent_9": "His triggering of the ward leads the guards to rush out and accuse him.",
+    "sent_5|sent_10": "Being confronted by the guards prompts Tiberius to explain and apologize.",
+    "sent_5|sent_11": "His apology and persuasion lead the guards to let him off with a warning.",
+    "sent_5|sent_12": "After being warned off, Tiberius backs down and returns to the tavern.",
+    "sent_5|sent_13": "The manor\u2019s appearance and setup motivate Vax to scout it from a distance and verify its security.",
+    "sent_5|sent_14": "Vax\u2019s scouting reveals the manor is heavily watched, including patrols and constant observation.",
+    "sent_6|sent_7": "The hidden runes on the lawn directly cause Tiberius to be blasted back when he steps onto the ward.",
+    "sent_6|sent_8": "Because the lawn is warded by runes, his later attempts to knock or blast the manor are blocked by that warding magic.",
+    "sent_6|sent_9": "The ward\u2019s magical reaction and his failed attempts to interact with the manor prompt the guards to rush out and accuse him of attacking the family.",
+    "sent_6|sent_13": "The hidden runes and warding security are part of what Vax later confirms from a distance.",
+    "sent_6|sent_14": "The rune-protected lawn is evidence that the manor is heavily secured and watched.",
+    "sent_12|sent_13": "Tiberius backing down and returning to the tavern sets up Vax later scouting the manor from a distance.",
+    "sent_12|sent_16": "His return to the tavern contributes to the group reconvening there.",
+    "sent_12|sent_17": "Once Tiberius is back, the party compares notes and jokes about the evening.",
+    "sent_10|sent_11": "Tiberius\u2019s apology and explanation persuade the guards to let him go with only a warning.",
+    "sent_10|sent_12": "Once the guards release him, Tiberius backs down and returns to the tavern.",
+    "sent_10|sent_13": "His encounter at the manor motivates Vax to scout it from a distance and verify the security.",
+    "sent_10|sent_14": "Vax\u2019s scouting confirms the manor is heavily watched, with patrols and constant observation.",
+    "sent_10|sent_15": "After seeing the heavy security, Vax decides not to push further and heads back.",
+    "sent_10|sent_16": "Tiberius\u2019s return to the tavern allows the group to reconvene there.",
+    "sent_10|sent_17": "The group reconvening leads them to compare notes and joke about the evening.",
+    "sent_10|sent_43": "Tiberius\u2019s failed attempt and explanation are what he later recounts to the group.",
+    "sent_10|sent_44": "His report of the failed entry leads the others to agree they\u2019ll return later.",
+    "sent_13|sent_14": "Vax\u2019s scouting confirms the manor is heavily watched, which is explained by the patrols and constant observation described here.",
+    "sent_13|sent_15": "After confirming the manor is heavily watched, Vax decides not to press further and heads back.",
+    "sent_11|sent_12": "After the guards warn him, Tiberius backs down and returns to the tavern.",
+    "sent_11|sent_13": "His encounter at the manor prompts Vax to scout it from a distance and verify the security.",
+    "sent_11|sent_14": "The warning from the guards reflects the heavy watch and security around the manor.",
+    "sent_15|sent_16": "Vax returning to the tavern helps bring the split-up group back together, leading to the reconvening there.",
+    "sent_15|sent_17": "Once Vax is back, the party can compare notes and joke about the evening.",
+    "sent_15|sent_18": "Vax\u2019s return contributes to the group being together when the next chaotic event begins.",
+    "sent_15|sent_19": "After Vax heads back, the party is at the tavern when Adra comes to their door about the bear.",
+    "sent_15|sent_20": "Vax returning to the tavern places him there for the discovery that Trinket has been dragged into the fighting ring.",
+    "sent_15|sent_21": "Because Vax is back at the tavern, he is present when Vex rushes down to stop the bear fight.",
+    "sent_15|sent_26": "Vax being back in the smoky tavern lets him use the cover to sneak up on Balgus.",
+    "sent_15|sent_27": "His decision to engage Balgus directly leads to the attempted nonlethal strike.",
+    "sent_15|sent_28": "The failed first strike causes Vax to try again, resulting in Balgus grabbing him and Vax escaping.",
+    "sent_15|sent_29": "After Vax\u2019s failed takedown attempt, the party chooses not to escalate and instead pivots to performance.",
+    "sent_15|sent_30": "Vax\u2019s presence in the tavern fight sequence is part of the situation that allows the party\u2019s performance to unfold around him.",
+    "sent_15|sent_31": "The performance pivot, which Vax is part of, turns the brawl into a spectacle.",
+    "sent_15|sent_32": "Vax\u2019s actions help win over Balgus and the crowd, contributing to the shift into celebration.",
+    "sent_15|sent_33": "Once Balgus is won over, Vax seizes the moment to buy him a drink and smooth things over.",
+    "sent_15|sent_34": "Vax\u2019s conciliatory drink offer directly leads to Balgus accepting the ale and wandering off.",
+    "sent_15|sent_35": "With Balgus pacified, the tavern settles into a warm, boisterous mood.",
+    "sent_15|sent_36": "The calmer tavern atmosphere after Vax\u2019s intervention allows the party to collect tips and head upstairs to rest.",
+    "sent_15|sent_37": "Heading upstairs to rest leads to the logistical issue of Trinket\u2019s size in the dwarf-built rooms.",
+    "sent_15|sent_38": "The room-size problem prompts Adra to offer the storage room and Trinket to settle there.",
+    "sent_15|sent_39": "Once the night is settled, the party turns in and hands in their comment cards.",
+    "sent_14|sent_3": "The manor being heavily watched explains the ensuing security-focused encounter at House Thunderbrand.",
+    "sent_14|sent_9": "Because the manor is under constant observation, Tiberius\u2019s actions are noticed and the Carver guards rush in to confront him.",
+    "sent_14|sent_13": "The patrols and surveillance are the direct evidence Vax later confirms from his scouting.",
+    "sent_14|sent_15": "Seeing the heavy patrols and observation leads Vax to decide not to press the issue and head back.",
+    "sent_18|sent_19": "The chaos at the tavern leads directly to Adra checking on the bear downstairs.",
+    "sent_18|sent_20": "The chaos begins with Trinket being dragged into the fighting ring by the dwarves.",
+    "sent_18|sent_21": "Once the bear fight starts, Vex rushes down to stop it.",
+    "sent_18|sent_22": "Vex\u2019s attempt to stop the fight leads her to jump into the ring and challenge the bear herself.",
+    "sent_18|sent_23": "Vex entering the fight prompts Keyleth to cast Fog Cloud over the ring.",
+    "sent_18|sent_24": "The foggy chaos created by the spell enables Keyleth to polymorph Trinket and herself.",
+    "sent_18|sent_25": "The combined fog and transformations produce the bizarre spectacle described here.",
+    "sent_18|sent_26": "The confusion and cover from the fog let Vax sneak up on Balgus.",
+    "sent_18|sent_29": "After the failed takedown attempts, the party decides to pivot into performance instead of escalating.",
+    "sent_18|sent_30": "That performance pivot leads to Vex dancing, Scanlan playing music, and Tiberius adding fireworks.",
+    "sent_18|sent_31": "The performance turns the tavern from a brawl into a spectacle.",
+    "sent_18|sent_32": "The spectacle causes the dwarves to laugh and the crowd\u2019s hostility to fade.",
+    "sent_18|sent_33": "With the crowd softened, Vax seizes the moment to buy Balgus a drink and praise him.",
+    "sent_18|sent_34": "Vax\u2019s praise and the offered ale win Balgus over.",
+    "sent_18|sent_35": "Balgus being won over helps the tavern settle into a warm, boisterous mood.",
+    "sent_18|sent_36": "Once the mood settles, the party collects tips and heads upstairs to rest.",
+    "sent_18|sent_37": "Heading upstairs with Trinket leads to the logistical scramble over his size.",
+    "sent_18|sent_38": "The size issue leads Adra to offer the storage room and Trinket to settle there.",
+    "sent_18|sent_39": "After settling Trinket, the party turns in for the night and hands in their comment cards.",
+    "sent_18|sent_40": "The night ending and the party resting leads into the session\u2019s recap break.",
+    "sent_18|sent_42": "The recap break is followed by the party waking up and planning the next day.",
+    "sent_18|sent_45": "The comment cards from the previous night prompt the next-day jokes about them.",
+    "sent_18|sent_46": "After planning, the group decides to head toward Greyspine Manor with their gift.",
+    "sent_18|sent_47": "Traveling toward Greyspine Manor leads Tiberius to polymorph himself into a dwarf.",
+    "sent_18|sent_49": "Approaching the residential district on the way to Greyspine Manor leads to the guards stopping them.",
+    "sent_18|sent_50": "The guards stopping them leads to the remaining guards questioning the party\u2019s business.",
+    "sent_18|sent_51": "Being challenged by the guards leads Tiberius to introduce himself and then correct his name.",
+    "sent_18|sent_52": "The guard questioning prompts Tiberius to claim he has been drinking since waking.",
+    "sent_18|sent_53": "The checkpoint questioning leads Vex to explain they are carrying a gift for the Greyspines.",
+    "sent_18|sent_54": "Vex\u2019s explanation and the cask prompt the guards to ask for a taste.",
+    "sent_18|sent_55": "The guards\u2019 interest in the cask leads Vex to offer them some later and persuade them to wait.",
+    "sent_18|sent_56": "Their agreement to let the party pass comes with a warning to report them if the promised drink never arrives.",
+    "sent_18|sent_57": "Successfully talking past the guards results in the party moving deeper into the city toward the Greyspines.",
+    "sent_17|sent_40": "Their joking and winding down at the tavern leads into the session\u2019s playful recap break.",
+    "sent_17|sent_45": "The comment-card banter in the tavern directly leads to later jokes about those cards.",
+    "sent_16|sent_17": "After reconvening at the tavern, the group compares notes and jokes, which directly follows from being back together.",
+    "sent_16|sent_18": "Their amused reunion sets up the transition into the next chaotic event.",
+    "sent_16|sent_19": "Being back at the tavern leads to Adra approaching their room about the bear downstairs.",
+    "sent_16|sent_20": "The group being together at the tavern allows the discovery that Trinket has been dragged into the fighting ring.",
+    "sent_16|sent_21": "Once they learn about Trinket, Vex rushes down to intervene.",
+    "sent_16|sent_22": "Vex rushing down leads directly to her choosing to enter the ring herself.",
+    "sent_16|sent_23": "Vex entering the ring prompts Keyleth to cast Fog Cloud over it.",
+    "sent_16|sent_24": "The fog-filled chaos created by Keyleth enables her polymorph actions.",
+    "sent_16|sent_25": "The transformations in the fog produce the bizarre bear-filled spectacle.",
+    "sent_16|sent_26": "The fog and confusion created in the tavern give Vax cover to sneak up on Balgus.",
+    "sent_16|sent_27": "Vax\u2019s sneak attack is the immediate result of using that cover.",
+    "sent_16|sent_28": "Balgus grabbing Vax leads to Vax escaping free.",
+    "sent_16|sent_29": "After the failed takedown, the party decides not to escalate and instead pivot to performance.",
+    "sent_16|sent_30": "That pivot leads to Vex dancing, Scanlan playing music, and Tiberius adding fireworks.",
+    "sent_16|sent_31": "The performance turns the tavern from a brawl into a spectacle.",
+    "sent_16|sent_32": "Once it becomes a spectacle, the dwarves laugh and the hostility melts away.",
+    "sent_16|sent_33": "The crowd\u2019s softened mood lets Vax approach Balgus with a drink and praise.",
+    "sent_16|sent_34": "Vax\u2019s gesture wins Balgus over, leading him to accept the ale and wander off.",
+    "sent_16|sent_35": "Balgus leaving and the crowd calming down restores the tavern to a warm mood.",
+    "sent_16|sent_36": "With the tavern settled, the party collects tips and heads upstairs to rest.",
+    "sent_16|sent_37": "Heading upstairs to rest leads to the logistical issue of Trinket\u2019s size in the dwarf-built rooms.",
+    "sent_16|sent_38": "The size issue prompts Adra to offer the storage room and Trinket to settle there.",
+    "sent_16|sent_39": "Once everyone is turning in for the night, they hand in their comment cards before bed.",
+    "sent_16|sent_40": "The night ending and the party turning in leads into the session\u2019s recap break.",
+    "sent_16|sent_41": "The commercial-break recap follows directly from the session cutting to backstories.",
+    "sent_16|sent_42": "After the recap break, the party wakes and begins planning the next day.",
+    "sent_16|sent_45": "Waking and planning the next day leads to joking about the comment cards.",
+    "sent_16|sent_46": "Their planning results in deciding to head toward Greyspine Manor with the gift.",
+    "sent_16|sent_47": "The decision to travel to Greyspine Manor leads to Tiberius polymorphing himself on the way.",
+    "sent_16|sent_49": "Heading toward Greyspine Manor brings them to the residential district where the guards stop them.",
+    "sent_16|sent_50": "Being stopped by the guards leads to the questioning of their business.",
+    "sent_16|sent_51": "The guards\u2019 challenge prompts Tiberius to introduce himself in dwarf form.",
+    "sent_16|sent_52": "After being challenged, Tiberius claims he has been drinking since waking to help his case.",
+    "sent_16|sent_53": "The guards\u2019 questioning leads Vex to explain the gift for the Greyspines.",
+    "sent_16|sent_54": "Vex\u2019s explanation and the guards\u2019 interest in the cask lead to the exchange about tasting it.",
+    "sent_16|sent_55": "Vex\u2019s offer to save them some later, plus her persuasion, gets the guards to agree.",
+    "sent_16|sent_56": "The guards agreeing to wait naturally comes with their warning about reporting them if the drink never comes back.",
+    "sent_16|sent_57": "Successfully persuading the guards lets the party pass the checkpoint and continue toward the Greyspines.",
+    "sent_20|sent_21": "Trinket being dragged into the fighting ring directly prompts Vex to rush down and intervene.",
+    "sent_20|sent_22": "The dwarves shoving Trinket into the ring leads Vex to jump in and challenge the bear herself.",
+    "sent_20|sent_23": "Vex entering the fight causes Keyleth to cast Fog Cloud to control the chaos.",
+    "sent_20|sent_24": "The foggy confusion created by the ring fight enables Keyleth to polymorph Trinket and herself.",
+    "sent_20|sent_25": "The bear being dragged into the ring sets up the bizarre two-bear spectacle described here.",
+    "sent_20|sent_26": "The smoky chaos of the bear fight gives Vax cover to sneak up on Balgus.",
+    "sent_20|sent_29": "The escalating bear-ring chaos leads the party to switch tactics from fighting to performance.",
+    "sent_20|sent_30": "The tavern fight around Trinket creates the situation where Vex, Scanlan, and Tiberius perform for the crowd.",
+    "sent_20|sent_31": "The performance in the ring turns the brawl into a spectacle.",
+    "sent_20|sent_32": "The spectacle caused by the bear fight and performance makes the dwarves laugh and lose hostility.",
+    "sent_20|sent_33": "Once the crowd is amused by the bear spectacle, Vax can approach Balgus and buy him a drink.",
+    "sent_20|sent_34": "Vax\u2019s drink and praise win Balgus over, leading him to accept the ale and wander off.",
+    "sent_20|sent_35": "Balgus being won over and the crowd calming down restores the tavern to a warm mood.",
+    "sent_20|sent_36": "The successful resolution of the bear incident allows the party to collect tips and head upstairs to rest.",
+    "sent_20|sent_37": "Because Trinket is in bear form after the ring incident, the party has to scramble for a place big enough for him.",
+    "sent_20|sent_38": "The need to house Trinket after the bear fight leads Adra to offer the storage room and Trinket to settle there.",
+    "sent_20|sent_39": "The evening\u2019s successful but chaotic end, including the bear incident, leads the party to turn in and submit comment cards.",
+    "sent_20|sent_45": "The comment-card joke comes directly from the party\u2019s earlier handling of the tavern chaos and its aftermath.",
+    "sent_22|sent_23": "Vex jumping into the ring prompts Keyleth to cast Fog Cloud over the fight.",
+    "sent_22|sent_24": "The foggy chaos created around the ring leads Keyleth to polymorph Trinket and herself.",
+    "sent_22|sent_25": "Vex entering the fight and the ensuing spellcasting produce the bizarre bear-filled spectacle.",
+    "sent_22|sent_26": "The fog and confusion from Vex's move give Vax cover to sneak up on Balgus.",
+    "sent_22|sent_29": "Vex's decision to fight the bear helps push the party toward turning the situation into performance instead of a brawl.",
+    "sent_22|sent_30": "Once Vex is in bear form and has committed to the spectacle, the others join in with dancing, music, and fireworks.",
+    "sent_22|sent_31": "Vex's performance in the ring helps transform the tavern from a brawl into a spectacle.",
+    "sent_22|sent_32": "Vex's bear performance contributes to the crowd's laughter and the hostility melting away.",
+    "sent_22|sent_33": "The crowd's shift into amusement creates the opening for Vax to buy Balgus a drink and smooth things over.",
+    "sent_22|sent_34": "Vax's conciliatory drink offer, enabled by the calmer mood after Vex's performance, wins Balgus over.",
+    "sent_22|sent_35": "Vex's successful performance and the crowd's positive reaction settle the tavern into a warm mood.",
+    "sent_22|sent_36": "The successful resolution of the bear fight, sparked by Vex's intervention, lets the party collect tips and head upstairs.",
+    "sent_22|sent_37": "Vex's involvement in the bear fight leaves Trinket in bear form, creating the size problem for the rooms.",
+    "sent_22|sent_38": "Because Vex drew Trinket into the fight, the party has to arrange a place for him to stay afterward.",
+    "sent_22|sent_39": "The night's successful but chaotic resolution, including Vex's bear stunt, leads the party to turn in and submit comment cards.",
+    "sent_24|sent_25": "Vex and Keyleth\u2019s transformations in the confusion directly create the bizarre bear-filled, foggy spectacle described here.",
+    "sent_24|sent_26": "The fog and chaos from the transformations give Vax the cover he uses to sneak up on Balgus.",
+    "sent_24|sent_29": "After the bear transformations and failed scuffle, the party chooses to shift from fighting to performance.",
+    "sent_24|sent_30": "Vex being in bear form is a direct result of the source action, enabling her to dance and perform in the ring.",
+    "sent_24|sent_31": "The transformations and ensuing performance turn the tavern from a brawl into a spectacle.",
+    "sent_24|sent_32": "The bear spectacle created by the transformations causes the dwarves to laugh and the crowd to soften.",
+    "sent_24|sent_35": "The crowd\u2019s shift into celebration and Balgus being won over leads the tavern back into a warm, boisterous mood.",
+    "sent_24|sent_36": "Once the performance succeeds and the mood settles, the party collects tips and heads upstairs to rest.",
+    "sent_24|sent_37": "Turning Trinket into a bear and then back again creates the size/logistics issue with the dwarf-built rooms.",
+    "sent_24|sent_38": "The need to accommodate Trinket after the bear transformation leads Adra to offer the storage room and Trinket to settle there.",
+    "sent_24|sent_39": "The evening\u2019s successful, chaotic resolution leads the party to turn in for the night and hand in comment cards.",
+    "sent_19|sent_20": "Adra asks about the bear because Trinket has been dragged into the tavern\u2019s fighting ring.",
+    "sent_19|sent_21": "Her warning about the bear downstairs prompts Vex to rush down and intervene.",
+    "sent_19|sent_22": "Vex rushing down to stop the bear fight leads her to jump into the ring herself.",
+    "sent_19|sent_23": "Vex entering the fight causes Keyleth to respond by casting Fog Cloud over the ring.",
+    "sent_19|sent_24": "The foggy chaos created by the fight and spell gives Keyleth cover to polymorph Trinket and herself.",
+    "sent_19|sent_25": "The transformations and fog directly produce the bizarre bear-filled spectacle.",
+    "sent_19|sent_26": "The fog and confusion from the bear fight give Vax cover to sneak up on Balgus.",
+    "sent_19|sent_29": "The escalating bear-ring chaos leads the party to pivot from fighting to performance.",
+    "sent_19|sent_30": "Once they decide to perform instead of brawl, Vex dances, Scanlan plays, and Tiberius adds fireworks.",
+    "sent_19|sent_31": "Their performance turns the tavern from a brawl into a spectacle.",
+    "sent_19|sent_32": "The spectacle causes the dwarves to laugh and the crowd\u2019s hostility to melt away.",
+    "sent_19|sent_33": "With the crowd softened by the performance, Vax can approach Balgus and buy him a drink.",
+    "sent_19|sent_34": "Vax\u2019s drink and praise win Balgus over, leading him to accept the ale and wander off.",
+    "sent_19|sent_35": "Balgus being won over and the crowd calming down lets the tavern settle into a warm mood.",
+    "sent_19|sent_36": "The settled, friendly atmosphere leads the party to collect tips and head upstairs to rest.",
+    "sent_19|sent_37": "Trinket being in bear form and heading upstairs creates the logistical problem with the dwarf-sized rooms.",
+    "sent_19|sent_38": "The room-size issue leads Adra to offer the storage room for Trinket to stay in.",
+    "sent_19|sent_39": "After settling Trinket and the room situation, the party turns in and hands in their comment cards before bed.",
+    "sent_19|sent_40": "The night ending and the party turning in sets up the session\u2019s commercial-break recap.",
+    "sent_19|sent_42": "The recap break is followed by the party waking up and planning the next day.",
+    "sent_19|sent_43": "Tiberius\u2019s failed attempt at House Thunderbrand is what he recounts the next morning.",
+    "sent_19|sent_44": "His report of the failed entry leads the others to agree they\u2019ll return eventually.",
+    "sent_19|sent_45": "The comment cards from the previous night become the subject of the group\u2019s jokes the next morning.",
+    "sent_19|sent_46": "After discussing their next steps, the party decides to head toward Greyspine Manor with their gift.",
+    "sent_19|sent_47": "The journey toward Greyspine Manor leads to Tiberius polymorphing himself into a dwarf on the way.",
+    "sent_19|sent_49": "Heading toward Greyspine Manor brings the party to the residential district where the guards stop them.",
+    "sent_19|sent_53": "Being questioned at the checkpoint prompts Vex to explain that they have brought a gift for the Greyspines.",
+    "sent_19|sent_54": "Vex\u2019s explanation about the gift leads the guards to ask for a taste of the cask.",
+    "sent_19|sent_55": "The guards\u2019 interest in the cask leads Vex to offer them some later and persuade them to wait.",
+    "sent_19|sent_56": "Their agreement to wait is followed by the warning that they\u2019ll report the party if the promised drink never comes.",
+    "sent_19|sent_57": "Successfully persuading the guards lets the party continue deeper into the city toward the Greyspines.",
+    "sent_23|sent_24": "The fog cloud creates the confusion that lets Keyleth polymorph Trinket and herself.",
+    "sent_23|sent_25": "Casting Fog Cloud directly produces the smoky, chaotic tavern described here.",
+    "sent_23|sent_26": "The foggy confusion gives Vax cover to sneak up on Balgus.",
+    "sent_23|sent_29": "The chaos of the fog and ring fight prompts the party to shift away from brawling and into performance.",
+    "sent_23|sent_30": "The fog-filled chaos enables Vex, Scanlan, and Tiberius to perform theatrically in the ring.",
+    "sent_23|sent_31": "The performance in the fog turns the tavern from a brawl into a spectacle.",
+    "sent_23|sent_32": "The spectacle created by the fog and performances causes the dwarves to laugh and the hostility to fade.",
+    "sent_23|sent_35": "Once the crowd\u2019s hostility melts away, the tavern settles into a warm, boisterous mood.",
+    "sent_23|sent_36": "The calmer tavern atmosphere leads to the party collecting tips and heading upstairs to rest.",
+    "sent_23|sent_37": "The aftermath of the bear-in-the-ring chaos creates the logistical issue of where Trinket can sleep.",
+    "sent_23|sent_38": "The room-size problem leads Adra to offer the storage room for Trinket.",
+    "sent_23|sent_39": "After the evening\u2019s chaos resolves, the party turns in and hands in comment cards before bed.",
+    "sent_21|sent_22": "Vex rushing down to stop the bear fight directly leads to her deciding to jump into the ring herself.",
+    "sent_21|sent_23": "Her entering the fight prompts Keyleth to cast Fog Cloud over the ring.",
+    "sent_21|sent_24": "The foggy chaos created by the spell enables Keyleth to polymorph Trinket and herself.",
+    "sent_21|sent_25": "Vex and Keyleth\u2019s actions in the ring produce the bizarre bear-filled spectacle described here.",
+    "sent_21|sent_26": "The confusion from the bear fight gives Vax cover to sneak up on Balgus.",
+    "sent_21|sent_29": "The escalating ring chaos leads the party to abandon fighting and pivot into performance.",
+    "sent_21|sent_30": "Once they pivot to performance, Vex dancing in bear form is part of that act.",
+    "sent_21|sent_31": "The performance in the ring turns the tavern from a brawl into a spectacle.",
+    "sent_21|sent_32": "The spectacle causes the dwarves to laugh and the crowd\u2019s hostility to fade into celebration.",
+    "sent_21|sent_33": "The crowd calming and Balgus being entertained creates the opening for Vax to buy him a drink.",
+    "sent_21|sent_34": "Vax\u2019s drink and praise win Balgus over, leading him to accept the ale and wander off.",
+    "sent_21|sent_35": "Balgus leaving and the crowd calming allow the tavern to settle into a warm mood.",
+    "sent_21|sent_36": "The settled, friendly tavern atmosphere leads to collecting tips and heading upstairs to rest.",
+    "sent_21|sent_37": "Heading upstairs with Trinket causes the logistical scramble over his size.",
+    "sent_21|sent_38": "The size issue leads Adra to offer the storage room and Trinket to settle there.",
+    "sent_21|sent_39": "After the evening winds down and Trinket is settled, the party turns in and hands in comment cards.",
+    "sent_25|sent_26": "The fog-filled tavern created by the bear-ring chaos gives Vax cover to sneak up on Balgus.",
+    "sent_25|sent_27": "Once Vax sneaks up on Balgus in the confusion, he strikes him with his dagger butt.",
+    "sent_25|sent_28": "After the first attack fails, Vax tries again and Balgus grabs him, leading to the escape.",
+    "sent_25|sent_29": "The chaotic bear spectacle and fog push the party to stop fighting and pivot into performance.",
+    "sent_25|sent_30": "The smoky, chaotic mess enables the party\u2019s improvised performance with dancing, music, and fireworks.",
+    "sent_25|sent_31": "The performance in the fog turns the tavern from a brawl into a spectacle.",
+    "sent_25|sent_32": "The spectacle causes the dwarves to laugh and the crowd\u2019s hostility to melt into celebration.",
+    "sent_25|sent_33": "Balgus being delighted by the spectacle sets up Vax buying him a drink and flattering him.",
+    "sent_25|sent_34": "Vax\u2019s drink and praise win Balgus over, causing him to accept the ale and wander off.",
+    "sent_25|sent_35": "With Balgus won over and the crowd calmed, the tavern settles into a warm mood.",
+    "sent_25|sent_36": "The warm, settled tavern atmosphere leads to the party collecting tips and heading upstairs to rest.",
+    "sent_25|sent_37": "Because Trinket is in bear form after the chaos, the party has to figure out sleeping arrangements for him.",
+    "sent_25|sent_38": "The size problem from Trinket being a bear leads Adra to offer storage space and Trinket to settle there.",
+    "sent_25|sent_39": "After the evening\u2019s events and Trinket\u2019s lodging are resolved, the party turns in and hands in comment cards.",
+    "sent_25|sent_40": "The night\u2019s events conclude, and the session transitions into the recap break.",
+    "sent_30|sent_31": "Their dancing, music, and fireworks turn the tavern fight into a spectacle.",
+    "sent_30|sent_32": "The performance entertains the dwarves and melts their hostility into celebration.",
+    "sent_30|sent_33": "Once the crowd is won over, Vax uses the moment to approach Balgus with a drink.",
+    "sent_30|sent_34": "Vax\u2019s praise and offered ale persuade Balgus to accept and wander off.",
+    "sent_30|sent_35": "With Balgus appeased and the crowd celebrating, the tavern settles into a warm mood.",
+    "sent_30|sent_36": "The successful performance and friendly atmosphere lead to tips for the bear and everyone heading upstairs.",
+    "sent_30|sent_37": "Heading upstairs with Trinket requires dealing with the fact that the rooms are too small for a bear.",
+    "sent_30|sent_38": "The size issue prompts Adra to offer storage space for Trinket downstairs.",
+    "sent_30|sent_39": "After the evening\u2019s successful resolution, the party turns in and submits comment cards before bed.",
+    "sent_27|sent_28": "Balgus grabbing Vax is the direct setup for Vax slipping free in the next attempt.",
+    "sent_27|sent_29": "Vax\u2019s failed takedown and escape help prompt the party to stop escalating and switch tactics.",
+    "sent_27|sent_30": "The fight\u2019s stalemate and Vax\u2019s nonlethal approach lead the group to pivot into performance.",
+    "sent_27|sent_31": "Vax\u2019s struggle with Balgus contributes to the broader shift from brawl to spectacle.",
+    "sent_27|sent_32": "Vax\u2019s actions are part of the sequence that wins over Balgus and the crowd, leading to their laughter and celebration.",
+    "sent_27|sent_33": "Once Balgus is engaged in the fight and then impressed, Vax takes the opportunity to buy him a drink.",
+    "sent_27|sent_34": "Vax buying Balgus a drink directly results in Balgus accepting and wandering off to drink.",
+    "sent_27|sent_35": "Balgus being won over and leaving the ring helps the tavern settle into a warm mood.",
+    "sent_27|sent_36": "The calming of the tavern after the performance leads to the party collecting tips and heading upstairs to rest.",
+    "sent_27|sent_37": "The aftermath of the bear fight and Vax\u2019s nonlethal handling of Balgus leaves Trinket needing a place to stay, causing the size logistics issue.",
+    "sent_27|sent_38": "The logistical scramble over Trinket\u2019s size leads to Adra offering storage space and Trinket settling in there.",
+    "sent_27|sent_39": "Once Trinket is settled and the night winds down, the party turns in and hands in their comment cards.",
+    "sent_26|sent_27": "Vax sneaks up on Balgus in order to attack him, which directly leads to the dagger strike.",
+    "sent_26|sent_28": "The failed first strike causes Balgus to grab Vax, leading to Vax\u2019s escape attempt.",
+    "sent_26|sent_29": "Vax\u2019s attack and Balgus\u2019s resistance help push the party away from escalation and into a different approach.",
+    "sent_26|sent_30": "Vax\u2019s sneak attack is part of the fight that the party then turns into a performance.",
+    "sent_26|sent_31": "The attack and ensuing chaos contribute to the tavern shifting from brawl to spectacle.",
+    "sent_26|sent_32": "Vax\u2019s move against Balgus helps set up the crowd reaction that turns hostile energy into celebration.",
+    "sent_26|sent_33": "Once the crowd is amused and Balgus is engaged, Vax takes the opportunity to buy him a drink.",
+    "sent_26|sent_34": "Vax\u2019s drink offer and praise win Balgus over, causing him to accept the ale and wander off.",
+    "sent_26|sent_35": "Balgus being won over and leaving helps the tavern settle into a warm, boisterous mood.",
+    "sent_26|sent_36": "The successful de-escalation of the tavern chaos leads to the party collecting tips and heading upstairs to rest.",
+    "sent_26|sent_39": "The evening\u2019s resolution and the party heading to bed culminate in them turning in their comment cards before sleep.",
+    "sent_31|sent_32": "The performance turns the tavern\u2019s brawl into laughter and celebration, causing the crowd\u2019s hostility to melt away.",
+    "sent_31|sent_33": "Once the crowd is entertained and relaxed, Vax can seize the moment to approach Balgus with a drink.",
+    "sent_31|sent_34": "Vax\u2019s friendly offer and praise win Balgus over, leading him to accept the ale and wander off.",
+    "sent_31|sent_35": "Balgus leaving and the crowd calming down cause the tavern to settle into a warm, boisterous mood.",
+    "sent_31|sent_36": "With the tavern now calm and celebratory, the party collects tips and heads upstairs to rest.",
+    "sent_31|sent_37": "The party heading upstairs with Trinket leads directly to the logistical problem of fitting a bear-sized companion into dwarf-sized rooms.",
+    "sent_31|sent_38": "The size issue prompts Adra to offer the storage room as a solution for Trinket.",
+    "sent_31|sent_39": "After settling Trinket and heading to bed, the party turns in and submits their comment cards.",
+    "sent_32|sent_33": "Balgus being delighted and the crowd shifting to celebration creates the opening for Vax to buy him a drink and further win him over.",
+    "sent_32|sent_34": "Vax\u2019s conciliatory drink offer and praise, enabled by the crowd\u2019s celebratory mood, leads Balgus to accept and wander off.",
+    "sent_32|sent_35": "Once Balgus is won over and the hostility has melted, the tavern settles into a warm, boisterous mood.",
+    "sent_32|sent_36": "The celebratory atmosphere and resolved conflict allow the party to collect tips and end the evening heading upstairs to rest.",
+    "sent_29|sent_30": "Choosing not to escalate leads directly to the party performing instead, with Vex dancing, Scanlan playing music, and Tiberius adding fireworks.",
+    "sent_29|sent_31": "The performance turns the tavern\u2019s brawl into a spectacle.",
+    "sent_29|sent_32": "The spectacle causes the dwarves to laugh and the crowd\u2019s hostility to melt into celebration.",
+    "sent_29|sent_33": "Once the crowd is distracted and amused, Vax can seize the moment to approach Balgus and buy him a drink.",
+    "sent_29|sent_34": "Vax\u2019s friendly offer and praise win Balgus over, leading him to accept the ale and wander off.",
+    "sent_29|sent_35": "With Balgus won over and the fight defused, the tavern settles into a warm mood.",
+    "sent_29|sent_36": "The successful performance and calming of the tavern allow the party to collect tips and end the evening heading upstairs to rest.",
+    "sent_29|sent_37": "Heading upstairs to rest leads to the logistical issue of Trinket\u2019s size in dwarf-built rooms.",
+    "sent_29|sent_38": "The size issue prompts Adra to offer the storage room, where Trinket is then settled in.",
+    "sent_29|sent_39": "Once everyone is settled for the night, they turn in and hand in their comment cards before bed.",
+    "sent_28|sent_29": "Vax\u2019s failed takedown and escape help prompt the party to stop escalating and switch tactics.",
+    "sent_28|sent_30": "His escape creates the opening for the group to pivot into performance in the fog.",
+    "sent_28|sent_31": "The nonlethal struggle and ensuing escape contribute to the fight turning into a spectacle.",
+    "sent_28|sent_32": "Vax\u2019s attempt and escape are part of the sequence that softens the crowd and leads to their laughter and celebration.",
+    "sent_28|sent_33": "Once Vax has created space and the mood has shifted, he uses that moment to approach Balgus with a drink.",
+    "sent_28|sent_34": "Vax buying Balgus a drink directly wins him over and sends him back to his table.",
+    "sent_28|sent_35": "Balgus being won over and leaving helps the tavern settle into a warm mood.",
+    "sent_28|sent_36": "The de-escalation after Vax\u2019s move contributes to the party collecting tips and ending the evening peacefully.",
+    "sent_35|sent_36": "Once the tavern settles into a warm mood, the party is able to collect tips and head upstairs to rest.",
+    "sent_35|sent_37": "The party settling down for the night leads to the practical issue of where Trinket can sleep in dwarf-sized rooms.",
+    "sent_35|sent_38": "The logistical scramble over Trinket\u2019s size leads Adra to offer the storage room and Trinket to be settled there.",
+    "sent_35|sent_39": "After the evening calms down and everyone goes to rest, they turn in for the night and hand in their comment cards.",
+    "sent_35|sent_40": "The end of the night and the party resting leads into the session\u2019s recap-style break.",
+    "sent_35|sent_41": "The commercial-break recap follows directly from the session break introduced after the party turns in for the night.",
+    "sent_35|sent_42": "After the recap break, the party wakes up and begins planning the next day.",
+    "sent_34|sent_35": "Balgus accepting the ale and wandering off ends the confrontation, allowing the tavern to settle back into a warm, boisterous mood.",
+    "sent_34|sent_36": "Once Balgus is won over and the conflict is defused, the party can collect tips and head upstairs to rest.",
+    "sent_34|sent_37": "The party heading upstairs with Trinket leads directly to the logistical problem of fitting a bear-sized companion into dwarf-sized rooms.",
+    "sent_34|sent_38": "The size issue prompts Adra to offer the storage room, and Trinket is then settled there.",
+    "sent_34|sent_39": "After Trinket is accommodated and the night winds down, the party turns in and hands in their comment cards.",
+    "sent_39|sent_40": "After turning in for the night and handing in the comment cards, the session transitions to the next recap segment.",
+    "sent_39|sent_42": "Finishing the night and going to bed directly leads to the party waking up and planning the next day.",
+    "sent_39|sent_45": "Handing in the comment cards leads to the later joke about those same cards when the group wakes up.",
+    "sent_37|sent_38": "Because Trinket is too large for the dwarf-sized rooms, Adra offers the storage room as an alternative place for him to stay.",
+    "sent_37|sent_39": "The size issue is resolved by giving Trinket a place to sleep, which lets the party turn in for the night and hand in their comment cards.",
+    "sent_37|sent_40": "Once the party has settled in for the night, the session transitions to the backstory recap.",
+    "sent_36|sent_37": "Once the party heads upstairs to rest, they discover Trinket is too large for the dwarf-sized rooms, causing the lodging scramble.",
+    "sent_36|sent_38": "The size issue leads Adra to offer the storage room and Trinket to be settled there for the night.",
+    "sent_36|sent_39": "After everyone goes upstairs to rest, they turn in for the night and hand in their comment cards before bed.",
+    "sent_36|sent_40": "The night ending and the party going to rest leads into the session\u2019s transition to the recap break.",
+    "sent_40|sent_41": "The commercial-break recap directly follows the cutaway and is introduced as the next segment.",
+    "sent_40|sent_42": "After the recap, the session resumes with the party waking and planning the next day.",
+    "sent_38|sent_37": "Trinket being turned back into a bear and settling in triggers the need to deal with his size in the dwarf-built rooms.",
+    "sent_38|sent_39": "Once Trinket is settled and the night is over, the party turns in and hands in their comment cards before bed.",
+    "sent_38|sent_40": "The party going to sleep and ending the night leads into the session\u2019s transition to the backstory recap.",
+    "sent_33|sent_34": "Vax\u2019s drink and praise win Balgus over, leading him to accept the ale and wander off.",
+    "sent_33|sent_35": "Once Balgus is won over and leaves, the tavern settles back into a warm, boisterous mood.",
+    "sent_33|sent_36": "The successful de-escalation of the tavern conflict leads to the party collecting tips and heading upstairs to rest.",
+    "sent_33|sent_37": "After the party heads upstairs, they discover Trinket\u2019s size is a logistical problem for the dwarf-sized rooms.",
+    "sent_33|sent_38": "The size issue prompts Adra to offer the storage room, where Trinket is settled for the night.",
+    "sent_33|sent_39": "With Trinket housed and the evening over, the party turns in and hands in their comment cards before bed.",
+    "sent_41|sent_40": "The backstory recap follows directly after the character introductions in the source.",
+    "sent_41|sent_42": "The recap leads into the next scene where the party wakes and starts planning the day.",
+    "sent_41|sent_43": "Tiberius\u2019s introduction as an artifact-seeking scholar sets up his recounting of the Thunderbrand attempt.",
+    "sent_41|sent_44": "The discussion of Tiberius\u2019s goal and the failed warding encounter leads the group to agree to return later.",
+    "sent_41|sent_46": "The character introductions and party setup precede the group deciding on their next destination and offering.",
+    "sent_41|sent_47": "Tiberius\u2019s established personality as a scholar and the party\u2019s teasing context lead into his dwarf polymorph gag.",
+    "sent_41|sent_48": "The absurd troll-disguise callback is triggered by the dwarf polymorph joke in the prior sentence.",
+    "sent_44|sent_43": "Agreeing to return to House Thunderbrand later leads to Tiberius recounting that failed attempt and the importance of the ward the next morning.",
+    "sent_44|sent_46": "Deciding to return to House Thunderbrand later frees the party to move on and head toward Greyspine Manor instead.",
+    "sent_46|sent_49": "Heading toward Greyspine Manor leads directly to the party reaching the residential district where the Carver guards stop them.",
+    "sent_46|sent_50": "Their attempt to approach Greyspine Manor results in the guards questioning their business, with Thompson absent from the checkpoint.",
+    "sent_46|sent_51": "Being stopped at the checkpoint prompts Tiberius to introduce himself in dwarf form to get past the guards.",
+    "sent_46|sent_52": "The guard encounter leads Tiberius to claim he has been drinking since waking as part of his cover story.",
+    "sent_46|sent_53": "Because they are carrying a gift to Greyspine Manor, Vex explains that the cask is intended as an offering.",
+    "sent_46|sent_54": "The guards\u2019 interest in the cask causes Vex to deflect their request by warning that opening it would ruin the barrel.",
+    "sent_46|sent_55": "Vex\u2019s explanation and offer of later drinks, combined with the gift they are carrying, persuade the guards to let them continue.",
+    "sent_46|sent_56": "After agreeing to let them pass, the guards warn the party to return with the promised drink or face reporting.",
+    "sent_46|sent_57": "Successfully talking past the checkpoint allows the party to continue deeper into the city toward the Greyspines.",
+    "sent_43|sent_44": "Tiberius\u2019s report of the warded Thunderbrand manor leads the group to agree they will return there later.",
+    "sent_43|sent_46": "His failed attempt and suspicion that the ward means something important help motivate the party to move on and pursue the Greyspine Manor instead.",
+    "sent_42|sent_43": "Waking after the break leads directly into Tiberius recounting what happened at House Thunderbrand.",
+    "sent_42|sent_44": "Their planning session after waking includes agreeing to return to House Thunderbrand later.",
+    "sent_42|sent_45": "The morning discussion naturally prompts jokes about the comment cards they handed in the night before.",
+    "sent_42|sent_46": "Once they begin planning the next day, they decide on the Greyspine Manor as their destination.",
+    "sent_42|sent_47": "Heading out toward Greyspine Manor leads to Tiberius polymorphing himself into a dwarf on the way.",
+    "sent_42|sent_48": "Tiberius's dwarf disguise and the earlier troll callback prompt the table's ridiculous explanation and laughter.",
+    "sent_42|sent_49": "Their decision to go to Greyspine Manor brings them to the residential district where the guards stop them.",
+    "sent_42|sent_50": "Being stopped at the checkpoint leads to the guards questioning the party's business.",
+    "sent_42|sent_51": "The guards' questioning prompts Tiberius to introduce himself in dwarf form.",
+    "sent_42|sent_52": "After his introduction is challenged, Tiberius claims he has been drinking since waking to help his case.",
+    "sent_42|sent_53": "The guards' questions about their business lead Vex to explain the gift for the Greyspines.",
+    "sent_42|sent_54": "Vex's explanation causes the guards to ask for a taste of the cask.",
+    "sent_42|sent_55": "Their interest in the cask leads Vex to offer them some later and persuade them to wait.",
+    "sent_42|sent_56": "Once the guards agree to let them pass, they warn the party to return with the promised drink.",
+    "sent_42|sent_57": "Successfully talking past the checkpoint results in the party moving deeper into the city toward the Greyspines.",
+    "sent_45|sent_39": "Grog\u2019s comment-card joke is part of the group\u2019s bedtime routine, leading directly to them turning in for the night and handing in their cards.",
+    "sent_45|sent_40": "The comment-card moment closes the tavern-night sequence, after which the session cuts to the backstory recap.",
+    "sent_47|sent_48": "Tiberius\u2019s dwarf disguise directly prompts the teasing and the callback to the earlier troll disguise incident.",
+    "sent_47|sent_49": "His disguise is used on the way to the Greyspine Manor, leading into the encounter with the guards at the residential district.",
+    "sent_47|sent_51": "Being in dwarf form enables Tiberius to introduce himself as a dwarf and then correct the name when challenged.",
+    "sent_47|sent_52": "The dwarf disguise makes his claim of having been drinking since waking plausible enough to help his case.",
+    "sent_52|sent_53": "His claim that he has been drinking helps sell the party's cover story, supporting Vex's explanation that they are bringing a gift for the Greyspines.",
+    "sent_52|sent_54": "By appearing drunk, Tiberius makes the guards more receptive and curious, which leads them to ask about the cask.",
+    "sent_52|sent_55": "His drunken cover helps the party seem harmless, enabling Vex's persuasion to work and the guards to agree.",
+    "sent_52|sent_56": "Once the guards accept the party's story and taste request is deferred, they set the condition that the promised drink must be delivered later.",
+    "sent_52|sent_57": "Tiberius's drunken act contributes to the successful bluff that gets the party past the checkpoint and onward toward the Greyspines.",
+    "sent_48|sent_40": "The ridiculous troll-disguise explanation and the table\u2019s amusement lead into the session\u2019s playful recap break.",
+    "sent_48|sent_41": "The recap break directly follows, introducing each character\u2019s backstory.",
+    "sent_48|sent_42": "After the recap break, the party wakes and starts planning the next day.",
+    "sent_54|sent_55": "Vex\u2019s refusal to open the cask and offer to save the guards some later directly leads them to agree to let the party pass.",
+    "sent_54|sent_56": "Because Vex promises them a future taste, the guards respond by warning they\u2019ll report the party if the drink never comes back.",
+    "sent_54|sent_57": "The guards\u2019 agreement after Vex\u2019s explanation lets the party continue deeper into the city toward the Greyspines.",
+    "sent_51|sent_52": "His mistaken self-introduction as 'Stronghammer' is immediately followed by him claiming he has been drinking since waking to smooth over the challenge.",
+    "sent_51|sent_53": "After being challenged on his identity, Tiberius\u2019s dwarf disguise and correction set up Vex\u2019s explanation that they are there with a gift for the Greyspines.",
+    "sent_51|sent_55": "Tiberius\u2019s successful bluff helps the party get past the guards, enabling Vex\u2019s persuasion to work and the guards to agree.",
+    "sent_51|sent_56": "Because the guards accept the party\u2019s explanation and let them proceed, they add the condition that the party must return with the promised drink.",
+    "sent_51|sent_57": "Tiberius\u2019s corrected introduction contributes to the party convincing the guards, which lets them pass the checkpoint and continue toward the Greyspines.",
+    "sent_50|sent_51": "The guards questioning the party prompts Tiberius to introduce himself and try to pass as a dwarf.",
+    "sent_50|sent_52": "Because the guards are questioning them, Tiberius supports his disguise by claiming he has been drinking since waking.",
+    "sent_50|sent_53": "The guards' questioning leads Vex to explain their purpose and present the gift.",
+    "sent_50|sent_54": "The guards' interest in the cask causes them to ask for a taste, leading Vex to refuse on practical grounds.",
+    "sent_50|sent_55": "Vex's explanation and offer are what persuade the guards to let them continue.",
+    "sent_50|sent_56": "Once the guards agree to wait, they add the warning about reporting the party if the promised drink never comes.",
+    "sent_50|sent_57": "The successful exchange with the guards allows the party to pass the checkpoint and continue toward the Greyspines.",
+    "sent_53|sent_54": "Vex\u2019s explanation that they are bringing a gift prompts the guards to inspect the cask and ask for a taste.",
+    "sent_53|sent_55": "Her offer to save them some later is the direct follow-up to explaining the gift, and it persuades the guards to let them pass.",
+    "sent_53|sent_56": "Once the guards agree to wait for the promised drink, they warn the party about reporting them if they do not return with it.",
+    "sent_53|sent_57": "Vex\u2019s successful explanation and persuasion get the party past the checkpoint and onward toward the Greyspines.",
+    "sent_56|sent_57": "The warning is followed by the party successfully persuading the guards and passing the checkpoint, which is the direct outcome of that exchange.",
+    "sent_49|sent_50": "The guards stopping the party leads directly to the follow-up description of who is present and how they question the group.",
+    "sent_49|sent_51": "Being stopped by the guards prompts Tiberius to introduce himself and try to pass as a dwarf.",
+    "sent_49|sent_52": "The guards\u2019 questioning leads Tiberius to improvise that he has been drinking since waking.",
+    "sent_49|sent_53": "The checkpoint encounter leads Vex to explain their purpose and present the gift.",
+    "sent_49|sent_54": "The guards\u2019 interest in the cask leads to their request for a taste and Vex\u2019s response.",
+    "sent_49|sent_55": "Vex\u2019s offer and persuasion are the direct response to the guards\u2019 request, causing them to agree.",
+    "sent_49|sent_56": "Once the guards agree to let them pass, they add the warning about reporting back if the drink is not delivered.",
+    "sent_49|sent_57": "Successfully talking past the guards directly results in the party continuing deeper into the city toward the Greyspines.",
+    "sent_57|sent_49": "Successfully getting past the previous checkpoint enables the party to continue deeper into the city until they reach the residential district and are stopped again.",
+    "sent_57|sent_50": "The checkpoint stop leads directly to the guards questioning the party\u2019s business.",
+    "sent_57|sent_51": "Being questioned by the guards prompts Tiberius to introduce himself in dwarf form and adjust his name when challenged.",
+    "sent_57|sent_52": "The ongoing guard interaction leads Tiberius to claim he has been drinking since waking as part of his cover.",
+    "sent_57|sent_53": "After clearing the checkpoint, Vex explains their purpose and gift to the guards.",
+    "sent_57|sent_54": "Vex\u2019s explanation about the gift leads the guards to ask for a taste.",
+    "sent_57|sent_55": "The guards\u2019 interest in the cask leads Vex to offer them some later, which persuades them to let the party pass.",
+    "sent_57|sent_56": "Because the guards agree to let them through, they also warn the party to return with the promised drink or face reporting.",
+    "sent_55|sent_56": "Her offer and successful persuasion lead the guards to agree, and they then warn the party to return with the promised drink.",
+    "sent_55|sent_57": "Because the guards agree after Vex\u2019s offer, the party is able to pass the checkpoint and continue toward the Greyspines."
+  }
+}

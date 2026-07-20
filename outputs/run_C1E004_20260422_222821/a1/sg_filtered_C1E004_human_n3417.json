@@ -1,3 +1,3463 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:d75c0e2f34fc8a851e41af29c76b9eaed0d24eead792f196e918a31e3730f66f
-size 84709
+{
+  "events": [
+    {
+      "id": "sent_0",
+      "description": "Ashley Johnson is here, but Laura Bailey will be absent for most of the episode due to filming a show with Wil Wheaton."
+    },
+    {
+      "id": "sent_1",
+      "description": "The character backstory videos for Grog Strongjaw, Keyleth, Percival de Rolo, Scanlan Shorthalt, Tiberius Stormwind, Vax'ildan, and Vex'ahlia are shown."
+    },
+    {
+      "id": "sent_2",
+      "description": "Matt and Ashley apologize for Pike's backstory video not being ready yet, but they should have it next week."
+    },
+    {
+      "id": "sent_3",
+      "description": "Today is Ashley's mom's birthday."
+    },
+    {
+      "id": "sent_4",
+      "description": "The Blackrock Mountain expansion for Hearthstone came out today."
+    },
+    {
+      "id": "sent_5",
+      "description": "Matt voices two characters in it."
+    },
+    {
+      "id": "sent_6",
+      "description": "Sam and Marisha say hi to their moms."
+    },
+    {
+      "id": "sent_7",
+      "description": "Orion leveled his undead holy priest to 64 in World of Warcraft last night."
+    },
+    {
+      "id": "sent_8",
+      "description": "Taliesin's brother, Alex Jaffe, gave a talk on metagame balancing at GDC."
+    },
+    {
+      "id": "sent_9",
+      "description": "The video just went online and Taliesin encourages everyone to go watch it later."
+    },
+    {
+      "id": "sent_10",
+      "description": "\"The party has been sent to the city of Kraghammer, through a friend of theirs named Arcanist Allura Vysoren."
+    },
+    {
+      "id": "sent_11",
+      "description": "A good friend of hers and a folk hero throughout the land known as Lady Kima of Vord, who is a halfling paladin of Bahamut, has gone missing."
+    },
+    {
+      "id": "sent_12",
+      "description": "She went on a vision quest as part of a pilgrimage she has been on for the past year and sensed a dark evil brewing far beneath the city of Kraghammer, disappeared into the city and hasn't been seen for weeks."
+    },
+    {
+      "id": "sent_13",
+      "description": "So Arcanist Allura asked the party, hired them essentially, to go and see her whereabouts."
+    },
+    {
+      "id": "sent_14",
+      "description": "\"Upon getting to Kraghammer, they interacted with some of the local characters, eventually found themselves talking to Lord Nostoc Greyspine, who owns and runs the mines at the very bottom of Kraghammer proper."
+    },
+    {
+      "id": "sent_15",
+      "description": "After a brief encounter with a mutated abomination of a Naga creature, they were then hired by Lord Nostoc to go into the mines, find out whatever is creating these abominations, destroy whatever is the source of them and he will pay well and also pay for each creature head that is brought to him individually."
+    },
+    {
+      "id": "sent_16",
+      "description": "\"After getting into the mines, a few battles ensued with some of the local denizens, a couple umber hulks that were turned into snails and other interesting circumstances, the party then found what looked to be an entirely abandoned goblin city and a series of goblinoid corpses, many of which had bored holes in their skull, in various states of decay."
+    },
+    {
+      "id": "sent_17",
+      "description": "They found a long bridge across an open chasm."
+    },
+    {
+      "id": "sent_18",
+      "description": "Upon traversing it, Scanlan went invisible and found what looked like a duergar warcamp, which are like ashy-skinned evil dwarves that live deep underground, watched a dwarf get executed by what appeared to be some sort of strange alienoid creature that was revealed to be an illithid or mind flayer, a being that is psychic and consumes brains."
+    },
+    {
+      "id": "sent_19",
+      "description": "\"Upon returning, the party had a plan to lead them off an illusionary cliff that went pretty well, ended up taking out a significant portion of the charging army at the time."
+    },
+    {
+      "id": "sent_20",
+      "description": "Vax here, however, got stunned on the way across by the one mind flayer, nearly fell, however was saved by Tiberius at the last moment."
+    },
+    {
+      "id": "sent_21",
+      "description": "Nearly lost their magic carpet, but was retrieved."
+    },
+    {
+      "id": "sent_22",
+      "description": "\"After a brief discussion, Keyleth and Vex decided they didn't want to listen to anyone's bullshit, hijacked the magic carpet, flew down into the chasm below, and discovered behind one of the underground waterfalls some sort of a mind flayer who was cast out from the society, covered in rags, a twisted physical form and, after a very tense discussion, seemed to befriend it under the guise of mutually agreed retribution against those that are oppressive to this whole chasm area.\" Vox Machina and Clarota head back to the abandoned Goblin village to rest."
+    },
+    {
+      "id": "sent_23",
+      "description": "As they approach Vax sees a light up ahead."
+    },
+    {
+      "id": "sent_24",
+      "description": "He and Scanlan go to investigate."
+    },
+    {
+      "id": "sent_25",
+      "description": "Where the duergar were camped, they find Pike examining the symbol carved by Lady Kima on the wall."
+    },
+    {
+      "id": "sent_26",
+      "description": "Scanlan is ecstatic to see her."
+    },
+    {
+      "id": "sent_27",
+      "description": "Upon returning to the rest of the group, Clarota tells them what he knows of K'Varn."
+    },
+    {
+      "id": "sent_28",
+      "description": "\u275dA great battle took place, and it appeared something had sieged the stronghold."
+    },
+    {
+      "id": "sent_29",
+      "description": "Reading the surface thoughts of the deep dwarves I encountered in the following weeks, I found a shift of power."
+    },
+    {
+      "id": "sent_30",
+      "description": "Whatever had taken this whole had now demanded fealty of them."
+    },
+    {
+      "id": "sent_31",
+      "description": "And they accepted when faced with annihilation."
+    },
+    {
+      "id": "sent_32",
+      "description": "This entity, that took the duergar by force, they called K'Varn."
+    },
+    {
+      "id": "sent_33",
+      "description": "I caught no sight of it, but the fear I could sense from within these dwarves was so primal, so great that I knew to keep a distance to be safe."
+    },
+    {
+      "id": "sent_34",
+      "description": "Not but four months ago, one of my estranged people was captured by these ash-skins and brought within the obsidian walls for what I assumed was interrogation."
+    },
+    {
+      "id": "sent_35",
+      "description": "Long after, the bulk of the duergar people marched back through the long, deep tunnels that led to my people's colony and attacked."
+    },
+    {
+      "id": "sent_36",
+      "description": "Strangely, before much bloodshed could occur, what I only assume was the next step in this onslaught, the fighting stopped, and the colony allowed the ash-skins to waltz directly into the temple, unharmed, unchallenged, where our elder brain resides."
+    },
+    {
+      "id": "sent_37",
+      "description": "It wasn't until after, I discovered whomever this K'Varn is, they themselves infiltrated the temple and somehow took the elder brain under their own control."
+    },
+    {
+      "id": "sent_38",
+      "description": "I watched as my people had their will robbed of them."
+    },
+    {
+      "id": "sent_39",
+      "description": "And they took the will of all the others that live and breathe in these tunnels."
+    },
+    {
+      "id": "sent_40",
+      "description": "Now a terrible army is forged of both factions and they walk under the banner of this K'Varn."
+    },
+    {
+      "id": "sent_41",
+      "description": "\u275e Clarota expresses a deep desire to free his people in the hope that they will allow him to rejoin the colony, his family."
+    },
+    {
+      "id": "sent_42",
+      "description": "Vox Machina wants to know if they can jury-rig a helmet like Clarota's for themselves, but Clarota says they don't need it."
+    },
+    {
+      "id": "sent_43",
+      "description": "Grog brings out a large bronze pot from the bag of holding and wears it on his head."
+    },
+    {
+      "id": "sent_44",
+      "description": "Percy negotiates free passage for their help to which Clarota agrees."
+    },
+    {
+      "id": "sent_45",
+      "description": "Clarota suggests that they attack the duergar warcamp and capture their general so that Clarota can \"pry\" him for information on the stronghold below."
+    },
+    {
+      "id": "sent_46",
+      "description": "But Clarota warns that since they have seen Vax, they will be prepared."
+    },
+    {
+      "id": "sent_47",
+      "description": "While they are strategizing how to attack the warcamp, Pike mentions that she experienced a vision where she was pulled down towards the mines, into the tunnels where the dwarves were working, passed the goblinoid creatures and passed a great underground lake, passed a jagged onyx-colored fortress framed in molten rock, passed a field of broken glass and bone."
+    },
+    {
+      "id": "sent_48",
+      "description": "The group briefly considers exploring the lake to see if that yields a way around the duergar warcamp, but Clarota warns that the ancient creature in the lake is best not tampered with."
+    },
+    {
+      "id": "sent_49",
+      "description": "Percy suggests blinding the members in the camp and Clarota mentions that the deep dwarves hate light."
+    },
+    {
+      "id": "sent_50",
+      "description": "Keyleth wants to enchant the flying carpet with a light spell that blinds the duergar as they fly over."
+    },
+    {
+      "id": "sent_51",
+      "description": "Vax asks if he could fight blindfolded without being affected, Clarota is unsure."
+    },
+    {
+      "id": "sent_52",
+      "description": "Scanlan has a ring of mind shielding which Clarota assures would help against psionic influence."
+    },
+    {
+      "id": "sent_53",
+      "description": "Vax suggests that an invisible Scanlan infiltrate the warcamp again and blind the illithid but Clarota reminds them that this would not affect the duergar already under its control."
+    },
+    {
+      "id": "sent_54",
+      "description": "The party finally decides on a two-pronged plan."
+    },
+    {
+      "id": "sent_55",
+      "description": "Vax and Scanlan will sneak in to kill the illithid, while the rest of the party creates a distraction and try to blind them with light."
+    },
+    {
+      "id": "sent_56",
+      "description": "After an uncomfortable sleep filled with unsettling dreams due to Clarota's presence (Pike even wakes up in a cold sweat), the party wakes to the ground rumbling."
+    },
+    {
+      "id": "sent_57",
+      "description": "Scanlan asks Clarota what it is and he says they are creatures and it's best to stay still."
+    },
+    {
+      "id": "sent_58",
+      "description": "The party holds still until the rumbling subsides."
+    },
+    {
+      "id": "sent_59",
+      "description": "When the danger passes Clarota explains that some creatures can detect movement in the sound."
+    },
+    {
+      "id": "sent_60",
+      "description": "Vox Machina makes final preparations for the attack on the duergar warcamp, including finding some goblin refuse to use to blind the illithid."
+    },
+    {
+      "id": "sent_61",
+      "description": "Clarota offers to cloud the illithid's mind if the rest of the party protects him."
+    },
+    {
+      "id": "sent_62",
+      "description": "Keyleth turns into an eagle and picks up the gnomes."
+    },
+    {
+      "id": "sent_63",
+      "description": "Tiberius casts Fly on Grog and hops on his back to steer, as Grog still has the pot on his head."
+    },
+    {
+      "id": "sent_64",
+      "description": "The rest get on the carpet and they all fly over the crevasse to the warcamp."
+    },
+    {
+      "id": "sent_65",
+      "description": "Clarota gives them a final warning that there could be an abomination in the camp."
+    },
+    {
+      "id": "sent_66",
+      "description": "As they fly over the camp undetected, they can see tunneling siege engines being constructed as well as other preparations for an attack on the city above."
+    },
+    {
+      "id": "sent_67",
+      "description": "They approach the center of the encampment and land on the roof of the barracks."
+    },
+    {
+      "id": "sent_68",
+      "description": "There is no roof access but Vax and Scanlan scale down the wall and sneak through a window on the side of the building."
+    },
+    {
+      "id": "sent_69",
+      "description": "They find themselves in a dormitory and continue into the hallway."
+    },
+    {
+      "id": "sent_70",
+      "description": "They avoid the duergar stationed in the hallways."
+    },
+    {
+      "id": "sent_71",
+      "description": "Vax throws a gold coin down the front hall and one of the two guards goes to investigate."
+    },
+    {
+      "id": "sent_72",
+      "description": "Vax sneaks up behind the second guard and stabs it in the throat, killing it."
+    },
+    {
+      "id": "sent_73",
+      "description": "Leaning the guard against the wall, Vax and Scanlan continue into the central chamber."
+    },
+    {
+      "id": "sent_74",
+      "description": "Inside the chamber is the illithid, the duergar general and two other duergar."
+    },
+    {
+      "id": "sent_75",
+      "description": "Vax and Scanlan hear footsteps behind them."
+    },
+    {
+      "id": "sent_76",
+      "description": "They sneak into the room unnoticed."
+    },
+    {
+      "id": "sent_77",
+      "description": "Vax positions himself behind the illithid and Scanlan throws the refuse at the illithid."
+    },
+    {
+      "id": "sent_78",
+      "description": "As Scanlan throws, his invisibility fades and the illithid catches a glimpse of him before being blinded."
+    },
+    {
+      "id": "sent_79",
+      "description": "The party hears Clarota in their minds, \"Now.\" Vax makes his attack on the illithid."
+    },
+    {
+      "id": "sent_80",
+      "description": "Keyleth casts Daylight on Grog's pot, and Pike casts it on her shield."
+    },
+    {
+      "id": "sent_81",
+      "description": "The light is so bright that the others on the roof have to avert their gaze."
+    },
+    {
+      "id": "sent_82",
+      "description": "The illithid manages to pull Vax's dagger from the back of its neck and, eyes burning with rage, turns to him."
+    },
+    {
+      "id": "sent_83",
+      "description": "The duergar in the room are now on alert, reaching for and pulling out their weapons."
+    },
+    {
+      "id": "sent_84",
+      "description": "Vax makes another attack and the illithid crumples to the ground."
+    },
+    {
+      "id": "sent_85",
+      "description": "The general runs across the table in the center of the room and swings at Vax with his flaming warhammer."
+    },
+    {
+      "id": "sent_86",
+      "description": "Grog slams his war axe into the roof, splitting it open."
+    },
+    {
+      "id": "sent_87",
+      "description": "Grog slides down into the room below, Pike jumping onto his foot and falls to the side."
+    },
+    {
+      "id": "sent_88",
+      "description": "Vex and Percy jump down and they both take a shot at the general."
+    },
+    {
+      "id": "sent_89",
+      "description": "The duergar are in the room and more entering the room are cringing at the light coming from Grog's pot helmet."
+    },
+    {
+      "id": "sent_90",
+      "description": "They try to avert their eyes but it is still physically hurting them."
+    },
+    {
+      "id": "sent_91",
+      "description": "They have a disadvantage attacking."
+    },
+    {
+      "id": "sent_92",
+      "description": "\u275d'Cause I'm so bright."
+    },
+    {
+      "id": "sent_93",
+      "description": "\u275e \u2014 Grog The duergar attack Vax, Grog, Vex, and Scanlan."
+    },
+    {
+      "id": "sent_94",
+      "description": "Tiberius casts Obelisk of Stone under the three duergar attacking Vex and Grog, crushing them."
+    },
+    {
+      "id": "sent_95",
+      "description": "Scanlan dominates the general and makes him stand down and has him order all his guards to stand down as well."
+    },
+    {
+      "id": "sent_96",
+      "description": "Keyleth binds the general's hands with grasping vines."
+    },
+    {
+      "id": "sent_97",
+      "description": "A familiar tremble begins."
+    },
+    {
+      "id": "sent_98",
+      "description": "The rumble gets louder and the duergar look around nervously."
+    },
+    {
+      "id": "sent_99",
+      "description": "The stone floor below splits open near Percy, though he manages to dodge out of the way."
+    },
+    {
+      "id": "sent_100",
+      "description": "A large, armored, four-legged creature comes burrowing out of the ground and takes a bite out of him."
+    },
+    {
+      "id": "sent_101",
+      "description": "Pike casts Guiding Bolt at the bulette, blasting into the side of its face."
+    },
+    {
+      "id": "sent_102",
+      "description": "Clarota tries to attack it but fails."
+    },
+    {
+      "id": "sent_103",
+      "description": "Vax clicks his Boots of Haste, runs to the creature and strikes at its underbelly."
+    },
+    {
+      "id": "sent_104",
+      "description": "The general breaks out of Scanlan's influence and the grasping vines and picks up his warhammer."
+    },
+    {
+      "id": "sent_105",
+      "description": "Grog frenziedly slams his axe into the bulette, cleaving open some of its armor."
+    },
+    {
+      "id": "sent_106",
+      "description": "It glares at Grog with one of its eyes."
+    },
+    {
+      "id": "sent_107",
+      "description": "Vex casts Hail of Thorns and shoots an arrow, piercing the bulette's armor."
+    },
+    {
+      "id": "sent_108",
+      "description": "Percy, his hand still in the bulette's mouth, fires his gun."
+    },
+    {
+      "id": "sent_109",
+      "description": "A dull blast is heard as its eyes pulse with intense fury and pain."
+    },
+    {
+      "id": "sent_110",
+      "description": "Smoke billows out of its mouth and nostrils."
+    },
+    {
+      "id": "sent_111",
+      "description": "The duergar grab their weapons and take advantage of the distraction to attack Scanlan and Vax."
+    },
+    {
+      "id": "sent_112",
+      "description": "Tiberius uses Telekinesis to pry open its armor and shoots a Fire Bolt in the hole."
+    },
+    {
+      "id": "sent_113",
+      "description": "Scanlan runs toward the general, \"Come here big guy."
+    },
+    {
+      "id": "sent_114",
+      "description": "Come here,\" gives him a big hug and banishes him to another dimension."
+    },
+    {
+      "id": "sent_115",
+      "description": "To follow, he gives inspiration to Pike."
+    },
+    {
+      "id": "sent_116",
+      "description": "Keyleth turns into a rhinoceros and charges the bulette, goring it."
+    },
+    {
+      "id": "sent_117",
+      "description": "The bulette jumps over Keyleth, carrying Percy with him, to land between Clarota and Scanlan, crushing them."
+    },
+    {
+      "id": "sent_118",
+      "description": "It drops Percy's arm to attack Scanlan."
+    },
+    {
+      "id": "sent_119",
+      "description": "Scanlan is no longer conscious as the bulette thrashes him around."
+    },
+    {
+      "id": "sent_120",
+      "description": "Pike rushes to Scanlan, pulling herself over a ledge to get to him, and heals him."
+    },
+    {
+      "id": "sent_121",
+      "description": "Clarota blast a Lightning Bolt at the bulette, searing the back of its armor."
+    },
+    {
+      "id": "sent_122",
+      "description": "Vax runs up to its butt and carves into it."
+    },
+    {
+      "id": "sent_123",
+      "description": "The duergar general Scanlan banished returns right in front of the bulette, but swings his hammer at Percy, knocking him out."
+    },
+    {
+      "id": "sent_124",
+      "description": "Grog flanks the bulette and attacks."
+    },
+    {
+      "id": "sent_125",
+      "description": "His attack catches the corner of its mouth, so he reaches in with his teeth and pulls its tongue out."
+    },
+    {
+      "id": "sent_126",
+      "description": "Wrenching its jaw open, Grog punches into its brain and the bulette goes limp."
+    },
+    {
+      "id": "sent_127",
+      "description": "The cast (minus Laura and Sam) held a Q&A after the game session."
+    },
+    {
+      "id": "sent_128",
+      "description": "Question: What alignment are your characters?"
+    },
+    {
+      "id": "sent_129",
+      "description": "Marisha says they're all good for the most part."
+    },
+    {
+      "id": "sent_130",
+      "description": "Vax, Pike, and Tiberius are Chaotic Good."
+    },
+    {
+      "id": "sent_131",
+      "description": "Grog is Chaotic Neutral."
+    },
+    {
+      "id": "sent_132",
+      "description": "No answer was given for the others."
+    },
+    {
+      "id": "sent_133",
+      "description": "Q: What was your first roleplaying experience?"
+    },
+    {
+      "id": "sent_134",
+      "description": "Taliesin played GURPS in high school."
+    },
+    {
+      "id": "sent_135",
+      "description": "Matt played 2nd edition Dungeons and Dragons in high school."
+    },
+    {
+      "id": "sent_136",
+      "description": "Liam played AD&D in high school, but he was simultaneously a player and the DM which is \"totally cheating\" in his own words, so the Critical Role campaign is his first \"pure\" experience."
+    },
+    {
+      "id": "sent_137",
+      "description": "Marisha's first DM was Matt, way before this."
+    },
+    {
+      "id": "sent_138",
+      "description": "She played several other games between then and now."
+    },
+    {
+      "id": "sent_139",
+      "description": "The Critical Role campaign is the first for Ashley, Travis, and Orion."
+    },
+    {
+      "id": "sent_140",
+      "description": "Orion was a Magic the Gathering player before this."
+    },
+    {
+      "id": "sent_141",
+      "description": "Q: When and how did you all start playing together?"
+    },
+    {
+      "id": "sent_142",
+      "description": "Liam explains that he directed Matt in his role as Leon Kennedy in Resident Evil 6."
+    },
+    {
+      "id": "sent_143",
+      "description": "Matt would always offer to run a one-shot for Liam, who always declined because he too busy."
+    },
+    {
+      "id": "sent_144",
+      "description": "Eventually Liam decided to accept the offer of a one-shot for his birthday, partially due to the podcast he runs with Sam, AllWorkNoPlay, where the two of them plan to do something fun every episode."
+    },
+    {
+      "id": "sent_145",
+      "description": "So the group got together to play a D&D one-shot, but they all loved it so they just continued playing."
+    },
+    {
+      "id": "sent_146",
+      "description": "Q: Does alignment affect how you play the character?"
+    },
+    {
+      "id": "sent_147",
+      "description": "Q: Why did you convert from Pathfinder to 5th edition?"
+    },
+    {
+      "id": "sent_148",
+      "description": "The amount of floating modifiers in Pathfinder tends to slow down combat with such a large group of players."
+    },
+    {
+      "id": "sent_149",
+      "description": "Matt felt the the combat system in 5th edition was a little more simplified and easier."
+    },
+    {
+      "id": "sent_150",
+      "description": "Also more people are familiar with the name \"Dungeons & Dragons\" than \"Pathfinder\", so D&D was better for attracting an audience."
+    },
+    {
+      "id": "sent_151",
+      "description": "Matt did have to create a custom gunslinger class for Percy, though."
+    },
+    {
+      "id": "sent_152",
+      "description": "He and Taliesin took a day to sit down and decide what aspects of the class they wanted to keep, what was broken, and what was interesting."
+    },
+    {
+      "id": "sent_153",
+      "description": "Matt's gunslinger build is an archetype of the Fighter class, so it gets the bonuses from the class without being overpowered, just with some custom weapons and abilities."
+    },
+    {
+      "id": "sent_154",
+      "description": "Q: Where did Travis get his \"Enjoy Grog\" shirt?"
+    },
+    {
+      "id": "sent_155",
+      "description": "He googled \"Grog\" and found the shirt on redbubble.com."
+    },
+    {
+      "id": "sent_156",
+      "description": "Q: What's a good party size?"
+    },
+    {
+      "id": "sent_157",
+      "description": "Matt prefers four to six players."
+    },
+    {
+      "id": "sent_158",
+      "description": "The Critical Role party works because Matt thinks they're amazing players and they don't get bogged down following the rules to the letter."
+    },
+    {
+      "id": "sent_159",
+      "description": "Q: Does Keyleth have limitations on what animals she can transform into?"
+    },
+    {
+      "id": "sent_160",
+      "description": "She can only transform into Beasts below a certain Challenge Rating."
+    },
+    {
+      "id": "sent_161",
+      "description": "At Keyleth's current level that Challenge Rating is three or lower; a third of her druid level, which is nine right now."
+    },
+    {
+      "id": "sent_162",
+      "description": "Other than that, Keyleth can turn into pretty much anything as long as it's within those boundaries."
+    },
+    {
+      "id": "sent_163",
+      "description": "Q: How does Pike feel about Scanlan?"
+    },
+    {
+      "id": "sent_164",
+      "description": "Does she return his affections?"
+    },
+    {
+      "id": "sent_165",
+      "description": "Pike is on the fence about him."
+    },
+    {
+      "id": "sent_166",
+      "description": "She thinks he's great and funny and she likes his musical talents, but she's not sold on the idea of him as a romantic partner."
+    },
+    {
+      "id": "sent_167",
+      "description": "Keyleth/Marisha worries that Scanlan might not treat her well."
+    },
+    {
+      "id": "sent_168",
+      "description": "Pike is aware that Scanlan frequently visits brothels; she would give him his freedom and space to do so, but she isn't really into it."
+    },
+    {
+      "id": "sent_169",
+      "description": "Q: Do you guys like presents?"
+    },
+    {
+      "id": "sent_170",
+      "description": "They all like fan art."
+    },
+    {
+      "id": "sent_171",
+      "description": "Q: What's with the cat ears that Ashley is wearing?"
+    },
+    {
+      "id": "sent_172",
+      "description": "Ashley likes supporting small businesses."
+    },
+    {
+      "id": "sent_173",
+      "description": "She got them from an Etsy store called Tiny Tangerines."
+    },
+    {
+      "id": "sent_174",
+      "description": "The ears are handmade, and the creator also makes deer ears/antlers, bear ears, and other headbands."
+    },
+    {
+      "id": "sent_175",
+      "description": "Q: What was a favorite moment before you started streaming the show?"
+    },
+    {
+      "id": "sent_176",
+      "description": "They all agree their first game was great."
+    },
+    {
+      "id": "sent_177",
+      "description": "Liam remembers the moment when Pike died shortly before Critical Role began."
+    },
+    {
+      "id": "sent_178",
+      "description": "It was very emotional and everyone was crying."
+    },
+    {
+      "id": "sent_179",
+      "description": "Q: Has Orion thought out a story for Tiberius?"
+    },
+    {
+      "id": "sent_180",
+      "description": "Orion has it fully written out."
+    },
+    {
+      "id": "sent_181",
+      "description": "Tiberius comes from a political family."
+    },
+    {
+      "id": "sent_182",
+      "description": "His buffoonery is \"half-planned\"."
+    },
+    {
+      "id": "sent_183",
+      "description": "Tiberius also is attracted to Allura Vysoren."
+    },
+    {
+      "id": "sent_184",
+      "description": "Q: What kind of food would everyone like?"
+    },
+    {
+      "id": "sent_185",
+      "description": "Orion likes Thai food."
+    },
+    {
+      "id": "sent_186",
+      "description": "Liam, Matt, Marisha, and Taliesin like Indian food."
+    },
+    {
+      "id": "sent_187",
+      "description": "Zac chimes in telling the chat not to order any more food right now."
+    },
+    {
+      "id": "sent_188",
+      "description": "Q: What do you want as a result of Critical Role?"
+    },
+    {
+      "id": "sent_189",
+      "description": "Liam hopes to encourage more people to begin playing D&D."
+    },
+    {
+      "id": "sent_190",
+      "description": "Marisha finds it amazing that they're essentially building a story together."
+    },
+    {
+      "id": "sent_191",
+      "description": "She wants D&D to be viewed as more socially acceptable."
+    },
+    {
+      "id": "sent_192",
+      "description": "Matt thinks The IT Crowd D&D episode is one of the best examples of a game night."
+    },
+    {
+      "id": "sent_193",
+      "description": "Q: What edition of Dungeons & Dragons is best to start with?"
+    },
+    {
+      "id": "sent_194",
+      "description": "Liam suggests the most recent because it will continue to be updated."
+    },
+    {
+      "id": "sent_195",
+      "description": "Matt agrees that 5th edition is a good entry point."
+    },
+    {
+      "id": "sent_196",
+      "description": "They all enjoyed Pathfinder, but the rules were much more complex."
+    },
+    {
+      "id": "sent_197",
+      "description": "Q: Is this a homebrew campaign?"
+    },
+    {
+      "id": "sent_198",
+      "description": "Yes, Matt wrote all of it himself."
+    },
+    {
+      "id": "sent_199",
+      "description": "He doesn't like having to refer back to a pre-written module because that feels more detached."
+    },
+    {
+      "id": "sent_200",
+      "description": "There are some great modules that he's ran, but he prefers to do homebrew."
+    },
+    {
+      "id": "sent_201",
+      "description": "Q: Matt, do you have any tips for new DMs?"
+    },
+    {
+      "id": "sent_202",
+      "description": "Preparation is important."
+    },
+    {
+      "id": "sent_203",
+      "description": "Outline cities, NPC characteristics, etc."
+    },
+    {
+      "id": "sent_204",
+      "description": "Simple notes are fine, don't worry about the details too much because you never know what your players will do."
+    },
+    {
+      "id": "sent_205",
+      "description": "Be prepared to improvise."
+    },
+    {
+      "id": "sent_206",
+      "description": "Liam asks if Matt wrote out Clarota's monologue from this episode."
+    },
+    {
+      "id": "sent_207",
+      "description": "Matt says that he writes down key information known by NPCs, which they might reveal if the players convince them to in whatever way."
+    },
+    {
+      "id": "sent_208",
+      "description": "In this specific circumstance, Vox Machina had allied themselves with Clarota so he was willing to share the information."
+    },
+    {
+      "id": "sent_209",
+      "description": "The monologue was pre-written, but the amount revealed was based on what the party asked."
+    },
+    {
+      "id": "sent_210",
+      "description": "Matt also has random encounters prepared in case the players go off the rails."
+    },
+    {
+      "id": "sent_211",
+      "description": "Tonight's encounter was actually picked by the audience."
+    },
+    {
+      "id": "sent_212",
+      "description": "Matt never knows where the party will go; he sets up the general plotline, but how they proceed through it is up to them."
+    },
+    {
+      "id": "sent_213",
+      "description": "Q: How much do you improvise and when is it appropriate to?"
+    },
+    {
+      "id": "sent_214",
+      "description": "Matt has had games where he's prepared the session, but none of it happened because the players went in an entirely different direction."
+    },
+    {
+      "id": "sent_215",
+      "description": "Marisha notes that one time Vox Machina just walked through the backdoor of the thieves' guild."
+    },
+    {
+      "id": "sent_216",
+      "description": "Q: Orion, what are your favorite Smash Brothers characters?"
+    },
+    {
+      "id": "sent_217",
+      "description": "Donkey Kong and Pikachu."
+    },
+    {
+      "id": "sent_218",
+      "description": "Q: How did you all decide on your character classes?"
+    },
+    {
+      "id": "sent_219",
+      "description": "Liam says that Laura really likes rogues, so he made sure to claim rogue as quickly as he could."
+    },
+    {
+      "id": "sent_220",
+      "description": "Laura was very angry."
+    },
+    {
+      "id": "sent_221",
+      "description": "Also, the reason they are twins is because Liam and Laura have the same birthday, May 28th."
+    },
+    {
+      "id": "sent_222",
+      "description": "Ashley entered the game later than the others so there weren't many options left."
+    },
+    {
+      "id": "sent_223",
+      "description": "She'd never played, so she picked gnome because she though it was funny, and cleric even though she didn't really know what it was."
+    },
+    {
+      "id": "sent_224",
+      "description": "It was tougher than she expected, but she loves being a cleric."
+    },
+    {
+      "id": "sent_225",
+      "description": "Travis asked what the biggest playable character was (goliath) and the class that liked to \"fight, drink, and fight\" (barbarian)."
+    },
+    {
+      "id": "sent_226",
+      "description": "Marisha had been playing another campaign at the time with Taliesin, where she had been an assassin rogue who was very seductive and had high Charisma."
+    },
+    {
+      "id": "sent_227",
+      "description": "When Marisha joined the Critical Role game, she didn't really know the other players that well, so she created a deliberately introverted and naive druid to reflect her unfamiliarity with the group."
+    },
+    {
+      "id": "sent_228",
+      "description": "Taliesin played a lot of tabletop games in school."
+    },
+    {
+      "id": "sent_229",
+      "description": "He was really excited by the gunslinger class in Pathfinder because he'd never tried it before."
+    },
+    {
+      "id": "sent_230",
+      "description": "He also felt like that class could fill in a hole in the group."
+    },
+    {
+      "id": "sent_231",
+      "description": "Orion asked Matt if the group had a caster yet, which they didn't."
+    },
+    {
+      "id": "sent_232",
+      "description": "Orion debated between wizard and sorcerer for a while, but eventually decided he preferred the mechanics of the sorcerer class."
+    },
+    {
+      "id": "sent_233",
+      "description": "Q: Who is Pike's deity?"
+    },
+    {
+      "id": "sent_234",
+      "description": "Sarenrae, the goddess of healing and redemption, carried over from Pathfinder."
+    },
+    {
+      "id": "sent_235",
+      "description": "Q: Does any of your voice acting influence your characters?"
+    },
+    {
+      "id": "sent_236",
+      "description": "Tiberius, absolutely."
+    },
+    {
+      "id": "sent_237",
+      "description": "Orion played Elminster Aumar in the Neverwinter MMO, and he used a sillier version of that voice for Tiberius."
+    },
+    {
+      "id": "sent_238",
+      "description": "Q: Matt, how did you bring the party together in the first session?[27] The first session took place in a swamp town named Stilben."
+    },
+    {
+      "id": "sent_239",
+      "description": "The characters had been in town for their own separate reasons and needed money, so they joined together as a mercenary group out of necessity."
+    },
+    {
+      "id": "sent_240",
+      "description": "They ended up helping out an individual in the city."
+    },
+    {
+      "id": "sent_241",
+      "description": "The characters had a small rapport with one another and knew they were useful to each other, so they accepted a job from the local job board."
+    },
+    {
+      "id": "sent_242",
+      "description": "They were hired to look into a conspiracy within the city."
+    },
+    {
+      "id": "sent_243",
+      "description": "When they finished, they decided to stick together."
+    },
+    {
+      "id": "sent_244",
+      "description": "Q: What's the story of the troll penis?"
+    },
+    {
+      "id": "sent_245",
+      "description": "Vox Machina got into a subterranean battle after sneaking up on a pair of trolls around a fire."
+    },
+    {
+      "id": "sent_246",
+      "description": "They came up with the idea to have Tiberius alter his appearance into that of a female troll."
+    },
+    {
+      "id": "sent_247",
+      "description": "Unfortunately, these particular trolls had not seen any female trolls in a while, so they quickly became very \"aggressive\", and Tiberius found himself between \"a rock and a hard place\"."
+    },
+    {
+      "id": "sent_248",
+      "description": "The party then attacked the trolls."
+    },
+    {
+      "id": "sent_249",
+      "description": "At several points, Percy and Vex both specifically aimed their shots at the trolls' dicks."
+    },
+    {
+      "id": "sent_250",
+      "description": "They rolled well enough to sever the body part, although being trolls they would eventually regenerate."
+    },
+    {
+      "id": "sent_251",
+      "description": "When the battle was over, the party (mostly Grog) decided to take one as a trophy and place it in the Bag of Holding."
+    },
+    {
+      "id": "sent_252",
+      "description": "It was later used as a distraction in another encounter."
+    },
+    {
+      "id": "sent_253",
+      "description": "Q: What's it like playing for three hours in front of 2500 people?"
+    },
+    {
+      "id": "sent_254",
+      "description": "Liam thinks their games have gotten better because when they played at home the game would sometimes lull when they didn't know what to do or when they would go off to the bathroom or take a break."
+    },
+    {
+      "id": "sent_255",
+      "description": "Playing live, there's an element of theater to it that boosts the energy."
+    },
+    {
+      "id": "sent_256",
+      "description": "The party has one Bag of Holding that is carried by Grog."
+    },
+    {
+      "id": "sent_257",
+      "description": "Lots of weird things go into it."
+    },
+    {
+      "id": "sent_258",
+      "description": "The party once put a live ox named Dork into the Bag of Holding, unaware that living things should not be put inside."
+    },
+    {
+      "id": "sent_259",
+      "description": "Q: Why does Scanlan have so many awesome spells?"
+    },
+    {
+      "id": "sent_260",
+      "description": "Bards in 5th edition can choose a few spells from any caster class at certain levels."
+    },
+    {
+      "id": "sent_261",
+      "description": "They can choose between the School of Lore or the School of Valor; Scanlan chose Lore, which allows him to use even more spells from other classes."
+    },
+    {
+      "id": "sent_262",
+      "description": "Sam Riegel also did a lot of acapella in college and helped write several season of The Voice, a show about acapella."
+    },
+    {
+      "id": "sent_263",
+      "description": "Q: Can Marisha do her dwarf impersonation again?"
+    },
+    {
+      "id": "sent_264",
+      "description": "Q: Could Grog keep a woman in the Bag of Holding?"
+    },
+    {
+      "id": "sent_265",
+      "description": "Ashley clarifies that you can't put living things in the Bag of Holding (unless you want them to die), as they learned from the Dork the Ox incident."
+    },
+    {
+      "id": "sent_266",
+      "description": "There is no air in the bag."
+    },
+    {
+      "id": "sent_267",
+      "description": "Q: Do any of your characters have hirelings or henchmen?"
+    },
+    {
+      "id": "sent_268",
+      "description": "Not with them, but they have some servants and guards at their keep."
+    },
+    {
+      "id": "sent_269",
+      "description": "After they saved the kingdom of Emon, Sovereign Uriel Tal'Dorei III gifted the party with a keep constructed for them."
+    },
+    {
+      "id": "sent_270",
+      "description": "It took six months to build."
+    },
+    {
+      "id": "sent_271",
+      "description": "Their first session in 5th edition was figuring out who to hire to care for the keep when they were away."
+    },
+    {
+      "id": "sent_272",
+      "description": "Grog came up with the idea to test the applicants in combat and hire whoever survived."
+    }
+  ],
+  "causal_links": [
+    {
+      "cause": "sent_10",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_53",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_60",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_66",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_70",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_67",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_78",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_82",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_79",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_66",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_46",
+      "effect": "sent_60",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_46",
+      "effect": "sent_53",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_46",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_46",
+      "effect": "sent_65",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_45",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_45",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_45",
+      "effect": "sent_60",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_43",
+      "effect": "sent_89",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_48",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_49",
+      "effect": "sent_50",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_47",
+      "effect": "sent_48",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_49",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_45",
+      "effect": "sent_65",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_49",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_47",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_90",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_66",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_91",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_55",
+      "effect": "sent_60",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_55",
+      "effect": "sent_68",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_81",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_55",
+      "effect": "sent_78",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_55",
+      "effect": "sent_76",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_55",
+      "effect": "sent_64",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_55",
+      "effect": "sent_79",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_55",
+      "effect": "sent_84",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_55",
+      "effect": "sent_72",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_55",
+      "effect": "sent_77",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_55",
+      "effect": "sent_81",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_55",
+      "effect": "sent_82",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_55",
+      "effect": "sent_90",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_55",
+      "effect": "sent_91",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_55",
+      "effect": "sent_111",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_54",
+      "effect": "sent_61",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_54",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_53",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_54",
+      "effect": "sent_60",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_53",
+      "effect": "sent_61",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_53",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_56",
+      "effect": "sent_57",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_53",
+      "effect": "sent_60",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_62",
+      "effect": "sent_64",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_57",
+      "effect": "sent_59",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_57",
+      "effect": "sent_58",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_56",
+      "effect": "sent_58",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_63",
+      "effect": "sent_67",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_60",
+      "effect": "sent_61",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_58",
+      "effect": "sent_60",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_58",
+      "effect": "sent_59",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_60",
+      "effect": "sent_67",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_60",
+      "effect": "sent_64",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_60",
+      "effect": "sent_78",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_60",
+      "effect": "sent_76",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_60",
+      "effect": "sent_77",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_60",
+      "effect": "sent_82",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_60",
+      "effect": "sent_79",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_60",
+      "effect": "sent_111",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_64",
+      "effect": "sent_67",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_64",
+      "effect": "sent_68",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_66",
+      "effect": "sent_67",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_69",
+      "effect": "sent_70",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_65",
+      "effect": "sent_67",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_65",
+      "effect": "sent_79",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_69",
+      "effect": "sent_76",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_69",
+      "effect": "sent_74",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_71",
+      "effect": "sent_72",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_69",
+      "effect": "sent_71",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_72",
+      "effect": "sent_73",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_72",
+      "effect": "sent_74",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_72",
+      "effect": "sent_76",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_72",
+      "effect": "sent_82",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_70",
+      "effect": "sent_72",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_70",
+      "effect": "sent_76",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_70",
+      "effect": "sent_71",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_70",
+      "effect": "sent_73",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_70",
+      "effect": "sent_77",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_70",
+      "effect": "sent_75",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_68",
+      "effect": "sent_71",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_68",
+      "effect": "sent_70",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_68",
+      "effect": "sent_74",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_68",
+      "effect": "sent_76",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_68",
+      "effect": "sent_72",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_68",
+      "effect": "sent_77",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_68",
+      "effect": "sent_69",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_67",
+      "effect": "sent_68",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_68",
+      "effect": "sent_82",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_68",
+      "effect": "sent_79",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_67",
+      "effect": "sent_74",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_68",
+      "effect": "sent_75",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_67",
+      "effect": "sent_70",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_67",
+      "effect": "sent_75",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_67",
+      "effect": "sent_69",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_67",
+      "effect": "sent_73",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_67",
+      "effect": "sent_83",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_73",
+      "effect": "sent_75",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_73",
+      "effect": "sent_78",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_73",
+      "effect": "sent_74",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_73",
+      "effect": "sent_76",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_73",
+      "effect": "sent_82",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_73",
+      "effect": "sent_77",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_74",
+      "effect": "sent_76",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_73",
+      "effect": "sent_83",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_74",
+      "effect": "sent_77",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_74",
+      "effect": "sent_83",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_75",
+      "effect": "sent_77",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_75",
+      "effect": "sent_83",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_75",
+      "effect": "sent_76",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_75",
+      "effect": "sent_111",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_78",
+      "effect": "sent_83",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_76",
+      "effect": "sent_79",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_76",
+      "effect": "sent_77",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_76",
+      "effect": "sent_82",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_77",
+      "effect": "sent_83",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_77",
+      "effect": "sent_78",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_80",
+      "effect": "sent_81",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_76",
+      "effect": "sent_78",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_77",
+      "effect": "sent_84",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_80",
+      "effect": "sent_89",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_80",
+      "effect": "sent_90",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_79",
+      "effect": "sent_84",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_82",
+      "effect": "sent_84",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_77",
+      "effect": "sent_79",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_79",
+      "effect": "sent_82",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_80",
+      "effect": "sent_91",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_79",
+      "effect": "sent_83",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_79",
+      "effect": "sent_85",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_81",
+      "effect": "sent_89",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_81",
+      "effect": "sent_90",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_81",
+      "effect": "sent_91",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_83",
+      "effect": "sent_111",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_87",
+      "effect": "sent_89",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_86",
+      "effect": "sent_89",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_86",
+      "effect": "sent_87",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_85",
+      "effect": "sent_111",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_89",
+      "effect": "sent_90",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_86",
+      "effect": "sent_88",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_86",
+      "effect": "sent_93",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_87",
+      "effect": "sent_88",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_89",
+      "effect": "sent_91",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_89",
+      "effect": "sent_92",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_90",
+      "effect": "sent_91",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_88",
+      "effect": "sent_123",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_96",
+      "effect": "sent_104",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_93",
+      "effect": "sent_94",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_93",
+      "effect": "sent_95",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_93",
+      "effect": "sent_98",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_93",
+      "effect": "sent_97",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_100",
+      "effect": "sent_101",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_100",
+      "effect": "sent_108",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_100",
+      "effect": "sent_103",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_100",
+      "effect": "sent_118",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_100",
+      "effect": "sent_107",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_100",
+      "effect": "sent_105",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_100",
+      "effect": "sent_102",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_100",
+      "effect": "sent_122",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_100",
+      "effect": "sent_119",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_100",
+      "effect": "sent_111",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_100",
+      "effect": "sent_120",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_100",
+      "effect": "sent_116",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_100",
+      "effect": "sent_124",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_97",
+      "effect": "sent_99",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_100",
+      "effect": "sent_121",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_99",
+      "effect": "sent_100",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_97",
+      "effect": "sent_100",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_97",
+      "effect": "sent_98",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_101",
+      "effect": "sent_109",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_101",
+      "effect": "sent_111",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_101",
+      "effect": "sent_110",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_104",
+      "effect": "sent_85",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_101",
+      "effect": "sent_126",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_98",
+      "effect": "sent_99",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_98",
+      "effect": "sent_111",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_106",
+      "effect": "sent_111",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_103",
+      "effect": "sent_109",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_103",
+      "effect": "sent_111",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_107",
+      "effect": "sent_111",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_107",
+      "effect": "sent_109",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_110",
+      "effect": "sent_111",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_111",
+      "effect": "sent_93",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_110",
+      "effect": "sent_125",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_105",
+      "effect": "sent_124",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_105",
+      "effect": "sent_112",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_105",
+      "effect": "sent_126",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_105",
+      "effect": "sent_111",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_109",
+      "effect": "sent_111",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_105",
+      "effect": "sent_125",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_105",
+      "effect": "sent_106",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_105",
+      "effect": "sent_110",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_109",
+      "effect": "sent_110",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_109",
+      "effect": "sent_122",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_109",
+      "effect": "sent_119",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_108",
+      "effect": "sent_110",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_108",
+      "effect": "sent_109",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_116",
+      "effect": "sent_122",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_108",
+      "effect": "sent_111",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_113",
+      "effect": "sent_114",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_117",
+      "effect": "sent_121",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_118",
+      "effect": "sent_119",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_115",
+      "effect": "sent_120",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_117",
+      "effect": "sent_126",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_117",
+      "effect": "sent_119",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_117",
+      "effect": "sent_122",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_117",
+      "effect": "sent_118",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_117",
+      "effect": "sent_120",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_118",
+      "effect": "sent_120",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_118",
+      "effect": "sent_124",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_118",
+      "effect": "sent_122",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_117",
+      "effect": "sent_124",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_118",
+      "effect": "sent_126",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_121",
+      "effect": "sent_122",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_119",
+      "effect": "sent_120",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_118",
+      "effect": "sent_125",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_121",
+      "effect": "sent_125",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_124",
+      "effect": "sent_125",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_124",
+      "effect": "sent_126",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_127",
+      "effect": "sent_141",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_125",
+      "effect": "sent_126",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_122",
+      "effect": "sent_125",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_127",
+      "effect": "sent_146",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_127",
+      "effect": "sent_154",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_127",
+      "effect": "sent_147",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_127",
+      "effect": "sent_159",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_127",
+      "effect": "sent_128",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_127",
+      "effect": "sent_175",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_127",
+      "effect": "sent_133",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_127",
+      "effect": "sent_218",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_127",
+      "effect": "sent_197",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_127",
+      "effect": "sent_201",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_127",
+      "effect": "sent_244",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_127",
+      "effect": "sent_206",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_127",
+      "effect": "sent_213",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_128",
+      "effect": "sent_130",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_128",
+      "effect": "sent_129",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_128",
+      "effect": "sent_132",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_128",
+      "effect": "sent_131",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_127",
+      "effect": "sent_235",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_127",
+      "effect": "sent_259",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_129",
+      "effect": "sent_132",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_133",
+      "effect": "sent_139",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_129",
+      "effect": "sent_130",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_133",
+      "effect": "sent_136",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_133",
+      "effect": "sent_134",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_133",
+      "effect": "sent_135",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_141",
+      "effect": "sent_144",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_146",
+      "effect": "sent_131",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_143",
+      "effect": "sent_144",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_148",
+      "effect": "sent_149",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_146",
+      "effect": "sent_130",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_146",
+      "effect": "sent_129",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_146",
+      "effect": "sent_132",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_147",
+      "effect": "sent_150",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_147",
+      "effect": "sent_148",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_154",
+      "effect": "sent_155",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_147",
+      "effect": "sent_149",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_151",
+      "effect": "sent_153",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_151",
+      "effect": "sent_152",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_159",
+      "effect": "sent_161",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_149",
+      "effect": "sent_195",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_159",
+      "effect": "sent_160",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_157",
+      "effect": "sent_158",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_156",
+      "effect": "sent_158",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_156",
+      "effect": "sent_157",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_163",
+      "effect": "sent_165",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_158",
+      "effect": "sent_145",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_161",
+      "effect": "sent_162",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_159",
+      "effect": "sent_162",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_160",
+      "effect": "sent_162",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_164",
+      "effect": "sent_165",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_160",
+      "effect": "sent_161",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_163",
+      "effect": "sent_166",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_164",
+      "effect": "sent_168",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_165",
+      "effect": "sent_168",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_166",
+      "effect": "sent_168",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_164",
+      "effect": "sent_166",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_168",
+      "effect": "sent_165",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_165",
+      "effect": "sent_166",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_172",
+      "effect": "sent_173",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_175",
+      "effect": "sent_177",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_175",
+      "effect": "sent_176",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_173",
+      "effect": "sent_174",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_168",
+      "effect": "sent_166",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_179",
+      "effect": "sent_180",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_171",
+      "effect": "sent_174",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_179",
+      "effect": "sent_181",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_171",
+      "effect": "sent_172",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_179",
+      "effect": "sent_183",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_176",
+      "effect": "sent_178",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_171",
+      "effect": "sent_173",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_177",
+      "effect": "sent_178",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_184",
+      "effect": "sent_185",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_184",
+      "effect": "sent_187",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_189",
+      "effect": "sent_191",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_190",
+      "effect": "sent_191",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_193",
+      "effect": "sent_195",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_184",
+      "effect": "sent_186",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_193",
+      "effect": "sent_194",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_199",
+      "effect": "sent_200",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_194",
+      "effect": "sent_195",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_197",
+      "effect": "sent_200",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_199",
+      "effect": "sent_210",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_197",
+      "effect": "sent_198",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_197",
+      "effect": "sent_199",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_198",
+      "effect": "sent_210",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_198",
+      "effect": "sent_199",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_198",
+      "effect": "sent_212",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_201",
+      "effect": "sent_202",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_204",
+      "effect": "sent_207",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_201",
+      "effect": "sent_205",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_201",
+      "effect": "sent_203",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_204",
+      "effect": "sent_205",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_204",
+      "effect": "sent_210",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_204",
+      "effect": "sent_214",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_204",
+      "effect": "sent_212",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_203",
+      "effect": "sent_204",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_201",
+      "effect": "sent_204",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_203",
+      "effect": "sent_205",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_200",
+      "effect": "sent_199",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_202",
+      "effect": "sent_203",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_203",
+      "effect": "sent_212",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_205",
+      "effect": "sent_214",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_202",
+      "effect": "sent_204",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_202",
+      "effect": "sent_210",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_205",
+      "effect": "sent_210",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_203",
+      "effect": "sent_207",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_202",
+      "effect": "sent_212",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_207",
+      "effect": "sent_209",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_208",
+      "effect": "sent_209",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_210",
+      "effect": "sent_212",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_208",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_210",
+      "effect": "sent_205",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_206",
+      "effect": "sent_207",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_211",
+      "effect": "sent_212",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_212",
+      "effect": "sent_210",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_206",
+      "effect": "sent_208",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_206",
+      "effect": "sent_209",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_212",
+      "effect": "sent_214",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_213",
+      "effect": "sent_214",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_216",
+      "effect": "sent_217",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_213",
+      "effect": "sent_212",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_218",
+      "effect": "sent_219",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_223",
+      "effect": "sent_224",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_218",
+      "effect": "sent_228",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_218",
+      "effect": "sent_225",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_218",
+      "effect": "sent_222",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_217",
+      "effect": "sent_216",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_218",
+      "effect": "sent_232",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_222",
+      "effect": "sent_224",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_222",
+      "effect": "sent_223",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_218",
+      "effect": "sent_226",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_233",
+      "effect": "sent_234",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_218",
+      "effect": "sent_231",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_235",
+      "effect": "sent_237",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_229",
+      "effect": "sent_230",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_240",
+      "effect": "sent_242",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_241",
+      "effect": "sent_242",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_240",
+      "effect": "sent_243",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_238",
+      "effect": "sent_239",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_239",
+      "effect": "sent_242",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_245",
+      "effect": "sent_250",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_245",
+      "effect": "sent_251",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_239",
+      "effect": "sent_241",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_241",
+      "effect": "sent_243",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_245",
+      "effect": "sent_248",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_247",
+      "effect": "sent_249",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_245",
+      "effect": "sent_249",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_247",
+      "effect": "sent_248",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_248",
+      "effect": "sent_249",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_247",
+      "effect": "sent_251",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_248",
+      "effect": "sent_250",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_248",
+      "effect": "sent_251",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_242",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_250",
+      "effect": "sent_251",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_251",
+      "effect": "sent_252",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_249",
+      "effect": "sent_252",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_249",
+      "effect": "sent_250",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_244",
+      "effect": "sent_251",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_250",
+      "effect": "sent_252",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_244",
+      "effect": "sent_252",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_246",
+      "effect": "sent_247",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_258",
+      "effect": "sent_265",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_253",
+      "effect": "sent_255",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_257",
+      "effect": "sent_265",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_258",
+      "effect": "sent_266",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_254",
+      "effect": "sent_255",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_259",
+      "effect": "sent_260",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_259",
+      "effect": "sent_261",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_257",
+      "effect": "sent_258",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_257",
+      "effect": "sent_266",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_264",
+      "effect": "sent_265",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_265",
+      "effect": "sent_266",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_267",
+      "effect": "sent_268",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_268",
+      "effect": "sent_271",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_269",
+      "effect": "sent_272",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_269",
+      "effect": "sent_268",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_269",
+      "effect": "sent_270",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_271",
+      "effect": "sent_272",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_269",
+      "effect": "sent_271",
+      "strength": "direct"
+    }
+  ],
+  "metadata": {
+    "pre_filter_links": 2249,
+    "post_filter_links": 472,
+    "filter_model": "gpt-5.4-mini"
+  }
+}

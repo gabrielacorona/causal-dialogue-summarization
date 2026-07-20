@@ -1,3 +1,381 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:62b36d6fab1c1e4a07fd840395690fad5e1d481460931023638dac096f1f1660
-size 10291
+{
+  "events": [
+    {
+      "id": "sent_0",
+      "description": "After finishing their audience and deciding there was nothing left to do but prepare for violence, the party settled on a simple plan: sleep, recover, and head into the mines at first light to \u201ckill shit.\u201d Before turning in, Percival tried to use the night to craft a bolo-style trapping arrow, hoping to give the group a clever new tool for the coming fight."
+    },
+    {
+      "id": "sent_1",
+      "description": "The attempt was painstaking and ultimately unsuccessful; despite hours of work and a few near-misses with his fingers, the mechanism never quite came together, and the arrow split apart in his hands."
+    },
+    {
+      "id": "sent_2",
+      "description": "The failure only reinforced the party\u2019s sense that they\u2019d had a miserable day of rolls and needed a fresh start."
+    },
+    {
+      "id": "sent_3",
+      "description": "The group returned to the Iron Hearth Tavern, where Trinket was brought down to the storage area to sleep."
+    },
+    {
+      "id": "sent_4",
+      "description": "Vex fussed over him, making him a makeshift bed out of grain sacks and feeding him meat until the bear was content."
+    },
+    {
+      "id": "sent_5",
+      "description": "The others traded jokes about Scanlan\u2019s recent misadventures with a dwarf whore and then finally went to bed."
+    },
+    {
+      "id": "sent_6",
+      "description": "Matt fast-forwarded through the night, restoring everyone to full health and spell slots, though he noted that underground life had made it hard to tell whether it was truly morning."
+    },
+    {
+      "id": "sent_7",
+      "description": "The next day, the party headed back down into the lower ring of Kraghammer and into the mines proper."
+    },
+    {
+      "id": "sent_8",
+      "description": "The area was still a mess from the previous day\u2019s battle: ichor remained on the ground, miners were cleaning up, and dwarven workers were already back at their labor."
+    },
+    {
+      "id": "sent_9",
+      "description": "The carvers at the entrance recognized the group and stepped aside, clearly under orders from Lord Greyspine."
+    },
+    {
+      "id": "sent_10",
+      "description": "Trinket came along as well, much to Vex\u2019s satisfaction."
+    },
+    {
+      "id": "sent_11",
+      "description": "The party joked that Scanlan should be receiving special treatment as the \u201csnake slayer,\u201d but the dwarves were too busy working to care."
+    },
+    {
+      "id": "sent_12",
+      "description": "Deeper inside, the mine opened into a more active section where the dwarves were trying to carve out new passages and recover from whatever had torn through before."
+    },
+    {
+      "id": "sent_13",
+      "description": "Several doors had been smashed off their hinges, evidence of the creatures\u2019 earlier incursion."
+    },
+    {
+      "id": "sent_14",
+      "description": "The group paused to investigate, but their attempts at tracking and magical analysis went badly."
+    },
+    {
+      "id": "sent_15",
+      "description": "Vex rolled a natural one while trying to find tracks, Keyleth\u2019s aid was poor, and the party collectively stumbled around in a comic display of incompetence, even joking that they were staring at their own footprints and following them in circles."
+    },
+    {
+      "id": "sent_16",
+      "description": "Percival tried to use his map and reason things out, and eventually the party found a supply room guarded by a miner."
+    },
+    {
+      "id": "sent_17",
+      "description": "Inside were the practical tools of the trade\u2014pickaxes, shovels, boards, nails, and other mining equipment\u2014but nothing immediately useful."
+    },
+    {
+      "id": "sent_18",
+      "description": "The map suggested an elevator deeper down, and the group decided that going lower was the obvious move."
+    },
+    {
+      "id": "sent_19",
+      "description": "As they moved toward the elevator, they passed signs of the mine\u2019s recent devastation: collapsed ceilings, rubble blocking off deeper sections, and bodies being hauled out\u2014both dwarven and goblin corpses from the previous attack."
+    },
+    {
+      "id": "sent_20",
+      "description": "Scanlan spat on the goblin dead with gleeful contempt, while the others debated whether to follow the bodies or continue downward."
+    },
+    {
+      "id": "sent_21",
+      "description": "The map clarified that the corpses were being brought up from a spiral staircase leading lower, but the party ultimately stuck with the elevator route."
+    },
+    {
+      "id": "sent_22",
+      "description": "They reached a large wooden platform suspended by chains, operated by two dwarves at a giant iron wheel."
+    },
+    {
+      "id": "sent_23",
+      "description": "When asked if they were truly serious about descending, the party answered yes without hesitation."
+    },
+    {
+      "id": "sent_24",
+      "description": "The dwarves set the mechanism in motion, and the platform began to shudder and lower into the depths of the mine, carrying the adventurers down toward whatever waited below."
+    }
+  ],
+  "causal_links": [
+    {
+      "cause": "sent_2",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_24",
+      "strength": "direct"
+    }
+  ],
+  "metadata": {
+    "pre_filter_links": 126,
+    "post_filter_links": 54,
+    "filter_model": "gpt-5.4-mini"
+  }
+}

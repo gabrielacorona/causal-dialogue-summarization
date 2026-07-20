@@ -1,3 +1,1488 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:59020b860781c335bf99d220baabdd566e77f0a4a84a005344f049a6a4903b81
-size 56339
+{
+  "events": [
+    {
+      "id": "sent_0",
+      "description": "The session resumed with Matt recapping the party\u2019s grim situation in the depths beneath Kraghammer."
+    },
+    {
+      "id": "sent_1",
+      "description": "The heroes had come seeking Lady Kima of Vord, the famed halfling paladin of Bahamut who had vanished after following a vision of evil beneath the city."
+    },
+    {
+      "id": "sent_2",
+      "description": "Their search had led them into the Mithril mines, where they discovered strange tunnels, battled umber hulks, and were ambushed by duergar and an intellect devourer."
+    },
+    {
+      "id": "sent_3",
+      "description": "That creature had attacked Grog directly, reducing his intelligence to zero and leaving the mighty barbarian catatonic and drooling on the cavern floor."
+    },
+    {
+      "id": "sent_4",
+      "description": "Before diving back into the action, the cast reintroduced their characters and joked around in typical fashion, with Grog\u2019s condition becoming the running gag of the moment."
+    },
+    {
+      "id": "sent_5",
+      "description": "Once play resumed, the party rushed to Grog\u2019s side after the fight."
+    },
+    {
+      "id": "sent_6",
+      "description": "They slapped him, examined him, and tried to determine whether he could be saved."
+    },
+    {
+      "id": "sent_7",
+      "description": "Taliesin\u2019s character performed a medical examination and found no obvious physical trauma\u2014no bleeding, no visible injury\u2014just a complete lack of response."
+    },
+    {
+      "id": "sent_8",
+      "description": "The intellect devourer\u2019s remains were inspected as well, revealing a slimy, oversized brain-like creature with strange bestial legs, confirming that the attack had been magical or psionic in nature."
+    },
+    {
+      "id": "sent_9",
+      "description": "The group quickly turned to the question of how to recover Grog."
+    },
+    {
+      "id": "sent_10",
+      "description": "Keyleth admitted she might know a spell that could help, but she would need time to prepare it properly."
+    },
+    {
+      "id": "sent_11",
+      "description": "While they debated what to do, they remembered they still had a duergar prisoner."
+    },
+    {
+      "id": "sent_12",
+      "description": "The captive was a female duergar, badly wounded and barely alive, and Vex, who could speak Undercommon, took charge of the interrogation."
+    },
+    {
+      "id": "sent_13",
+      "description": "The party threatened, intimidated, and generally bullied the prisoner while trying to extract useful information."
+    },
+    {
+      "id": "sent_14",
+      "description": "She revealed that the intellect devourer had \u201ctaken care\u201d of Grog and that he was \u201cdead inside,\u201d though Vex\u2019s insight check confirmed she was lying about Kima\u2019s fate and was mostly trying to torment them."
+    },
+    {
+      "id": "sent_15",
+      "description": "Under pressure, the duergar admitted that Lady Kima was still below, somewhere deeper in the caverns, and that the duergar served a master named K\u2019varn, who ruled these underground chambers and was responsible for the grotesque experiments on flesh and the \u201ccreepy zombie monsters\u201d the party had encountered."
+    },
+    {
+      "id": "sent_16",
+      "description": "She pointed vaguely deeper into the darkness, implying that K\u2019varn lay farther below."
+    },
+    {
+      "id": "sent_17",
+      "description": "The interrogation ended brutally: the party, satisfied they had wrung out what they could, let the duergar die and tumble away over the waterfall into the abyss."
+    },
+    {
+      "id": "sent_18",
+      "description": "With the immediate threat dealt with, the party established a campsite in the cavern and prepared to rest."
+    },
+    {
+      "id": "sent_19",
+      "description": "Scanlan went to the nearby umber hulk corpse and, after some effort, fashioned its head into a grisly warning spike outside the camp."
+    },
+    {
+      "id": "sent_20",
+      "description": "During Keyleth\u2019s watch, she noticed a large, freshly carved symbol on the cavern wall above their camp."
+    },
+    {
+      "id": "sent_21",
+      "description": "Though she couldn\u2019t identify it at first, she carefully copied it onto paper for later study."
+    },
+    {
+      "id": "sent_22",
+      "description": "The symbol turned out to be the holy mark of Bahamut, the Platinum Dragon, and Tiberius recognized it as such."
+    },
+    {
+      "id": "sent_23",
+      "description": "He deduced that it had likely been part of a protective ritual, suggesting that Lady Kima had camped there before them and used the symbol to ward off danger."
+    },
+    {
+      "id": "sent_24",
+      "description": "As the party discussed the meaning of the symbol and K\u2019varn\u2019s name, the ground suddenly rumbled."
+    },
+    {
+      "id": "sent_25",
+      "description": "Loose stones vibrated, and everyone grew tense, fearing another attack."
+    },
+    {
+      "id": "sent_26",
+      "description": "The tremor passed, but it was enough to convince them to wake the others and prepare for whatever might be coming."
+    },
+    {
+      "id": "sent_27",
+      "description": "Tiberius used Prestidigitation to wake the sleeping party with a splash of water, prompting more jokes than gratitude."
+    },
+    {
+      "id": "sent_28",
+      "description": "Once everyone was awake, they confirmed they were all fully healed from the rest and ready to act."
+    },
+    {
+      "id": "sent_29",
+      "description": "Keyleth then prepared to attempt the spell that might restore Grog."
+    },
+    {
+      "id": "sent_30",
+      "description": "Wanting to make the area as safe as possible, she asked Tiberius to help create a protected space, and he agreed."
+    },
+    {
+      "id": "sent_31",
+      "description": "Scanlan provided a bizarrely earnest musical accompaniment, Trinket gave Keyleth a \u201cmassage,\u201d and the group surrounded her with encouragement."
+    },
+    {
+      "id": "sent_32",
+      "description": "She lit incense, drew on the earth around her, and even asked Scanlan to bring out his little idol of Pike so she could feel connected to the cleric\u2019s energy."
+    },
+    {
+      "id": "sent_33",
+      "description": "With the party gathered around her, Keyleth focused on the earth\u2019s vibrations and the natural power of the cavern, channeling druidic energy into Grog\u2019s body in hopes of restoring his mind."
+    },
+    {
+      "id": "sent_34",
+      "description": "The scene ended on a tense, hopeful note as Keyleth completed the ritual and prepared to make the crucial roll to determine whether Grog would recover."
+    },
+    {
+      "id": "sent_35",
+      "description": "The party urged her on, joking and cheering her through the moment, while Matt called for the result."
+    },
+    {
+      "id": "sent_36",
+      "description": "The transcript cuts off just as the outcome is about to be revealed, leaving the fate of Grog\u2019s shattered mind hanging in the balance."
+    }
+  ],
+  "causal_links": [
+    {
+      "cause": "sent_1",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_36",
+      "strength": "direct"
+    }
+  ],
+  "reasons": {
+    "sent_1|sent_2": "Seeking Lady Kima led the heroes into the Mithril mines, where the later discoveries and ambush occurred.",
+    "sent_1|sent_15": "Their search for Kima prompted the interrogation that revealed she was still below in the caverns.",
+    "sent_1|sent_16": "Because Kima was their goal, the duergar\u2019s information pointing deeper toward K\u2019varn is a downstream result of that search.",
+    "sent_1|sent_23": "Since they were seeking Kima, Tiberius\u2019s deduction that she had camped there before them directly relates to and follows from that quest.",
+    "sent_7|sent_9": "Finding no physical trauma led the group to focus on how to recover Grog.",
+    "sent_7|sent_10": "The examination results prompted Keyleth to suggest a restorative spell.",
+    "sent_7|sent_11": "After failing to find a bodily cause, they shifted attention to other options and remembered the prisoner.",
+    "sent_7|sent_29": "The lack of physical injury set up Keyleth\u2019s attempt to restore Grog with magic.",
+    "sent_7|sent_33": "The medical finding that Grog had no visible wounds led Keyleth to channel druidic energy into him to restore his mind.",
+    "sent_7|sent_34": "The examination contributed to the ensuing restoration ritual and its tense setup.",
+    "sent_5|sent_6": "Rushing to Grog\u2019s side directly led the party to slap, examine, and assess whether he could be saved.",
+    "sent_5|sent_7": "Their immediate concern for Grog led to the medical examination that found no physical trauma.",
+    "sent_5|sent_8": "Checking Grog\u2019s condition led them to inspect the intellect devourer\u2019s remains to understand the cause.",
+    "sent_5|sent_9": "Seeing Grog incapacitated caused the group to focus on how to recover him.",
+    "sent_5|sent_10": "Their concern for Grog\u2019s recovery prompted Keyleth to mention a spell that might restore him.",
+    "sent_6|sent_7": "Their attempt to save Grog directly leads to Taliesin examining him medically.",
+    "sent_6|sent_9": "After trying to assess Grog, the group turns to the problem of how to recover him.",
+    "sent_6|sent_10": "Their concern over Grog\u2019s condition prompts Keyleth to mention a spell that might help.",
+    "sent_6|sent_11": "While trying to determine whether Grog could be saved, they shift attention to other options and remember the duergar prisoner.",
+    "sent_6|sent_13": "The effort to find a way to save Grog leads the party to interrogate the prisoner for useful information.",
+    "sent_6|sent_14": "The interrogation begun to help with Grog\u2019s situation produces the duergar\u2019s claim that Grog is 'dead inside'.",
+    "sent_6|sent_15": "Continued questioning under pressure leads the duergar to reveal Kima\u2019s location and K\u2019varn\u2019s role.",
+    "sent_4|sent_5": "The cast\u2019s joking and reintroduction happened as play resumed, leading into the party rushing to Grog\u2019s side.",
+    "sent_4|sent_6": "The running gag about Grog\u2019s condition set up the party\u2019s immediate concern and examination of him.",
+    "sent_4|sent_9": "Joking about Grog\u2019s state did not solve anything, so the group turned to how to recover him.",
+    "sent_4|sent_10": "Their concern over Grog\u2019s condition led Keyleth to mention a spell that might restore him.",
+    "sent_4|sent_29": "The ongoing focus on Grog\u2019s condition led Keyleth to prepare the restorative spell.",
+    "sent_4|sent_31": "The group\u2019s light joking and supportive mood carried into them surrounding Keyleth with encouragement during the ritual.",
+    "sent_4|sent_35": "The joking atmosphere directly continued as the party urged Keyleth on and cheered her through the crucial moment.",
+    "sent_0|sent_1": "The recap explains what the party had come to Kraghammer seeking.",
+    "sent_0|sent_2": "The grim situation being recapped includes their path into the Mithril mines and the battles there.",
+    "sent_0|sent_3": "The recap covers the intellect devourer attack that left Grog catatonic.",
+    "sent_0|sent_4": "The session resuming after the recap leads directly into the cast reintroducing characters and joking.",
+    "sent_3|sent_4": "Grog being catatonic and drooling became the running gag when the cast reintroduced the characters.",
+    "sent_3|sent_5": "After Grog was incapacitated, the party rushed to his side.",
+    "sent_3|sent_6": "His condition prompted them to slap, examine, and assess whether he could be saved.",
+    "sent_3|sent_7": "Because Grog had been mentally reduced to zero, the medical exam found no physical trauma and no response.",
+    "sent_3|sent_8": "The intellect devourer\u2019s attack on Grog led the party to inspect its remains to understand the nature of the assault.",
+    "sent_3|sent_9": "Grog\u2019s incapacitation made the group focus on how to recover him.",
+    "sent_3|sent_10": "Their need to restore Grog led Keyleth to mention a spell that might help.",
+    "sent_3|sent_29": "Since Grog was left catatonic, Keyleth later prepared to attempt the spell to restore him.",
+    "sent_3|sent_33": "Grog\u2019s shattered mind and body were the target of Keyleth\u2019s druidic ritual to restore him.",
+    "sent_3|sent_34": "The ritual was performed in hopes of recovering Grog, leading to the tense roll to determine success.",
+    "sent_3|sent_35": "The party\u2019s concern over Grog\u2019s recovery led them to urge Keyleth on during the ritual.",
+    "sent_3|sent_36": "Because the ritual\u2019s outcome would decide whether Grog recovered, the transcript ends with his fate unresolved.",
+    "sent_12|sent_13": "Vex taking charge of the interrogation directly leads to the party threatening and questioning the prisoner.",
+    "sent_12|sent_14": "The interrogation produces the duergar\u2019s claims about Grog and Kima.",
+    "sent_12|sent_15": "Continued pressure during the interrogation leads the duergar to admit Kima is still below and name K\u2019varn.",
+    "sent_12|sent_16": "Her interrogation responses include pointing deeper into the caverns toward K\u2019varn.",
+    "sent_12|sent_17": "Once the interrogation is finished, the party lets the duergar die and fall away.",
+    "sent_13|sent_14": "Bullying the prisoner directly led her to answer their questions and make claims about Grog and Kima.",
+    "sent_13|sent_15": "The pressure from the interrogation caused the duergar to reveal Kima\u2019s location and K\u2019varn\u2019s identity.",
+    "sent_13|sent_16": "Her interrogation responses included pointing deeper into the caverns, implying K\u2019varn was below.",
+    "sent_13|sent_17": "Once they had extracted the information they wanted, the party ended the interrogation and let her die.",
+    "sent_11|sent_12": "Remembering they still had a duergar prisoner directly leads them to bring the captive in for interrogation.",
+    "sent_11|sent_13": "Once they recall the prisoner, they proceed to threaten and question her.",
+    "sent_11|sent_14": "The interrogation produces her claim that Grog is 'dead inside' and that Kima is still below.",
+    "sent_11|sent_15": "Continued pressure on the prisoner leads her to admit Kima is deeper below and name K'varn.",
+    "sent_11|sent_16": "Her interrogation also leads her to point farther into the caverns toward K'varn.",
+    "sent_11|sent_17": "After extracting information from the prisoner, they end the interrogation by letting her die.",
+    "sent_8|sent_9": "Identifying the intellect devourer as the cause of Grog\u2019s condition led the party to focus on how to recover him.",
+    "sent_8|sent_10": "The confirmed psionic/magical nature of the attack prompted Keyleth to consider a spell as a possible remedy.",
+    "sent_8|sent_11": "After learning the attack\u2019s nature and seeing Grog\u2019s condition, the party shifted to other options and remembered the duergar prisoner.",
+    "sent_8|sent_14": "Inspecting the creature\u2019s remains helped confirm the intellect devourer was responsible for Grog being 'dead inside,' which the prisoner then referenced.",
+    "sent_8|sent_29": "Knowing the attack was magical or psionic supported the decision to have Keyleth attempt a restorative spell for Grog.",
+    "sent_8|sent_33": "The inspection confirmed a psionic/magical assault, which is why Keyleth channeled druidic energy into Grog to restore his mind.",
+    "sent_8|sent_34": "The realization that the attack was psionic/magical set up Keyleth\u2019s restoration ritual and the ensuing roll to see if Grog recovered.",
+    "sent_14|sent_15": "Her confession under pressure directly led to the revelation that Kima was still below and that K\u2019varn ruled the caverns.",
+    "sent_14|sent_16": "After admitting K\u2019varn\u2019s role, she pointed deeper into the darkness, implying his location farther below.",
+    "sent_14|sent_17": "Once she had given the information they wanted, the party ended the interrogation and let her die.",
+    "sent_14|sent_18": "The interrogation\u2019s end and the immediate threat being dealt with allowed the party to set up camp and rest.",
+    "sent_10|sent_29": "Keyleth\u2019s admission that she might know a helpful spell directly leads the party to have her prepare and attempt it.",
+    "sent_10|sent_30": "Because she needs time to prepare the spell, she asks Tiberius to help create a protected space for the casting.",
+    "sent_10|sent_31": "Her decision to prepare the spell prompts the others to support her with music, a massage, and encouragement.",
+    "sent_10|sent_32": "As part of preparing the spell, Keyleth gathers incense and symbolic items to aid the ritual.",
+    "sent_10|sent_33": "Her plan to use the spell leads directly into her channeling druidic energy into Grog to restore his mind.",
+    "sent_10|sent_34": "After preparing and casting the spell, the scene reaches the ritual\u2019s completion and the crucial roll.",
+    "sent_10|sent_35": "The tense casting moment causes the party to urge her on and cheer while Matt calls for the result.",
+    "sent_10|sent_36": "The completed ritual and pending roll lead to the transcript ending before Grog\u2019s fate is revealed.",
+    "sent_9|sent_10": "The question of how to recover Grog leads directly to Keyleth offering a spell that might help.",
+    "sent_9|sent_11": "Debating how to recover Grog prompts the group to remember they still have a duergar prisoner.",
+    "sent_9|sent_29": "Once they focus on recovering Grog, Keyleth prepares to attempt the restorative spell.",
+    "sent_9|sent_30": "Preparing to restore Grog leads Keyleth to ask for a protected space for the casting.",
+    "sent_9|sent_31": "The effort to recover Grog prompts the party to gather around and support Keyleth during the spell.",
+    "sent_9|sent_32": "As part of preparing the recovery ritual, Keyleth uses incense, earth, and Pike's idol.",
+    "sent_9|sent_33": "The recovery attempt culminates in Keyleth channeling druidic energy into Grog to restore his mind.",
+    "sent_9|sent_34": "The attempt to recover Grog leads to the ritual's completion and the crucial roll for his recovery.",
+    "sent_9|sent_35": "After the ritual reaches the roll, the party urges Keyleth on while Matt calls for the result.",
+    "sent_9|sent_36": "The recovery attempt ends with the outcome still unrevealed, leaving Grog's fate in suspense.",
+    "sent_19|sent_18": "Turning the umber hulk corpse into a warning spike helped secure the area, fitting the party\u2019s move to set up camp and rest.",
+    "sent_2|sent_3": "The ambush by the intellect devourer directly led to it attacking Grog and reducing his intelligence to zero.",
+    "sent_2|sent_5": "The fight with the duergar and intellect devourer led the party to rush to Grog\u2019s side afterward.",
+    "sent_2|sent_6": "Because Grog was incapacitated after the attack, the party examined him and tried to see if he could be saved.",
+    "sent_2|sent_8": "The encounter with the intellect devourer led them to inspect its remains to understand what kind of creature had attacked them.",
+    "sent_2|sent_9": "The discovery that Grog had been mentally devastated prompted the group to focus on how to recover him.",
+    "sent_2|sent_11": "While debating Grog\u2019s recovery, they remembered they still had a duergar prisoner to question.",
+    "sent_2|sent_13": "Having the duergar prisoner available led the party to threaten and interrogate her for information.",
+    "sent_2|sent_14": "The interrogation pressure led the prisoner to make claims about Grog and Kima, even if some were lies.",
+    "sent_2|sent_15": "Continued pressure during the interrogation led the duergar to admit Kima was still below and reveal K\u2019varn\u2019s role.",
+    "sent_2|sent_16": "Her admission led her to point deeper into the caverns, implying K\u2019varn\u2019s location.",
+    "sent_2|sent_17": "Once they had extracted the information they could, the party ended the interrogation and let her die.",
+    "sent_2|sent_18": "After the immediate threat was dealt with, the party set up camp and prepared to rest.",
+    "sent_2|sent_19": "Establishing camp led Scanlan to turn the nearby umber hulk corpse into a warning spike outside the camp.",
+    "sent_2|sent_20": "While Keyleth was on watch at the campsite, she noticed the carved symbol on the cavern wall.",
+    "sent_2|sent_21": "Not being able to identify the symbol immediately led her to copy it for later study.",
+    "sent_2|sent_22": "Her copied symbol was later recognized by Tiberius as Bahamut\u2019s holy mark.",
+    "sent_2|sent_23": "Recognizing the symbol led Tiberius to infer it had been part of a protective ritual used by Lady Kima.",
+    "sent_2|sent_24": "The discussion of the symbol and K\u2019varn\u2019s name led into the moment when the ground suddenly rumbled.",
+    "sent_2|sent_25": "The sudden rumble caused everyone to tense up and fear another attack.",
+    "sent_2|sent_26": "Because the tremor made them fear danger, they woke the others and prepared for what might come.",
+    "sent_2|sent_27": "Their decision to wake the others led Tiberius to use Prestidigitation to rouse the sleeping party.",
+    "sent_2|sent_28": "Once everyone was awakened, they confirmed they were healed and ready to act.",
+    "sent_2|sent_29": "Being awake and ready led Keyleth to prepare the spell to restore Grog.",
+    "sent_2|sent_30": "Preparing the spell led her to ask Tiberius to help create a protected space.",
+    "sent_2|sent_31": "Keyleth\u2019s ritual preparation prompted the others to surround her with music, a massage, and encouragement.",
+    "sent_2|sent_32": "The ritual setup led Keyleth to light incense, draw on the earth, and use Pike\u2019s idol as part of the spell.",
+    "sent_2|sent_33": "With the party gathered and the ritual underway, Keyleth channeled druidic energy into Grog.",
+    "sent_2|sent_34": "Channeling the ritual energy led to her completing the rite and preparing for the crucial recovery roll.",
+    "sent_2|sent_35": "The tense ritual moment led the party to urge her on while Matt called for the result.",
+    "sent_2|sent_36": "Calling for the result led directly into the transcript cutting off before the outcome was revealed.",
+    "sent_21|sent_23": "Copying the symbol onto paper enabled later study and interpretation, which led to the deduction about Bahamut and Kima.",
+    "sent_20|sent_21": "Noticing the symbol led Keyleth to copy it down for later study.",
+    "sent_20|sent_22": "Copying and examining the symbol led to its identification as Bahamut's mark.",
+    "sent_20|sent_23": "Recognizing the symbol as Bahamut's mark led Tiberius to infer it was part of a protective ritual and likely Kima's campsite.",
+    "sent_20|sent_24": "The party's discussion of the symbol and K'varn's name followed from Keyleth noticing the symbol.",
+    "sent_15|sent_16": "K\u2019varn\u2019s role as the duergar master and ruler of the chambers leads directly to the implication that he is farther below.",
+    "sent_15|sent_17": "After the interrogation yielded the needed information, the party ended it by letting the duergar die.",
+    "sent_15|sent_18": "Once the interrogation and immediate danger were over, the party set up camp and rested.",
+    "sent_15|sent_24": "The revelation about K\u2019varn\u2019s name is part of what the party discussed before the ground suddenly rumbled.",
+    "sent_16|sent_24": "Her pointing deeper into the caverns led the party to discuss K\u2019varn\u2019s location, which directly set up the later discussion when they were talking about his name.",
+    "sent_16|sent_15": "Her implication that K\u2019varn was farther below is part of the interrogation outcome that culminates in the duergar admitting K\u2019varn rules deeper underground.",
+    "sent_16|sent_17": "After revealing K\u2019varn\u2019s location, the interrogation concluded and the party let the duergar die.",
+    "sent_22|sent_23": "Recognizing the Bahamut symbol lets Tiberius infer it was likely a protective ritual used by Lady Kima.",
+    "sent_22|sent_24": "The party\u2019s discussion of the symbol and K\u2019varn\u2019s name directly leads into the ground rumbling.",
+    "sent_25|sent_26": "The tremor passing prompted the party to wake the others and prepare for what might be coming.",
+    "sent_25|sent_27": "Their decision to wake the sleeping party led Tiberius to use Prestidigitation to do so.",
+    "sent_25|sent_28": "Waking everyone up led to the confirmation that they were rested, healed, and ready to act.",
+    "sent_25|sent_29": "Being awake and ready after the tremor led Keyleth to begin the spell to restore Grog.",
+    "sent_24|sent_25": "The rumble in the ground directly caused the party to tense up and fear another attack.",
+    "sent_24|sent_26": "The tremor passing prompted them to wake the others and prepare for what might come next.",
+    "sent_17|sent_18": "After the interrogation ended and the duergar died, the immediate threat was dealt with, allowing the party to set up camp and rest.",
+    "sent_17|sent_19": "Once the duergar was dead and the area was secure enough to camp, Scanlan could go to the corpse and make the warning spike.",
+    "sent_17|sent_20": "Establishing camp led to Keyleth taking watch, during which she noticed the carved symbol.",
+    "sent_17|sent_24": "The interrogation revealed K\u2019varn\u2019s name and that he was deeper below, which fed into the later discussion that preceded the rumbling.",
+    "sent_17|sent_26": "The ground tremor prompted the party to wake the others and prepare for what might be coming.",
+    "sent_17|sent_27": "Their decision to wake the sleeping party led Tiberius to use Prestidigitation to do so.",
+    "sent_17|sent_28": "Waking the party and letting them rest led to everyone being fully healed and ready to act.",
+    "sent_17|sent_29": "After the rest and once the party was ready, Keyleth prepared to attempt the spell to restore Grog.",
+    "sent_17|sent_30": "Keyleth\u2019s plan to cast the restorative spell led her to ask Tiberius to help create a protected space.",
+    "sent_17|sent_31": "Preparing the ritual prompted the others to surround Keyleth with encouragement and support.",
+    "sent_17|sent_32": "The ritual setup led Keyleth to light incense, draw on the earth, and use Pike\u2019s idol as part of the spell.",
+    "sent_17|sent_33": "The ritual preparations and gathered support culminated in Keyleth channeling druidic energy into Grog.",
+    "sent_17|sent_34": "Keyleth completing the ritual led directly to the tense moment where she prepared to make the crucial roll.",
+    "sent_17|sent_35": "The completed ritual and impending roll prompted the party to urge her on while Matt called for the result.",
+    "sent_17|sent_36": "The crucial roll/result was about to determine Grog\u2019s recovery, which is why the transcript ends with his fate unresolved.",
+    "sent_18|sent_19": "After setting up camp, Scanlan uses the downtime to make a warning spike from the umber hulk corpse.",
+    "sent_18|sent_20": "Establishing camp in the cavern leads to Keyleth\u2019s watch, during which she notices the carved symbol above their camp.",
+    "sent_18|sent_24": "Once camp is established, the party discusses the symbol and K\u2019varn\u2019s name, which is the setup for the ground rumbling.",
+    "sent_18|sent_26": "The tremor passing after they are camped convinces them to wake the others and prepare for what may come.",
+    "sent_18|sent_27": "Their decision to wake the others leads Tiberius to use Prestidigitation to rouse the sleeping party.",
+    "sent_18|sent_28": "Waking the party after camp and rest results in everyone confirming they are healed and ready to act.",
+    "sent_18|sent_29": "Once they are rested and ready, Keyleth prepares to attempt the spell to restore Grog.",
+    "sent_18|sent_30": "Keyleth\u2019s preparation to cast the spell leads her to ask Tiberius to help create a protected space.",
+    "sent_18|sent_31": "The ritual setup prompts the others to support Keyleth with music, a massage, and encouragement.",
+    "sent_18|sent_32": "As part of preparing the ritual, Keyleth lights incense, draws on the earth, and uses Pike\u2019s idol.",
+    "sent_18|sent_33": "The gathered party and ritual preparations enable Keyleth to channel druidic energy into Grog.",
+    "sent_18|sent_34": "Keyleth\u2019s ritual culminates in the tense moment where she completes it and prepares to roll for Grog\u2019s recovery.",
+    "sent_18|sent_35": "The completed ritual and impending roll lead the party to urge her on while Matt calls for the result.",
+    "sent_18|sent_36": "The roll/result moment directly leads to the transcript cutting off before Grog\u2019s fate is revealed.",
+    "sent_26|sent_27": "The tremor prompted them to wake the sleeping party.",
+    "sent_26|sent_28": "Waking the others led to everyone being up and ready to act.",
+    "sent_26|sent_29": "Once the party was awake and ready, Keyleth proceeded to attempt the restorative spell.",
+    "sent_26|sent_30": "Preparing to cast the spell led Keyleth to ask Tiberius for help making the area safe.",
+    "sent_26|sent_31": "As part of preparing the ritual space, the group surrounded Keyleth with encouragement and support.",
+    "sent_26|sent_32": "The ritual setup included incense, earth drawing, and Scanlan's idol of Pike.",
+    "sent_26|sent_33": "After the preparations and support, Keyleth channeled druidic energy into Grog.",
+    "sent_26|sent_34": "Keyleth's ritual culminated in completing the spell and preparing for the crucial roll.",
+    "sent_26|sent_35": "The tense ritual moment led the party to urge her on while Matt called for the result.",
+    "sent_26|sent_36": "The roll/result was about to be revealed, so the scene ended with Grog's fate unresolved.",
+    "sent_27|sent_28": "Waking the sleeping party directly enabled them to finish resting and confirm they were healed and ready.",
+    "sent_27|sent_29": "After waking everyone, Keyleth could proceed with preparing the spell to restore Grog.",
+    "sent_27|sent_30": "Once the party was awake and preparing the ritual, Keyleth asked Tiberius to help make the area safer.",
+    "sent_27|sent_31": "Tiberius waking the party led to everyone being present to support Keyleth with music, massage, and encouragement.",
+    "sent_27|sent_32": "With the party awake and gathered, Keyleth could begin the ritual steps like incense and the Pike idol.",
+    "sent_27|sent_33": "Waking the party allowed them to gather around Keyleth, which enabled her to channel energy into Grog.",
+    "sent_27|sent_34": "The ritual setup after everyone was awakened led to Keyleth completing the ritual and preparing the crucial roll.",
+    "sent_27|sent_35": "Once the ritual reached its tense climax, the party urged her on while Matt called for the result.",
+    "sent_27|sent_36": "The call for the result directly led into the transcript cutting off before the outcome was revealed.",
+    "sent_31|sent_33": "The encouragement and accompaniment helped Keyleth focus and proceed with channeling the ritual energy into Grog.",
+    "sent_31|sent_34": "The group\u2019s support contributed to Keyleth completing the restoration ritual and reaching the point of the crucial roll.",
+    "sent_31|sent_35": "The party surrounding Keyleth with encouragement directly led to them urging her on and cheering during the roll.",
+    "sent_29|sent_30": "Preparing to cast the restorative spell led Keyleth to ask Tiberius to help create a protected space.",
+    "sent_29|sent_31": "Her preparation prompted the others to support her with music, a massage, and encouragement.",
+    "sent_29|sent_32": "As part of getting ready for the spell, Keyleth lit incense and gathered spiritual focus items.",
+    "sent_29|sent_33": "Once prepared, Keyleth channeled druidic energy into Grog to try to restore his mind.",
+    "sent_29|sent_34": "Attempting the spell culminated in her completing the ritual and getting ready for the crucial recovery roll.",
+    "sent_29|sent_35": "The tense spellcasting moment led the party to urge her on while Matt called for the result.",
+    "sent_29|sent_36": "The ritual and impending roll directly set up the unresolved outcome of whether Grog would recover.",
+    "sent_30|sent_31": "Asking Tiberius to help create a protected space led to the party gathering around Keyleth and supporting the ritual.",
+    "sent_30|sent_32": "The effort to make the area safe was part of preparing the ritual space, which included incense, earth-drawing, and Pike\u2019s idol.",
+    "sent_30|sent_33": "Creating the protected space enabled Keyleth to focus and channel druidic energy into Grog during the restoration attempt.",
+    "sent_30|sent_34": "The protected-space preparation was part of the ritual setup that culminated in Keyleth completing the spell and making the crucial roll.",
+    "sent_30|sent_35": "Once the ritual was underway in the protected space, the party encouraged Keyleth through the moment.",
+    "sent_30|sent_36": "The protected-space preparation was part of the sequence leading to the ritual\u2019s unresolved outcome.",
+    "sent_33|sent_34": "Keyleth\u2019s channeling of druidic energy is the ritual step that directly leads to the completion of the spell and the roll to see if Grog recovers.",
+    "sent_33|sent_35": "Her ongoing ritual prompts the party to encourage her while Matt calls for the result.",
+    "sent_33|sent_36": "The ritual\u2019s completion sets up the unresolved outcome, leaving Grog\u2019s recovery in suspense.",
+    "sent_34|sent_35": "After Keyleth completes the ritual, the party encourages her while Matt calls for the result.",
+    "sent_34|sent_36": "Completing the ritual and preparing to roll directly leads to the unresolved moment where the outcome is about to be revealed.",
+    "sent_35|sent_36": "The cheering and urging happen as Keyleth makes the crucial roll, which directly leads into the transcript cutting off before the result is revealed.",
+    "sent_32|sent_33": "Her ritual preparations directly enable Keyleth to focus and channel druidic energy into Grog in the next step.",
+    "sent_32|sent_34": "Lighting incense and gathering the needed focus are part of the ritual that leads to Keyleth completing it and preparing the crucial roll.",
+    "sent_32|sent_35": "Once she begins the ritual, the party responds by urging her on and cheering her through the moment.",
+    "sent_32|sent_36": "The ritual setup leads directly into the unresolved outcome, which is where the transcript cuts off.",
+    "sent_28|sent_29": "After everyone woke up and confirmed they were healed, Keyleth proceeded to prepare the spell to restore Grog.",
+    "sent_28|sent_30": "Being awake and ready allowed Keyleth to ask Tiberius to help create a protected space for the ritual.",
+    "sent_28|sent_31": "Once they were awake and ready, the party gathered around Keyleth to support her with music, encouragement, and a massage.",
+    "sent_28|sent_32": "Their readiness and the start of the ritual led Keyleth to set up incense and other ritual components.",
+    "sent_28|sent_33": "After confirming everyone was healed and ready, Keyleth could channel druidic energy into Grog as part of the restoration attempt.",
+    "sent_28|sent_34": "The party being awake and ready enabled Keyleth to complete the ritual and reach the point of making the crucial roll.",
+    "sent_28|sent_35": "Once the ritual reached its decisive moment, the party urged Keyleth on while Matt called for the result.",
+    "sent_28|sent_36": "The crucial roll and pending outcome led directly to the transcript cutting off before Grog's fate was revealed."
+  }
+}

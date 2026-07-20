@@ -273,7 +273,7 @@ def bfs_path(adj, src, dst, max_d=3):
     q = deque([(src, 0)])
     while q:
         n, d = q.popleft()
-        if d >= max_d:
+        if max_d > 0 and d >= max_d:
             continue
         for nxt in adj.get(n, ()):
             if nxt == dst:
@@ -424,8 +424,11 @@ def align_and_match(summary_text, summary_graph, dialogue_graph,
     r = tp_r / max(len(d_links), 1)
     f1 = 2 * p * r / (p + r) if (p + r) else 0
 
+    k_label = "unbounded" if bfs_depth <= 0 else bfs_depth
+    k_str = "∞" if bfs_depth <= 0 else str(bfs_depth)
+
     result = {
-        "N": max_turn, "bfs_depth": bfs_depth, "margin": MARGIN,
+        "N": max_turn, "bfs_depth": k_label, "margin": MARGIN,
         "summary_chars": len(summary_text),
         "s_sents": len(s_events), "s_links": len(s_links),
         "d_events": len(d_events), "d_links": len(d_links),
@@ -437,7 +440,7 @@ def align_and_match(summary_text, summary_graph, dialogue_graph,
         "f1": round(100 * f1, 1),
     }
 
-    print(f"  N={max_turn} BFS≤{bfs_depth}: "
+    print(f"  N={max_turn} BFS≤{k_str}: "
           f"P={result['precision']}% R={result['recall']}% "
           f"F1={result['f1']}%", flush=True)
 

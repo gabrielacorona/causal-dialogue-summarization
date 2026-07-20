@@ -1,3 +1,864 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:cbf772ae64881e5a231f54294e0c8d53fd9089d2b5a26e875cf67dfdc8d14b49
-size 33576
+{
+  "events": [
+    {
+      "id": "sent_0",
+      "description": "After finishing their audience and deciding there was nothing left to do but prepare for violence, the party settled on a simple plan: sleep, recover, and head into the mines at first light to \u201ckill shit.\u201d Before turning in, Percival tried to use the night to craft a bolo-style trapping arrow, hoping to give the group a clever new tool for the coming fight."
+    },
+    {
+      "id": "sent_1",
+      "description": "The attempt was painstaking and ultimately unsuccessful; despite hours of work and a few near-misses with his fingers, the mechanism never quite came together, and the arrow split apart in his hands."
+    },
+    {
+      "id": "sent_2",
+      "description": "The failure only reinforced the party\u2019s sense that they\u2019d had a miserable day of rolls and needed a fresh start."
+    },
+    {
+      "id": "sent_3",
+      "description": "The group returned to the Iron Hearth Tavern, where Trinket was brought down to the storage area to sleep."
+    },
+    {
+      "id": "sent_4",
+      "description": "Vex fussed over him, making him a makeshift bed out of grain sacks and feeding him meat until the bear was content."
+    },
+    {
+      "id": "sent_5",
+      "description": "The others traded jokes about Scanlan\u2019s recent misadventures with a dwarf whore and then finally went to bed."
+    },
+    {
+      "id": "sent_6",
+      "description": "Matt fast-forwarded through the night, restoring everyone to full health and spell slots, though he noted that underground life had made it hard to tell whether it was truly morning."
+    },
+    {
+      "id": "sent_7",
+      "description": "The next day, the party headed back down into the lower ring of Kraghammer and into the mines proper."
+    },
+    {
+      "id": "sent_8",
+      "description": "The area was still a mess from the previous day\u2019s battle: ichor remained on the ground, miners were cleaning up, and dwarven workers were already back at their labor."
+    },
+    {
+      "id": "sent_9",
+      "description": "The carvers at the entrance recognized the group and stepped aside, clearly under orders from Lord Greyspine."
+    },
+    {
+      "id": "sent_10",
+      "description": "Trinket came along as well, much to Vex\u2019s satisfaction."
+    },
+    {
+      "id": "sent_11",
+      "description": "The party joked that Scanlan should be receiving special treatment as the \u201csnake slayer,\u201d but the dwarves were too busy working to care."
+    },
+    {
+      "id": "sent_12",
+      "description": "Deeper inside, the mine opened into a more active section where the dwarves were trying to carve out new passages and recover from whatever had torn through before."
+    },
+    {
+      "id": "sent_13",
+      "description": "Several doors had been smashed off their hinges, evidence of the creatures\u2019 earlier incursion."
+    },
+    {
+      "id": "sent_14",
+      "description": "The group paused to investigate, but their attempts at tracking and magical analysis went badly."
+    },
+    {
+      "id": "sent_15",
+      "description": "Vex rolled a natural one while trying to find tracks, Keyleth\u2019s aid was poor, and the party collectively stumbled around in a comic display of incompetence, even joking that they were staring at their own footprints and following them in circles."
+    },
+    {
+      "id": "sent_16",
+      "description": "Percival tried to use his map and reason things out, and eventually the party found a supply room guarded by a miner."
+    },
+    {
+      "id": "sent_17",
+      "description": "Inside were the practical tools of the trade\u2014pickaxes, shovels, boards, nails, and other mining equipment\u2014but nothing immediately useful."
+    },
+    {
+      "id": "sent_18",
+      "description": "The map suggested an elevator deeper down, and the group decided that going lower was the obvious move."
+    },
+    {
+      "id": "sent_19",
+      "description": "As they moved toward the elevator, they passed signs of the mine\u2019s recent devastation: collapsed ceilings, rubble blocking off deeper sections, and bodies being hauled out\u2014both dwarven and goblin corpses from the previous attack."
+    },
+    {
+      "id": "sent_20",
+      "description": "Scanlan spat on the goblin dead with gleeful contempt, while the others debated whether to follow the bodies or continue downward."
+    },
+    {
+      "id": "sent_21",
+      "description": "The map clarified that the corpses were being brought up from a spiral staircase leading lower, but the party ultimately stuck with the elevator route."
+    },
+    {
+      "id": "sent_22",
+      "description": "They reached a large wooden platform suspended by chains, operated by two dwarves at a giant iron wheel."
+    },
+    {
+      "id": "sent_23",
+      "description": "When asked if they were truly serious about descending, the party answered yes without hesitation."
+    },
+    {
+      "id": "sent_24",
+      "description": "The dwarves set the mechanism in motion, and the platform began to shudder and lower into the depths of the mine, carrying the adventurers down toward whatever waited below."
+    }
+  ],
+  "causal_links": [
+    {
+      "cause": "sent_0",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_22",
+      "strength": "direct"
+    }
+  ],
+  "reasons": {
+    "sent_0|sent_1": "Percival\u2019s attempt to craft the trapping arrow directly results in the failed mechanism and broken arrow.",
+    "sent_0|sent_2": "The failed crafting attempt contributes to the party feeling they had a miserable day of rolls and wanting a fresh start.",
+    "sent_0|sent_3": "After deciding to sleep and recover, the party returns to the tavern to turn in for the night.",
+    "sent_0|sent_5": "The plan to sleep for the night leads the group to joke around and then go to bed.",
+    "sent_0|sent_6": "Going to bed for the night enables Matt to fast-forward through rest and restore everyone.",
+    "sent_0|sent_7": "Sleeping and recovering overnight sets up the party heading back into the mines the next day.",
+    "sent_1|sent_2": "Percival\u2019s crafting failure directly contributes to the party feeling they had a miserable day and wanting a fresh start.",
+    "sent_1|sent_3": "After the failed attempt, the group returns to the tavern to sleep for the night.",
+    "sent_1|sent_5": "Once Trinket is settled, the others joke around and then go to bed.",
+    "sent_1|sent_6": "Going to bed leads to the night being fast-forwarded and everyone recovering.",
+    "sent_1|sent_7": "After resting through the night, the party heads back into the mines the next day.",
+    "sent_3|sent_4": "Returning to the tavern led directly to Trinket being settled in the storage area, where Vex cared for him.",
+    "sent_3|sent_5": "Once the group was back at the tavern and Trinket was put to sleep, the others relaxed, joked, and then went to bed.",
+    "sent_3|sent_6": "Going to bed at the tavern enabled the night to pass and the party to be restored by morning.",
+    "sent_3|sent_7": "After sleeping and recovering overnight, the party was ready to head back into the mines the next day.",
+    "sent_3|sent_10": "Because Trinket had been brought to sleep at the tavern and then recovered overnight, he was able to come along with the party the next day.",
+    "sent_2|sent_3": "After the failed crafting attempt, the party wraps up for the night and returns to the tavern to sleep.",
+    "sent_2|sent_5": "The miserable crafting failure contributes to the party giving up for the night and going to bed.",
+    "sent_2|sent_6": "Once they go to bed, the night is fast-forwarded and everyone is restored.",
+    "sent_2|sent_7": "The fresh start after the bad rolls leads directly to the party heading back into the mines the next day.",
+    "sent_7|sent_8": "Heading back into the mines leads directly to encountering the aftermath of the previous battle there.",
+    "sent_7|sent_9": "Returning to the mine entrance causes the group to be recognized and allowed through by the carvers.",
+    "sent_7|sent_10": "Going back down into the mines includes Trinket accompanying the party on the trip.",
+    "sent_7|sent_11": "Their arrival in the mines prompts the joking exchange with the dwarves, who are too busy to engage.",
+    "sent_7|sent_12": "Entering the mines proper leads them deeper into the active section where the dwarves are working.",
+    "sent_7|sent_13": "Being in the damaged mine exposes the smashed doors as evidence of the earlier incursion.",
+    "sent_7|sent_14": "Once they are deeper in the mine, the party pauses to investigate the signs they find.",
+    "sent_7|sent_15": "Their attempt to investigate the mine directly results in the failed tracking and magical analysis.",
+    "sent_7|sent_16": "After the failed investigation, Percival uses the map and reasoning to locate the supply room.",
+    "sent_7|sent_18": "Being in the mines and consulting the map leads the group to decide to go lower.",
+    "sent_7|sent_19": "Moving toward the elevator after deciding to descend causes them to pass the devastation and corpses.",
+    "sent_7|sent_20": "Seeing the goblin dead while moving downward prompts Scanlan's contempt and the group's debate about which route to take.",
+    "sent_7|sent_21": "The debate over the bodies versus continuing downward is resolved by the map clarifying the lower route, leading them to stick with the elevator.",
+    "sent_7|sent_22": "Choosing the elevator route brings them to the suspended wooden platform.",
+    "sent_7|sent_23": "Arriving at the platform causes the dwarves to ask if they are serious about descending.",
+    "sent_7|sent_24": "Their confirmation to descend causes the dwarves to activate the mechanism and lower them into the mine.",
+    "sent_5|sent_6": "Joking and then going to bed directly leads to the night passing and everyone being restored.",
+    "sent_5|sent_7": "Going to bed enables the party to wake up and head back into the mines the next day.",
+    "sent_10|sent_3": "Trinket coming along leads directly to the group returning to the tavern and putting him down to sleep.",
+    "sent_10|sent_4": "Once Trinket is brought to the storage area, Vex can fuss over him, make a bed, and feed him.",
+    "sent_10|sent_5": "After settling Trinket, the others joke and then go to bed.",
+    "sent_10|sent_6": "The party going to bed enables the night to pass and their health/spell slots to be restored.",
+    "sent_10|sent_7": "After resting and recovering overnight, the party heads back into the mines the next day.",
+    "sent_6|sent_7": "Fast-forwarding through the night restores the party and advances time to the next day, enabling their return to the mines.",
+    "sent_6|sent_8": "Skipping the night implies morning has arrived, which explains why the mine is active and being cleaned up when they return.",
+    "sent_6|sent_10": "Restoring the night and moving into the next day allows Trinket to accompany the party on the renewed expedition.",
+    "sent_6|sent_12": "The passage of the night leads into the party\u2019s deeper exploration of the mine the following day.",
+    "sent_4|sent_3": "Vex\u2019s fussing over Trinket directly results in him being set up to sleep in the storage area.",
+    "sent_4|sent_5": "Once Trinket is settled and content, the others are able to joke around and then go to bed.",
+    "sent_4|sent_6": "After everyone goes to bed, the night is fast-forwarded and they recover.",
+    "sent_4|sent_10": "Vex making Trinket comfortable leads to him accompanying the party the next day, to her satisfaction.",
+    "sent_8|sent_12": "The messy aftermath of the prior battle leads into the mine being actively repaired and worked on deeper inside.",
+    "sent_8|sent_13": "The battle damage described in the source is the same devastation that results in smashed doors and other signs of incursion.",
+    "sent_8|sent_14": "Seeing the damaged area prompts the party to pause and investigate.",
+    "sent_8|sent_19": "The ongoing cleanup and damage in the area explains why they later pass bodies being hauled out and other signs of devastation.",
+    "sent_9|sent_7": "The carvers stepping aside lets the party proceed into the mines the next day.",
+    "sent_9|sent_8": "Being allowed past the entrance leads them into the mine area where they see the aftermath of the prior battle.",
+    "sent_11|sent_12": "The joke about Scanlan being the 'snake slayer' is part of the party\u2019s banter while moving through the mine, leading into their deeper exploration of the active section.",
+    "sent_11|sent_13": "Their continued descent into the mine brings them to the damaged area where the smashed doors are visible.",
+    "sent_11|sent_14": "Once they reach the deeper section, they pause to investigate the mine\u2019s signs of damage.",
+    "sent_11|sent_15": "The investigation attempt goes badly, producing the failed tracking and magical analysis described here.",
+    "sent_11|sent_16": "After the failed search, Percival uses his map and reasoning to help the party locate the supply room.",
+    "sent_11|sent_18": "Finding the supply room and checking the map leads the group to decide the elevator is the obvious way to go deeper.",
+    "sent_11|sent_19": "Heading toward the elevator causes them to pass the mine\u2019s recent devastation and hauled-out bodies.",
+    "sent_11|sent_20": "Seeing the goblin corpses prompts Scanlan\u2019s contemptuous reaction and the party\u2019s debate about whether to follow the bodies or keep descending.",
+    "sent_11|sent_21": "The debate over the corpses is resolved by the map clarifying the lower route, after which they stick with the elevator.",
+    "sent_11|sent_22": "Choosing the elevator route brings them to the suspended wooden platform operated by dwarves.",
+    "sent_11|sent_23": "Arriving at the platform leads to the dwarves asking if they are serious about descending.",
+    "sent_11|sent_24": "Their affirmative answer causes the dwarves to start the mechanism and lower them into the mine.",
+    "sent_13|sent_14": "The smashed doors are evidence of the earlier incursion, prompting the party to pause and investigate the damage.",
+    "sent_13|sent_19": "The broken doors are part of the same recent devastation that the party later encounters while moving toward the elevator.",
+    "sent_15|sent_16": "Their failed tracking and analysis prompted Percival to rely on his map and reasoning, which led them to find the supply room.",
+    "sent_14|sent_15": "Their failed tracking and magical analysis directly leads to the next beat where Vex rolls poorly and the group stumbles around ineptly.",
+    "sent_14|sent_16": "After the failed investigation, Percival uses the map and reasoning to redirect the search, eventually finding the supply room.",
+    "sent_14|sent_18": "The unsuccessful investigation prompts the party to rely on the map, which points them toward going deeper.",
+    "sent_14|sent_19": "Once they decide to head toward the elevator, they move through the mine and encounter the devastation described here.",
+    "sent_14|sent_20": "The grim signs they encounter while moving onward prompt Scanlan\u2019s reaction and the group\u2019s debate about whether to follow the bodies or keep descending.",
+    "sent_14|sent_21": "The debate over the bodies and route choice is resolved by the map clarifying the staircase, leading them to stick with the elevator.",
+    "sent_14|sent_22": "Choosing the elevator route brings them to the suspended platform operated by dwarves.",
+    "sent_14|sent_23": "Arriving at the elevator platform naturally leads to the dwarves asking if they are serious about descending.",
+    "sent_14|sent_24": "Their affirmative answer causes the dwarves to start the mechanism and lower them into the mine.",
+    "sent_12|sent_13": "The active section is described as the result of the creatures' earlier incursion, which is evidenced by the smashed doors.",
+    "sent_12|sent_14": "Seeing the damaged area and signs of the incursion prompts the party to pause and investigate.",
+    "sent_12|sent_15": "Their investigation attempts go badly, leading directly to the specific failed tracking and analysis described here.",
+    "sent_12|sent_16": "After the failed investigation, Percival uses the map and reasoning to locate the supply room.",
+    "sent_12|sent_18": "The active section and its layout lead the party to consult the map and decide to go deeper.",
+    "sent_12|sent_19": "Moving through the active section naturally brings them past the collapsed ceilings, rubble, and bodies from the earlier devastation.",
+    "sent_18|sent_19": "Deciding to go lower led the party to move toward the elevator, where they encountered the mine\u2019s devastation on the way.",
+    "sent_18|sent_20": "Their decision to continue downward put them in the position to pass the corpses and react to them.",
+    "sent_18|sent_21": "Choosing the lower route set up the later clarification about the spiral staircase and the decision to stick with the elevator.",
+    "sent_18|sent_22": "Going deeper toward the elevator led them to reach the suspended platform operated by dwarves.",
+    "sent_18|sent_23": "Their choice to descend caused the dwarves to ask if they were serious about going down.",
+    "sent_18|sent_24": "Deciding to go lower directly led to the dwarves activating the elevator and lowering the party into the mine.",
+    "sent_16|sent_17": "Percival\u2019s map-and-reasoning led the party to locate the supply room, so its contents are the direct result of that search.",
+    "sent_16|sent_18": "Finding the supply room and consulting the map led the group to identify the elevator route and decide to go lower.",
+    "sent_16|sent_19": "Choosing to head toward the elevator caused them to move through the mine and encounter the devastation along the way.",
+    "sent_16|sent_20": "Their movement toward the elevator brought them to the bodies, prompting Scanlan\u2019s reaction and the debate about whether to follow them.",
+    "sent_16|sent_21": "The map clarification about the spiral staircase came after they were investigating the route and influenced their decision to stick with the elevator.",
+    "sent_16|sent_22": "Deciding to continue downward led them to the elevator platform operated by the dwarves.",
+    "sent_16|sent_23": "Reaching the elevator and being asked if they were serious about descending prompted the party\u2019s affirmative response.",
+    "sent_16|sent_24": "Their decision to descend caused the dwarves to activate the mechanism and lower the platform.",
+    "sent_17|sent_18": "Finding only ordinary mining tools prompted them to rely on the map, which pointed them toward going deeper.",
+    "sent_17|sent_19": "After leaving the supply room and choosing to continue downward, they moved toward the elevator and encountered the devastation along the way.",
+    "sent_17|sent_20": "The sight of the corpses on the route led Scanlan and the others to react and debate whether to follow them or keep descending.",
+    "sent_17|sent_21": "The debate over the bodies was resolved by the map clarifying the spiral staircase, after which they stuck with the elevator route.",
+    "sent_17|sent_22": "Choosing the elevator route led them to the suspended platform operated by dwarves.",
+    "sent_17|sent_23": "Arriving at the elevator prompted the dwarves to ask if they were serious about descending.",
+    "sent_17|sent_24": "Their confirmation that they wanted to descend caused the dwarves to activate the mechanism and lower the platform.",
+    "sent_21|sent_22": "After the map pointed them toward the elevator route, they proceeded to the platform operated by dwarves.",
+    "sent_21|sent_23": "Choosing to stick with the elevator route led to the dwarves asking if they were serious about descending.",
+    "sent_21|sent_24": "Their decision to descend caused the dwarves to start the mechanism and lower the platform into the mine.",
+    "sent_20|sent_21": "Scanlan\u2019s reaction and the group\u2019s debate directly precede the map clarification and their decision to stick with the elevator route.",
+    "sent_20|sent_22": "After deciding to continue downward, they proceed to the elevator platform.",
+    "sent_20|sent_23": "Reaching the elevator leads to the dwarves asking if they are serious about descending.",
+    "sent_20|sent_24": "Their affirmative answer causes the dwarves to start the mechanism and lower them into the mine.",
+    "sent_19|sent_20": "Passing the bodies led Scanlan to react by spitting on the goblin dead, and the group then debated whether to follow them or keep descending.",
+    "sent_19|sent_21": "Seeing the corpses being hauled out prompted the party to use the map to clarify where they came from and decide to stick with the elevator route.",
+    "sent_19|sent_22": "Continuing toward the elevator after passing the devastation brought them to the suspended wooden platform operated by dwarves.",
+    "sent_23|sent_24": "Their affirmative answer prompted the dwarves to start the elevator and lower them into the mine.",
+    "sent_22|sent_23": "Arriving at the elevator platform led directly to the dwarves asking whether the party really wanted to descend.",
+    "sent_22|sent_24": "Once the party confirmed they wanted to go down, the dwarves activated the platform and lowered them into the mine.",
+    "sent_24|sent_7": "The platform descending into the mine directly leads to the party arriving deeper underground the next day.",
+    "sent_24|sent_8": "Descending into the mines puts the party back in the area still marked by the previous battle's aftermath.",
+    "sent_24|sent_12": "Going down the elevator takes them deeper into the mine where the more active section is located.",
+    "sent_24|sent_19": "Their descent toward lower levels leads them past the collapsed ceilings, rubble, and bodies being hauled out.",
+    "sent_24|sent_22": "The lowering platform is the elevator mechanism that brings them to the suspended wooden platform operated by dwarves."
+  }
+}

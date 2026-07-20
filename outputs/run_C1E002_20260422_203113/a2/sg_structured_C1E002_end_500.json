@@ -1,3 +1,1152 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:44893ea1c399fe17a55c84a311c52dedc889c1d115f3ed6fad002bc28a2582d4
-size 45905
+{
+  "events": [
+    {
+      "id": "sent_0",
+      "description": "The party\u2019s cautious advance through the cavern is shattered almost immediately when three crossbow bolts whistle out of the dark and strike Grog, drawing a chorus of startled curses and jokes about his beloved bedding."
+    },
+    {
+      "id": "sent_1",
+      "description": "The ambushers are revealed to be duergar\u2014ashen, grey-skinned dark dwarves\u2014accompanied by a grotesque brain-like creature with claws and limbs like a panther."
+    },
+    {
+      "id": "sent_2",
+      "description": "Vax, already hidden, reacts first by slipping into stealth and preparing to strike if one of the duergar moves."
+    },
+    {
+      "id": "sent_3",
+      "description": "Tiberius, seeing Grog under fire, tries to reposition and casts Stoneskin on himself, while Vex rushes in to get eyes on the attackers."
+    },
+    {
+      "id": "sent_4",
+      "description": "Scanlan turns the battlefield into a nightmare of his own making by casting Stinking Cloud into the duergar\u2019s position, filling the passage with a massive green reek that sends the dwarves into violent coughing fits and retching."
+    },
+    {
+      "id": "sent_5",
+      "description": "The cloud becomes both a tactical barrier and a running joke, with the table gleefully dubbing it an \u201cass cloud\u201d and \u201cpoo cloud.\u201d Percy advances carefully to get a better angle, and Keyleth initially tries to use Wall of Stone in a creative earthbending-style maneuver to crush the enemies, only to be told the spell can\u2019t occupy a creature\u2019s space."
+    },
+    {
+      "id": "sent_6",
+      "description": "She pivots and prepares to attack more directly."
+    },
+    {
+      "id": "sent_7",
+      "description": "The brain creature proves to be the real threat."
+    },
+    {
+      "id": "sent_8",
+      "description": "It emerges from the stinking cloud and assaults Grog\u2019s mind with a psychic attack."
+    },
+    {
+      "id": "sent_9",
+      "description": "Grog fails the Intelligence save badly, takes psychic damage, and then suffers devastating Intelligence damage that drops him instantly unconscious and effectively brain-dead."
+    },
+    {
+      "id": "sent_10",
+      "description": "The table erupts in alarm and disbelief as the barbarian collapses into a catatonic state, his rage unable to protect him from the assault on his mind."
+    },
+    {
+      "id": "sent_11",
+      "description": "The fight then shifts into a desperate effort to finish the brain creature and subdue the duergar."
+    },
+    {
+      "id": "sent_12",
+      "description": "Tiberius steps up and unleashes a glacial blast at the brain monster\u2014soon nicknamed \u201cJeff Lobey\u201d by the table\u2014which freezes it solid and shatters it into a thousand pieces."
+    },
+    {
+      "id": "sent_13",
+      "description": "With the psychic menace gone, Vex lines up a devastating pair of shots, dropping one duergar outright."
+    },
+    {
+      "id": "sent_14",
+      "description": "Percy then moves in and, wanting to leave someone alive for questioning, deliberately shoots another duergar nonlethally but with enough force to incapacitate her."
+    },
+    {
+      "id": "sent_15",
+      "description": "Keyleth follows with a thunderous lightning strike that badly wounds the remaining enemy, while the duergar continue to choke in the cloud."
+    },
+    {
+      "id": "sent_16",
+      "description": "Vax attempts to rush into the stinking cloud and take one hostage, but the magical fumes overwhelm him and end his turn in a fit of gagging."
+    },
+    {
+      "id": "sent_17",
+      "description": "Meanwhile, the surviving duergar, seeing their situation collapse, begin speaking in Undercommon about retreating to \u201cthe master.\u201d Vex, who understands the language, catches the meaning and calls out the warning."
+    },
+    {
+      "id": "sent_18",
+      "description": "Scanlan tries to dispel whatever is affecting Grog, but the spell has no effect; Grog is not magically stunned so much as mentally obliterated."
+    },
+    {
+      "id": "sent_19",
+      "description": "The party realizes they\u2019ll need a restoration effect later, but for now they press the attack."
+    },
+    {
+      "id": "sent_20",
+      "description": "Percy and Keyleth continue to coordinate fire on the last standing duergar."
+    },
+    {
+      "id": "sent_21",
+      "description": "Percy lands a critical shot that leaves one enemy badly maimed but alive, and Keyleth\u2019s lightning finishes the job of softening the target."
+    },
+    {
+      "id": "sent_22",
+      "description": "Vex then steps in and lands the final arrow, knocking the last duergar off the ledge and onto the lower floor."
+    },
+    {
+      "id": "sent_23",
+      "description": "With the battlefield cleared, she shouts a surrender demand in Undercommon."
+    },
+    {
+      "id": "sent_24",
+      "description": "The final enemy, already broken by the party\u2019s assault and the collapse of its allies, drops its weapons and falls to its knees."
+    },
+    {
+      "id": "sent_25",
+      "description": "The session ends on that note of victory and grim urgency: the party has captured one duergar, but Grog remains mentally shattered."
+    },
+    {
+      "id": "sent_26",
+      "description": "Matt closes the episode with the promise that they\u2019ll pick up next week, and the cast spends the outro joking about Grog\u2019s condition, the show\u2019s early success, and the channel\u2019s milestone of reaching a thousand subscribers."
+    },
+    {
+      "id": "sent_27",
+      "description": "The tone shifts from frantic combat to celebratory wrap-up, but the cliffhanger remains stark: the group has won the fight, yet their strongest warrior is still effectively gone."
+    }
+  ],
+  "causal_links": [
+    {
+      "cause": "sent_2",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_27",
+      "strength": "direct"
+    }
+  ],
+  "reasons": {
+    "sent_2|sent_4": "Vax\u2019s stealthy readiness positions him to respond as the battle escalates, but the cloud is caused by Scanlan, not Vax.",
+    "sent_2|sent_5": "His hidden readiness contributes to the party\u2019s coordinated response that follows the ambush and battlefield control.",
+    "sent_2|sent_11": "By preparing to strike, Vax is part of the party\u2019s early combat response that leads into the broader effort to finish the brain creature and duergar.",
+    "sent_2|sent_16": "Vax\u2019s attempt to act aggressively in the cloud later stems from his earlier stealthy combat posture.",
+    "sent_3|sent_4": "Tiberius repositioning and the party coming under attack are part of the combat sequence that leads into Scanlan\u2019s area-control spell.",
+    "sent_3|sent_5": "Once the stinking cloud is in place, the battlefield becomes obscured and the party adjusts their positioning and tactics.",
+    "sent_3|sent_6": "Keyleth\u2019s failed Wall of Stone attempt in the prior sentence directly leads her to pivot to a more direct attack.",
+    "sent_0|sent_1": "The crossbow attack reveals the hidden ambushers as duergar and their ally.",
+    "sent_0|sent_3": "Grog being hit prompts Tiberius to reposition and Vex to move in for a better view.",
+    "sent_0|sent_4": "The ambush and exposed attackers lead Scanlan to respond by casting Stinking Cloud at their position.",
+    "sent_0|sent_5": "The cloud and ongoing attack shape the battlefield, prompting Percy and Keyleth\u2019s follow-up actions.",
+    "sent_0|sent_7": "The initial ambush sets up the later realization that the brain creature is the real threat.",
+    "sent_0|sent_8": "The attack on Grog draws the brain creature into the fight, where it emerges and uses a psychic assault.",
+    "sent_0|sent_10": "Grog being struck and then mentally devastated causes the table\u2019s alarm when he collapses.",
+    "sent_0|sent_11": "The ambush and Grog\u2019s collapse push the party into a desperate effort to end the fight.",
+    "sent_1|sent_7": "Revealing the ambushers as duergar and a brain-like creature sets up the later identification of the brain creature as the main threat.",
+    "sent_1|sent_8": "Once the brain creature is revealed, it can emerge from the cloud and attack Grog.",
+    "sent_1|sent_11": "Identifying the attackers as duergar plus the brain creature leads directly into the party focusing on defeating them.",
+    "sent_1|sent_17": "The revealed duergar are the ones who later speak about retreating to 'the master' when their situation collapses.",
+    "sent_4|sent_5": "The Stinking Cloud creates the choking green barrier described here.",
+    "sent_4|sent_7": "The cloud helps reveal that the brain creature is the main threat.",
+    "sent_4|sent_8": "The brain creature emerges from the Stinking Cloud and attacks Grog.",
+    "sent_4|sent_11": "The clouded battlefield and duergar coughing set up the party\u2019s shift to finishing the brain creature and subduing the duergar.",
+    "sent_4|sent_15": "The duergar are still choking in the cloud while Keyleth attacks.",
+    "sent_4|sent_16": "Vax rushes into the same stinking cloud created by Scanlan and is overwhelmed by it.",
+    "sent_4|sent_17": "The duergar\u2019s collapsing situation is partly caused by being trapped and debilitated by the cloud.",
+    "sent_4|sent_19": "The spell\u2019s effects contribute to the party realizing they need a restoration effect later.",
+    "sent_4|sent_20": "After the cloud weakens the duergar, Percy and Keyleth continue coordinating attacks on the last one.",
+    "sent_4|sent_21": "This follows from the ongoing pressure on the remaining duergar after the cloud has hampered them.",
+    "sent_4|sent_22": "The final arrow comes as part of the party\u2019s continued assault after the cloud has softened the enemies.",
+    "sent_4|sent_23": "Once the battlefield is cleared, Vex can issue the surrender demand.",
+    "sent_4|sent_24": "The surrender demand leads the final enemy to drop its weapons and kneel.",
+    "sent_4|sent_25": "The cleared battlefield and captured duergar produce the session\u2019s victory-and-urgency ending.",
+    "sent_4|sent_27": "The combat\u2019s resolution into victory and the lingering danger to Grog creates the celebratory-but-stark wrap-up tone.",
+    "sent_5|sent_6": "After the Wall of Stone attempt is ruled invalid, Keyleth pivots to a direct attack.",
+    "sent_5|sent_7": "The failed Wall of Stone maneuver and ongoing fight set up the realization that the brain creature is the main threat.",
+    "sent_5|sent_11": "The cloud and failed control attempt contribute to the battle shifting into a focused effort against the brain creature and duergar.",
+    "sent_6|sent_7": "Keyleth\u2019s decision to attack more directly follows her failed Wall of Stone attempt and the need to respond to the real threat.",
+    "sent_6|sent_11": "Her shift to direct offense contributes to the broader transition into a focused effort to eliminate the brain creature and subdue the duergar.",
+    "sent_6|sent_15": "Preparing to attack directly leads into her later lightning strike against the remaining enemy.",
+    "sent_6|sent_20": "Her pivot to direct combat enables the continued coordinated attacks on the last duergar.",
+    "sent_6|sent_21": "Her direct attack posture leads to her later lightning helping finish off the target.",
+    "sent_7|sent_8": "Identifying the brain creature as the real threat leads directly to its attack on Grog.",
+    "sent_7|sent_9": "The brain creature\u2019s psychic assault causes Grog\u2019s failed save and mental collapse.",
+    "sent_7|sent_10": "Grog being mentally devastated causes the table\u2019s alarm and disbelief.",
+    "sent_7|sent_11": "Once the brain creature is recognized as the main threat, the party shifts focus to defeating it and the duergar.",
+    "sent_7|sent_12": "The need to stop the brain creature leads Tiberius to attack and destroy it.",
+    "sent_7|sent_13": "With the psychic menace gone, Vex can safely focus fire on the duergar.",
+    "sent_7|sent_18": "Because the brain creature\u2019s attack mentally obliterated Grog, Scanlan\u2019s dispel fails to help.",
+    "sent_7|sent_19": "The realization that Grog needs restoration later follows from the brain creature\u2019s mental damage.",
+    "sent_7|sent_25": "The brain creature\u2019s defeat and Grog\u2019s lingering condition shape the session\u2019s victory-and-urgency ending.",
+    "sent_7|sent_27": "The cliffhanger that the party won but Grog is still gone is a downstream consequence of the brain creature being the real threat.",
+    "sent_12|sent_13": "Freezing and shattering the brain creature removes the psychic threat, enabling Vex to attack the remaining duergar.",
+    "sent_12|sent_11": "Destroying the brain monster resolves the main danger and shifts the fight into cleanup against the duergar.",
+    "sent_12|sent_14": "Once the brain creature is gone, the party can focus on subduing the duergar, allowing Percy to shoot one nonlethally.",
+    "sent_12|sent_15": "The brain creature\u2019s destruction clears the way for the party to continue pressuring the remaining enemies, including Keyleth\u2019s follow-up lightning.",
+    "sent_12|sent_17": "With the psychic menace eliminated and the fight collapsing, the surviving duergar decide to retreat and speak about going to 'the master'.",
+    "sent_12|sent_19": "Killing the brain creature leads the party to continue the attack while recognizing Grog will need restoration later.",
+    "sent_12|sent_20": "After the brain monster is destroyed, Percy and Keyleth keep coordinating fire on the last duergar.",
+    "sent_12|sent_21": "The removal of the brain creature lets the party concentrate damage on the remaining duergar, leading to Percy\u2019s critical shot and Keyleth\u2019s follow-up.",
+    "sent_12|sent_22": "Continued pressure on the last duergar after the brain creature\u2019s death results in Vex landing the finishing arrow.",
+    "sent_12|sent_23": "Once the battlefield is cleared after the brain creature is destroyed, Vex can issue a surrender demand.",
+    "sent_12|sent_24": "The party\u2019s assault after the brain creature is gone and the enemies are broken causes the final duergar to surrender.",
+    "sent_12|sent_25": "Killing the brain creature is a key step in winning the fight, leading to the session ending in victory but with Grog still shattered.",
+    "sent_12|sent_27": "The brain creature\u2019s destruction contributes to the combat victory that sets up the celebratory wrap-up, though Grog\u2019s condition remains unresolved.",
+    "sent_13|sent_14": "Once the brain creature is gone, Vex\u2019s shot helps reduce the remaining duergar, enabling Percy to follow up on another enemy.",
+    "sent_13|sent_15": "Vex\u2019s kill on one duergar leaves the fight narrowed to the remaining enemies, setting up Keyleth\u2019s follow-up attack.",
+    "sent_13|sent_17": "Dropping one duergar contributes to the collapsing enemy position that prompts the survivors to consider retreat.",
+    "sent_13|sent_19": "Vex\u2019s successful shot is part of the continued offensive that leads the party to keep pressing the attack.",
+    "sent_13|sent_20": "By removing one duergar, Vex helps clear the way for Percy and Keyleth to coordinate on the last standing enemy.",
+    "sent_13|sent_21": "Vex\u2019s attack weakens the duergar force, allowing the remaining target to be further softened by Percy and Keyleth.",
+    "sent_13|sent_22": "Vex\u2019s shot knocks the last duergar off the ledge, directly leading to the enemy being displaced.",
+    "sent_13|sent_23": "With the battlefield cleared after Vex\u2019s shot, she can issue the surrender demand.",
+    "sent_13|sent_24": "Vex\u2019s final arrow and the cleared battlefield leave the last enemy broken and ready to surrender.",
+    "sent_13|sent_25": "Vex\u2019s kill contributes to the party\u2019s victory state described in the session-ending summary.",
+    "sent_13|sent_27": "Vex\u2019s successful attack is part of the fight\u2019s resolution, which leads into the celebratory wrap-up and victory tone.",
+    "sent_9|sent_10": "Grog\u2019s psychic damage and collapse directly cause the table\u2019s alarm and disbelief.",
+    "sent_9|sent_11": "His incapacitation shifts the party\u2019s focus from protecting Grog to finishing the brain creature and subduing the duergar.",
+    "sent_9|sent_18": "Because Grog is mentally obliterated rather than magically stunned, Scanlan\u2019s dispel attempt fails.",
+    "sent_9|sent_19": "The failed dispel and Grog\u2019s condition lead the party to conclude they\u2019ll need restoration later.",
+    "sent_9|sent_25": "Grog remaining mentally shattered is part of the session\u2019s ending state after his collapse.",
+    "sent_9|sent_27": "His continued incapacitation is the cliffhanger that keeps the victory from feeling complete.",
+    "sent_8|sent_9": "The psychic attack directly causes Grog\u2019s failed save, psychic damage, and mental collapse.",
+    "sent_8|sent_10": "Grog being psychically assaulted and dropping unconscious causes the table\u2019s alarm and disbelief.",
+    "sent_8|sent_11": "The brain creature\u2019s attack on Grog escalates the fight into a focused effort to destroy it and mop up the duergar.",
+    "sent_8|sent_12": "Once the brain creature attacks Grog, the party responds by targeting and destroying that monster.",
+    "sent_8|sent_18": "Because the attack leaves Grog mentally shattered rather than magically stunned, Scanlan\u2019s dispel fails.",
+    "sent_8|sent_19": "Grog\u2019s condition and the failed dispel lead the party to realize they will need restoration later.",
+    "sent_8|sent_25": "The psychic attack on Grog is the reason the session ends with him still mentally shattered.",
+    "sent_8|sent_27": "Grog\u2019s psychic devastation contributes to the cliffhanger that the party won the fight but their strongest warrior is still effectively gone.",
+    "sent_11|sent_12": "The shift to finishing the brain creature is directly followed by Tiberius attacking and destroying it.",
+    "sent_11|sent_13": "Once the brain creature is gone, Vex can safely focus fire on the duergar.",
+    "sent_11|sent_14": "The ongoing effort to subdue the duergar leads Percy to shoot one nonlethally for questioning.",
+    "sent_11|sent_15": "The attack on the remaining duergar continues with Keyleth\u2019s lightning strike.",
+    "sent_11|sent_16": "As part of the push to subdue the duergar, Vax rushes in to try to take one hostage.",
+    "sent_11|sent_17": "The collapsing fight causes the surviving duergar to talk about retreating, which Vex notices.",
+    "sent_11|sent_19": "After the brain creature is dealt with and Grog\u2019s condition is understood, the party decides to keep pressing the attack.",
+    "sent_11|sent_20": "The effort to subdue the duergar continues with Percy and Keyleth coordinating fire on the last one.",
+    "sent_11|sent_21": "Continued pressure on the last duergar results in Percy\u2019s critical shot and Keyleth\u2019s follow-up.",
+    "sent_11|sent_22": "The coordinated assault on the last standing duergar leads to Vex landing the final arrow.",
+    "sent_11|sent_23": "Once the battlefield is cleared, Vex can issue a surrender demand.",
+    "sent_11|sent_24": "Vex\u2019s surrender demand and the party\u2019s assault cause the final enemy to drop its weapons and kneel.",
+    "sent_11|sent_25": "The fight\u2019s resolution into victory and the capture of a duergar, alongside Grog\u2019s condition, leads to the session-ending note.",
+    "sent_11|sent_27": "The combat\u2019s conclusion sets up the celebratory wrap-up while leaving Grog\u2019s condition as the cliffhanger.",
+    "sent_14|sent_17": "Percy\u2019s nonlethal incapacitation helps collapse the duergar\u2019s position, contributing to their retreat talk and warning about 'the master'.",
+    "sent_14|sent_20": "By leaving one duergar alive but incapacitated, Percy helps set up the party\u2019s continued coordinated attacks on the remaining enemy.",
+    "sent_14|sent_21": "Percy\u2019s shot is part of the coordinated fire that badly maims the last standing duergar.",
+    "sent_14|sent_22": "Percy\u2019s nonlethal takedown contributes to reducing the duergar force, enabling Vex to finish off the last enemy.",
+    "sent_14|sent_23": "Once Percy has incapacitated an enemy and the battlefield is nearly cleared, the party can demand surrender in Undercommon.",
+    "sent_14|sent_24": "Percy\u2019s incapacitation of one duergar is part of the assault that breaks the enemy\u2019s resistance and leads the final enemy to surrender.",
+    "sent_14|sent_25": "Percy\u2019s decision to leave a duergar alive directly contributes to the party ending with a captured duergar.",
+    "sent_14|sent_27": "Percy\u2019s nonlethal shot helps produce the victory state described in the wrap-up, where the party has won the fight and captured one duergar.",
+    "sent_10|sent_18": "Grog\u2019s catatonic state prompts Scanlan to try a spell to fix or remove the effect.",
+    "sent_10|sent_19": "Once they see Grog is mentally shattered and not easily restored, the party decides to keep fighting for now.",
+    "sent_10|sent_25": "Grog collapsing into a catatonic state contributes directly to the session\u2019s grim ending and the note that he remains mentally shattered.",
+    "sent_10|sent_27": "His collapse is part of why the wrap-up keeps the cliffhanger focused on the party winning but losing their strongest warrior.",
+    "sent_17|sent_24": "Vex\u2019s warning about the duergar retreating to 'the master' helps prompt the final enemy\u2019s surrender once the party hears the retreat talk and the battle is collapsing.",
+    "sent_17|sent_25": "The warning about retreat to 'the master' is part of the collapsing fight that leads into the session\u2019s end state, where the party has won but still faces the Grog cliffhanger.",
+    "sent_17|sent_27": "The retreat warning contributes to the battle\u2019s resolution and the lingering urgency at the end of the fight.",
+    "sent_20|sent_21": "Their coordinated fire directly continues the attack on the last standing duergar, softening and maiming it.",
+    "sent_20|sent_22": "By continuing to pressure the final duergar, Percy and Keyleth help set up Vex\u2019s finishing shot.",
+    "sent_20|sent_23": "Once the last duergar is knocked away and the battlefield is cleared, Vex can issue the surrender demand.",
+    "sent_20|sent_24": "The coordinated attacks on the last duergar break its resistance, causing it to drop its weapons and surrender.",
+    "sent_20|sent_25": "Their continued assault helps bring the fight to a close, leading to the captured duergar and the victory state.",
+    "sent_20|sent_27": "The coordinated attacks contribute to clearing the battlefield, which enables the shift from combat to celebratory wrap-up.",
+    "sent_18|sent_19": "Scanlan\u2019s failed dispel shows Grog\u2019s condition is not magical, leading the party to conclude they\u2019ll need restoration later.",
+    "sent_18|sent_25": "The failed attempt to fix Grog contributes to the outcome that the fight ends with Grog still mentally shattered.",
+    "sent_18|sent_27": "Scanlan\u2019s inability to cure Grog helps establish the lingering cliffhanger that the party has won but their strongest warrior is still effectively gone.",
+    "sent_15|sent_17": "Keyleth\u2019s lightning helps collapse the duergar\u2019s position, prompting the surviving duergar to consider retreat and speak about going to the master.",
+    "sent_15|sent_20": "Her lightning strike badly wounds the remaining enemy, enabling Percy and Keyleth to keep coordinating attacks on that last duergar.",
+    "sent_15|sent_21": "The lightning strike softens the target, directly setting up Percy\u2019s critical shot and the continued focus fire.",
+    "sent_15|sent_22": "By weakening the last duergar, Keyleth\u2019s attack contributes to Vex being able to finish it off.",
+    "sent_15|sent_23": "Once the battlefield is cleared by the party\u2019s attacks, Vex can safely issue the surrender demand.",
+    "sent_15|sent_24": "Keyleth\u2019s damage helps break the final enemy\u2019s resistance, contributing to its surrender after the party\u2019s assault.",
+    "sent_15|sent_25": "Her attack is part of the sequence that clears the fight, leading to the captured duergar and the battle\u2019s end state.",
+    "sent_15|sent_27": "The combat actions, including Keyleth\u2019s strike, culminate in the party winning the fight and moving into the celebratory wrap-up.",
+    "sent_16|sent_17": "Vax\u2019s failed attempt to enter the cloud leaves the surviving duergar able to retreat and speak about going to \u201cthe master,\u201d which Vex then notices.",
+    "sent_16|sent_19": "After Vax is overwhelmed by the cloud, the party continues the fight and recognizes they\u2019ll need restoration later.",
+    "sent_16|sent_20": "Vax\u2019s failed hostage attempt does not end the combat, so the party keeps focusing fire on the remaining duergar.",
+    "sent_16|sent_21": "The ongoing attack on the last duergar follows from the failed rush into the cloud and the continued melee around the remaining enemy.",
+    "sent_16|sent_22": "Vax\u2019s attempt to move through the cloud is part of the sequence of actions that keeps pressure on the last duergar, leading into the final arrow that knocks it down.",
+    "sent_16|sent_23": "Once the battlefield is cleared after the duergar are driven back, Vex can issue the surrender demand.",
+    "sent_16|sent_24": "The surrender demand and the party\u2019s overwhelming assault cause the final enemy to drop its weapons and kneel.",
+    "sent_16|sent_25": "Vax\u2019s failed attempt is part of the broader fight that ends with the party capturing a duergar and Grog still shattered.",
+    "sent_16|sent_27": "The failed rush into the cloud is one of the combat beats that contributes to the eventual victory-and-cliffhanger wrap-up.",
+    "sent_19|sent_20": "Realizing Grog needs restoration later does not stop the party from continuing to attack, leading directly into Percy and Keyleth coordinating fire.",
+    "sent_19|sent_21": "Pressing the attack results in Percy and Keyleth continuing their coordinated assault, including the critical shot and lightning follow-up.",
+    "sent_19|sent_22": "The continued offensive weakens the last duergar enough for Vex to finish it with the final arrow.",
+    "sent_19|sent_23": "Once the party keeps pressing the attack and clears the battlefield, Vex can issue the surrender demand.",
+    "sent_19|sent_24": "The surrender demand and the party's assault leave the final enemy broken, causing it to drop its weapons and kneel.",
+    "sent_19|sent_25": "The realization about needing restoration later, combined with the ongoing attack, contributes to the fight ending with victory but Grog still shattered.",
+    "sent_19|sent_27": "The need for restoration later and the decision to keep fighting feed into the ending state where the group wins but Grog remains effectively gone.",
+    "sent_21|sent_22": "Percy and Keyleth\u2019s coordinated attacks weaken the last duergar, enabling Vex to finish it with the final arrow.",
+    "sent_21|sent_23": "Once the battlefield is cleared by Percy and Keyleth\u2019s attacks, Vex can safely issue the surrender demand.",
+    "sent_21|sent_24": "The final enemy is already broken by the party\u2019s assault, which leads it to drop its weapons and surrender.",
+    "sent_21|sent_25": "Percy and Keyleth\u2019s attacks contribute to clearing the battlefield, setting up the victory state described here.",
+    "sent_21|sent_27": "The successful takedown of the last duergar contributes to the fight ending and the tone shifting into wrap-up.",
+    "sent_24|sent_25": "The enemy\u2019s surrender directly results in the fight ending with the party having captured one duergar, which is stated in the session-ending summary.",
+    "sent_24|sent_26": "Once the final enemy falls to its knees and the battle is effectively over, the episode can close into the outro and wrap-up joking.",
+    "sent_24|sent_27": "The enemy\u2019s surrender clears the battlefield and leads into the post-fight celebratory tone and victory cliffhanger.",
+    "sent_23|sent_24": "Her surrender demand is directed at the remaining enemy, prompting it to drop its weapons and kneel.",
+    "sent_23|sent_25": "The surrender demand contributes to the fight ending with a captured duergar and the party\u2019s victory.",
+    "sent_23|sent_27": "Her surrender demand helps bring combat to a close, leading into the post-fight celebratory wrap-up.",
+    "sent_26|sent_27": "Closing the episode and joking in the outro directly leads into the wrap-up tone and cliffhanger summary.",
+    "sent_22|sent_23": "Knocking the last duergar off the ledge clears the battlefield, enabling Vex to issue the surrender demand.",
+    "sent_22|sent_24": "Vex\u2019s surrender demand follows the final enemy being knocked down and helps prompt the enemy to drop its weapons and kneel.",
+    "sent_22|sent_25": "The last duergar\u2019s defeat completes the fight, leading to the session\u2019s victory-and-urgency wrap-up.",
+    "sent_22|sent_27": "The cleared battlefield and enemy surrender set up the transition from combat to celebratory wrap-up.",
+    "sent_27|sent_25": "The celebratory wrap-up and lingering cliffhanger described here are the direct result of the fight ending with one duergar captured and Grog still mentally shattered.",
+    "sent_27|sent_26": "The episode\u2019s end-of-session outro follows from the combat having concluded, leading into Matt\u2019s closing remarks and the cast\u2019s joking wrap-up.",
+    "sent_25|sent_26": "The session ending on victory and Grog\u2019s condition leads directly into Matt closing the episode and the cast\u2019s outro jokes.",
+    "sent_25|sent_27": "The captured duergar and Grog\u2019s mental devastation are the cliffhanger state that produces the celebratory wrap-up with an unresolved loss."
+  }
+}

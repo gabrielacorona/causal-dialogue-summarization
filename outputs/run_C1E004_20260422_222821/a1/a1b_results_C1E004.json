@@ -1,3 +1,32 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:730842dbc6bad9c02c95018feaba1b98f5fbe5014ade82de7f0cd06bb770cb18
-size 442
+[
+  {
+    "N": 250,
+    "chars": 6486,
+    "words": 1057,
+    "chars_per_turn": 25.9
+  },
+  {
+    "N": 500,
+    "chars": 7876,
+    "words": 1314,
+    "chars_per_turn": 15.8
+  },
+  {
+    "N": 700,
+    "chars": 8680,
+    "words": 1423,
+    "chars_per_turn": 12.4
+  },
+  {
+    "N": 1000,
+    "chars": 7195,
+    "words": 1186,
+    "chars_per_turn": 7.2
+  },
+  {
+    "N": 3417,
+    "chars": 6622,
+    "words": 1097,
+    "chars_per_turn": 1.9
+  }
+]

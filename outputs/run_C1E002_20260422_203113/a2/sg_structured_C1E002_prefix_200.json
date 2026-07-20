@@ -1,3 +1,1540 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:5eb3895863220b9554945f48160cec8fa31b947c873f5edbc7a6a5f48a5fea65
-size 57165
+{
+  "events": [
+    {
+      "id": "sent_0",
+      "description": "The episode opens with the cast settling back into the campaign by revisiting each character\u2019s backstory in a rapid-fire, theatrical montage."
+    },
+    {
+      "id": "sent_1",
+      "description": "Grog is introduced as a towering, ale-loving barbarian whose defining moment came when he spared an elderly gnome and was punished for it, only to be saved by Pike, the cleric who became his closest friend."
+    },
+    {
+      "id": "sent_2",
+      "description": "Keyleth\u2019s story follows: a sheltered half-elven druid of the Ashari air tribe, burdened by the expectations of leadership and sent on the Aramente, a journey meant to prove her worth as a future headmaster."
+    },
+    {
+      "id": "sent_3",
+      "description": "Percy\u2019s grim history is then laid out\u2014once a noble of Whitestone, he survived the Briarwoods\u2019 violent coup, lost his family, and emerged from trauma with a burning desire for vengeance and a newly imagined firearm."
+    },
+    {
+      "id": "sent_4",
+      "description": "Scanlan\u2019s introduction leans into his vanity and charm, presenting him as a traveling bard with a tragic past and a lifelong search for love, especially among his own people."
+    },
+    {
+      "id": "sent_5",
+      "description": "Tiberius Stormwind follows, a proud red dragonborn sorcerer from Draconia who grew restless in the confines of guild life, discovered a hidden chamber of lore, and set out into the world in pursuit of legendary artifacts."
+    },
+    {
+      "id": "sent_6",
+      "description": "Vax\u2019ildan and Vex\u2019ahlia are then framed as outsiders shaped by divided heritage and abandonment: twins who fled elven indifference, lost their mother and home to dragonfire, and learned to survive through stealth, skill, and mutual reliance."
+    },
+    {
+      "id": "sent_7",
+      "description": "After the character introductions, the cast shifts into the practical business of the stream\u2014charity announcements, subscriber goals, and a reminder that Ashley/Pike is absent for the week."
+    },
+    {
+      "id": "sent_8",
+      "description": "Matt explains that donations for 826 LA will be coming soon, and the group jokes around while the audience is encouraged to subscribe for a chance at a signed prize."
+    },
+    {
+      "id": "sent_9",
+      "description": "Once the housekeeping is done, Matt recaps the previous session: the party had been hired by Allura Vysoren to find Lady Kima of Vord, a halfling paladin who vanished while investigating a dark presence beneath Kraghammer."
+    },
+    {
+      "id": "sent_10",
+      "description": "The group had descended into the dwarven city, caused and survived assorted chaos, and eventually reached the Greyspine Mines, where goblins and ogres erupted from below."
+    },
+    {
+      "id": "sent_11",
+      "description": "The party discovered the creatures were fleeing something worse\u2014a strange naga-hydra abomination\u2014and defeated it, with Scanlan landing the final blow using lightning."
+    },
+    {
+      "id": "sent_12",
+      "description": "The scene resumes in the aftermath of that battle."
+    },
+    {
+      "id": "sent_13",
+      "description": "Miners and workers gather around the heroes, praising them and arguing over the details of the fight, until Lord Nostoc Greyspine arrives with his guards and cuts through the celebration."
+    },
+    {
+      "id": "sent_14",
+      "description": "He acknowledges that the party has proven themselves and asks them to return to his office."
+    },
+    {
+      "id": "sent_15",
+      "description": "The group follows, still buzzing from combat and banter."
+    },
+    {
+      "id": "sent_16",
+      "description": "Keyleth is still poisoned from the fight, and Vex helps her recover by casting Protection from Poison, allowing Keyleth to shake off the lingering effects."
+    },
+    {
+      "id": "sent_17",
+      "description": "The party debates whether to follow Nostoc immediately or keep exploring the mine, but the promise of answers\u2014and possibly more ale\u2014wins out."
+    },
+    {
+      "id": "sent_18",
+      "description": "Back in Greyspine\u2019s office, Nostoc is blunt and guarded."
+    },
+    {
+      "id": "sent_19",
+      "description": "He makes it clear that dwarves do not need outside help, but he does confirm that Lady Kima went down into the mines and has not been seen since."
+    },
+    {
+      "id": "sent_20",
+      "description": "He offers the party a contract: investigate the source of the incursions, determine where the creatures are coming from, and eliminate them."
+    },
+    {
+      "id": "sent_21",
+      "description": "In exchange, he promises free access to the mines, official clearance from the Carvers, and a substantial reward\u201425,000 gold pieces plus 250 gold per beast scalp."
+    },
+    {
+      "id": "sent_22",
+      "description": "The party presses him for more information, especially about whether Kima might still be alive, and Nostoc admits that if she is anywhere, it is probably in the mines."
+    },
+    {
+      "id": "sent_23",
+      "description": "He also reveals that the foreman, Hieris, has handled previous cleanups and may know more about the creatures."
+    },
+    {
+      "id": "sent_24",
+      "description": "The negotiation turns into a small ritual of dwarven hospitality when Percy insists that a deal should be sealed with a drink."
+    },
+    {
+      "id": "sent_25",
+      "description": "Nostoc reluctantly agrees to \u201ca sip\u201d of the ale barrel the party brought him."
+    },
+    {
+      "id": "sent_26",
+      "description": "Vax takes advantage of the moment, pouring drinks for everyone while playing a flute tune to accompany the toast."
+    },
+    {
+      "id": "sent_27",
+      "description": "Nostoc is visibly unimpressed by the gnomish music, but the performance earns Vax an inspiration die, and the party successfully stretches the moment into a proper contract toast."
+    },
+    {
+      "id": "sent_28",
+      "description": "They joke about the ale\u2019s age and quality, ask about the brand, and briefly revisit the name \u201cBalgus,\u201d which seems to be connected to the drink."
+    },
+    {
+      "id": "sent_29",
+      "description": "The mood is light, but the underlying purpose remains serious: they have a job, a lead on Kima, and a deeper mystery beneath the mountain."
+    },
+    {
+      "id": "sent_30",
+      "description": "Before leaving, the party asks for a short rest, and Matt allows them to recover outside the office."
+    },
+    {
+      "id": "sent_31",
+      "description": "Scanlan performs a \u201csong of rest,\u201d turning the healing into a ridiculous slow jam that the others play along with."
+    },
+    {
+      "id": "sent_32",
+      "description": "During the rest, Keyleth uses her investigation to ask around about Hieris, and the clues lead her to a secondary building on the outskirts of the mining facility, about 200 yards from the main property."
+    },
+    {
+      "id": "sent_33",
+      "description": "The group heads there together rather than splitting up, and when they knock, the door opens to reveal Hieris: a friendly, portly dwarf with a chinstrap beard, a ruddy nose, and a leather apron."
+    },
+    {
+      "id": "sent_34",
+      "description": "He greets them warmly and asks what he can do for them, setting up the next stage of the investigation."
+    }
+  ],
+  "causal_links": [
+    {
+      "cause": "sent_0",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_34",
+      "strength": "direct"
+    }
+  ],
+  "reasons": {
+    "sent_0|sent_1": "The opening montage revisits Grog\u2019s backstory as part of the character introductions.",
+    "sent_0|sent_2": "The montage continues by introducing Keyleth\u2019s backstory.",
+    "sent_0|sent_3": "The montage then lays out Percy\u2019s history.",
+    "sent_0|sent_4": "The backstory sequence includes Scanlan\u2019s introduction.",
+    "sent_0|sent_5": "The montage proceeds to Tiberius\u2019s backstory.",
+    "sent_0|sent_6": "The character recap continues with Vax and Vex\u2019s shared backstory.",
+    "sent_0|sent_7": "After the backstory montage, the cast shifts to stream housekeeping.",
+    "sent_2|sent_7": "After the character backstory montage, the episode shifts to housekeeping and stream announcements.",
+    "sent_2|sent_8": "The housekeeping segment includes charity and subscription announcements following the character introductions.",
+    "sent_1|sent_7": "After the character backstory montage, the stream shifts to housekeeping and announcements.",
+    "sent_1|sent_8": "The post-introduction housekeeping includes charity and subscription announcements.",
+    "sent_3|sent_7": "Percy\u2019s backstory is one of the character introductions, which leads into the stream\u2019s housekeeping segment after all introductions are finished.",
+    "sent_3|sent_9": "The backstory montage ends and the episode then moves into Matt\u2019s recap of the previous session.",
+    "sent_4|sent_7": "After Scanlan\u2019s introduction and the other character montages, the episode moves on to stream housekeeping and announcements.",
+    "sent_4|sent_8": "The introduction segment leads into Matt\u2019s charity and subscription announcements.",
+    "sent_5|sent_7": "After Tiberius\u2019s backstory is introduced, the episode moves on from character introductions to stream housekeeping.",
+    "sent_5|sent_8": "The end of the character-introduction segment leads into the charity/subscriber announcements and audience callouts.",
+    "sent_5|sent_9": "Once the opening backstory montage finishes, Matt recaps the previous session.",
+    "sent_6|sent_7": "After Vax and Vex\u2019s backstory is presented, the episode moves on to the stream housekeeping and Pike\u2019s absence.",
+    "sent_6|sent_8": "The character-introduction montage leads into the charity/subscriber announcements and audience callouts.",
+    "sent_6|sent_9": "Once the opening backstory segment ends, Matt recaps the previous session.",
+    "sent_8|sent_9": "The housekeeping segment ends, which directly leads into Matt recapping the previous session.",
+    "sent_10|sent_11": "Reaching the Greyspine Mines leads directly into the battle where the creatures emerge and are defeated.",
+    "sent_10|sent_12": "Arriving at the mines and the ensuing chaos sets up the immediate aftermath described here.",
+    "sent_10|sent_13": "The fight at the mines causes miners and workers to gather around the heroes afterward.",
+    "sent_10|sent_16": "The battle at the mines leaves Keyleth poisoned, which prompts Vex to heal her.",
+    "sent_10|sent_17": "After reaching the mines and surviving the fight, the party is in position to decide whether to keep exploring or follow Nostoc.",
+    "sent_10|sent_18": "The events at the mines lead to Lord Nostoc bringing the party into his office for a discussion.",
+    "sent_10|sent_19": "Being at Greyspine and dealing with the mine incursions leads Nostoc to confirm Kima went into the mines.",
+    "sent_10|sent_20": "The mine attack/incursion is what prompts Nostoc to offer the party a contract to investigate and eliminate the source.",
+    "sent_10|sent_21": "Nostoc's offer of a contract naturally includes the promised access, clearance, and reward.",
+    "sent_10|sent_22": "Once the contract is on the table, the party presses Nostoc for more information about Kima.",
+    "sent_10|sent_23": "The discussion about the mine problem leads Nostoc to mention Hieris as someone with relevant knowledge.",
+    "sent_10|sent_24": "The negotiation over the mine contract leads Percy to insist on sealing the deal with a drink.",
+    "sent_10|sent_25": "Percy's drink ritual prompts Nostoc to reluctantly agree to a sip of the ale.",
+    "sent_10|sent_26": "Nostoc agreeing to the drink creates the moment Vax uses to pour drinks and play music.",
+    "sent_10|sent_27": "Vax's toast performance follows from him pouring drinks and playing for the group.",
+    "sent_10|sent_28": "The toast and ale-sharing lead the party to joke about the drink and revisit the name Balgus.",
+    "sent_10|sent_29": "After the contract discussion and toast, the party now has a job and a lead, which is summarized here.",
+    "sent_10|sent_30": "Leaving the office and the preceding negotiations leads the party to request a short rest.",
+    "sent_10|sent_31": "The short rest directly leads Scanlan to perform his song of rest.",
+    "sent_10|sent_32": "The rest gives Keyleth time to investigate Hieris and find the secondary building.",
+    "sent_10|sent_33": "Finding Hieris's location leads the group to go there and knock on his door.",
+    "sent_10|sent_34": "Opening the door to Hieris leads to his greeting them and asking how he can help.",
+    "sent_9|sent_10": "The recap of being hired to find Kima follows from the prior session\u2019s events in the mines, which the summary then continues with the party descending into Kraghammer and reaching Greyspine Mines.",
+    "sent_9|sent_11": "The mission to find Kima leads into the recap of the party\u2019s deeper descent and the battle with the creatures in the mines.",
+    "sent_9|sent_12": "The recap of the previous session directly sets up the scene resuming in the aftermath of that battle.",
+    "sent_9|sent_13": "The aftermath of the battle causes miners and workers to gather around the heroes and praise them.",
+    "sent_9|sent_14": "Lord Nostoc\u2019s arrival and interruption of the celebration leads him to address the party and ask them to come to his office.",
+    "sent_9|sent_15": "Nostoc\u2019s request to meet in his office causes the group to follow him.",
+    "sent_9|sent_17": "Being taken to Nostoc\u2019s office and hearing his initial stance leads the party to debate whether to leave immediately or keep exploring.",
+    "sent_9|sent_18": "Following Nostoc into his office directly leads to the scene being described there.",
+    "sent_9|sent_19": "Nostoc\u2019s guarded conversation in the office leads him to confirm Kima\u2019s disappearance in the mines.",
+    "sent_9|sent_20": "After confirming the situation, Nostoc offers the party a contract to investigate and eliminate the source of the incursions.",
+    "sent_9|sent_21": "The contract offer is followed by the promised compensation and access terms.",
+    "sent_9|sent_22": "The party\u2019s questions about Kima prompt Nostoc to admit she is probably still in the mines.",
+    "sent_9|sent_23": "Their pressing for more information leads Nostoc to mention Hieris as someone who may know more.",
+    "sent_9|sent_24": "The negotiation over the contract leads Percy to insist on sealing the deal with a drink.",
+    "sent_9|sent_25": "Percy\u2019s request for a drink causes Nostoc to reluctantly agree to a sip of the ale.",
+    "sent_9|sent_26": "Nostoc\u2019s agreement to drink creates the moment Vax uses to pour drinks and play music for the toast.",
+    "sent_9|sent_27": "Vax\u2019s performance and the shared toast lead to the contract being successfully sealed.",
+    "sent_9|sent_28": "The toast and ale-sharing naturally lead the group to joke about the drink and revisit its name.",
+    "sent_9|sent_29": "The completed negotiation and toast leave the party with a job, a lead on Kima, and a deeper mystery.",
+    "sent_9|sent_30": "Once the contract business is done, the party asks for a short rest before leaving.",
+    "sent_9|sent_31": "The granted rest leads Scanlan to perform his song of rest while the others recover.",
+    "sent_9|sent_32": "During the rest, Keyleth\u2019s investigation into Hieris leads her to the secondary building.",
+    "sent_9|sent_33": "Keyleth\u2019s clues about Hieris lead the group to the building where he is found.",
+    "sent_9|sent_34": "Finding Hieris and knocking on his door leads to his warm greeting and the start of the next investigation stage.",
+    "sent_7|sent_8": "After the introductions, the stream moves into housekeeping and announcements.",
+    "sent_7|sent_9": "The housekeeping being done enables Matt to recap the previous session.",
+    "sent_11|sent_12": "Defeating the naga-hydra directly leads into the aftermath scene.",
+    "sent_11|sent_13": "The battle's end causes miners and workers to gather and praise the heroes.",
+    "sent_11|sent_16": "The fight left Keyleth poisoned, prompting Vex to cure her.",
+    "sent_11|sent_17": "After the battle and meeting Nostoc, the party debates their next move.",
+    "sent_11|sent_18": "The party is taken to Nostoc's office after the battle, where the negotiation continues.",
+    "sent_11|sent_19": "Nostoc's guarded discussion follows from the party confronting him after the battle.",
+    "sent_11|sent_20": "Once the situation is discussed, Nostoc offers the party a contract to handle the incursions.",
+    "sent_11|sent_21": "The contract offer is immediately followed by the promised compensation and access.",
+    "sent_11|sent_22": "The party's questions about Kima lead Nostoc to clarify her likely location.",
+    "sent_11|sent_23": "Their request for more information prompts Nostoc to mention Hieris.",
+    "sent_11|sent_24": "The negotiation leads Percy to insist on sealing the deal with a drink.",
+    "sent_11|sent_25": "Percy's request causes Nostoc to agree to a sip of ale.",
+    "sent_11|sent_26": "Nostoc's acceptance of the drink creates the opening for Vax to pour and play music.",
+    "sent_11|sent_27": "Vax's performance and the toast result in the contract being properly sealed.",
+    "sent_11|sent_28": "The toast and ale-sharing prompt the group to joke about the drink and its name.",
+    "sent_11|sent_29": "The completed negotiation leaves them with a job, a lead, and a mystery to pursue.",
+    "sent_11|sent_30": "After the contract discussion, the party asks for a short rest before leaving.",
+    "sent_11|sent_31": "Granting the rest allows Scanlan to perform his song of rest.",
+    "sent_11|sent_32": "During the rest, Keyleth investigates Hieris and finds his location.",
+    "sent_11|sent_33": "The clues about Hieris lead the group to his building and to meeting him.",
+    "sent_11|sent_34": "Meeting Hieris directly follows from finding and approaching him.",
+    "sent_17|sent_18": "Choosing to follow Nostoc immediately leads the party to go back to Greyspine\u2019s office.",
+    "sent_17|sent_30": "After deciding to follow Nostoc, they later ask for a short rest before leaving the office.",
+    "sent_17|sent_15": "The decision to follow Nostoc immediately causes the group to head to his office.",
+    "sent_14|sent_15": "Being asked to return to Nostoc\u2019s office causes the party to follow him there.",
+    "sent_14|sent_18": "Following Nostoc to his office directly leads to the scene being back in Greyspine\u2019s office.",
+    "sent_14|sent_19": "Once in the office, Nostoc speaks and confirms Kima\u2019s presence in the mines.",
+    "sent_14|sent_20": "His acknowledgment of their competence leads into him offering them the contract.",
+    "sent_14|sent_21": "The contract offer is the immediate follow-up to his recognition of their proven abilities.",
+    "sent_14|sent_22": "After the contract is offered, the party presses him for more details about Kima.",
+    "sent_14|sent_23": "Their questions prompt Nostoc to reveal that Hieris may know more.",
+    "sent_14|sent_24": "The negotiation over the contract leads Percy to insist on sealing the deal with a drink.",
+    "sent_14|sent_25": "Percy\u2019s insistence on a drink causes Nostoc to reluctantly agree to a sip.",
+    "sent_14|sent_26": "Nostoc\u2019s agreement to drink creates the moment Vax uses to pour drinks and play music.",
+    "sent_14|sent_27": "Vax\u2019s performance and the toast follow from him pouring drinks during the drink ritual.",
+    "sent_14|sent_28": "The toast and shared drinks lead the group into joking about the ale and its brand.",
+    "sent_14|sent_29": "After the contract toast and joking, the scene settles on the fact that they now have a job and a lead.",
+    "sent_14|sent_30": "Once the office business is done, the party asks for a short rest before leaving.",
+    "sent_14|sent_31": "Granting the short rest enables Scanlan\u2019s song of rest during the healing.",
+    "sent_14|sent_32": "The rest gives Keyleth time to investigate Hieris and trace him to the secondary building.",
+    "sent_14|sent_33": "Keyleth\u2019s clues about Hieris lead the group to go to the building and find him there.",
+    "sent_14|sent_34": "Opening the door to Hieris directly leads to his greeting and invitation to help.",
+    "sent_12|sent_13": "The battle\u2019s aftermath leads directly to miners gathering around the heroes and Lord Nostoc arriving.",
+    "sent_12|sent_14": "Once Nostoc arrives after the battle, he acknowledges the party and asks them to come to his office.",
+    "sent_12|sent_15": "Nostoc\u2019s request to meet in his office causes the group to follow him.",
+    "sent_12|sent_16": "The fight left Keyleth poisoned, so the aftermath includes Vex curing her lingering condition.",
+    "sent_12|sent_17": "After the battle and Nostoc\u2019s arrival, the party has to decide whether to follow him or keep exploring.",
+    "sent_12|sent_18": "Following Nostoc to his office leads to the conversation resuming there.",
+    "sent_12|sent_19": "In the office discussion after the battle, Nostoc confirms Kima went into the mines.",
+    "sent_12|sent_20": "The post-battle meeting with Nostoc leads him to offer the party a contract to investigate the incursions.",
+    "sent_12|sent_21": "His contract offer is followed by the promised payment and access terms.",
+    "sent_12|sent_22": "Once the contract discussion begins, the party presses Nostoc for more information about Kima.",
+    "sent_12|sent_23": "That same questioning prompts Nostoc to mention Hieris as someone who may know more.",
+    "sent_12|sent_24": "The negotiation after the battle turns into a toast when Percy insists on sealing the deal with a drink.",
+    "sent_12|sent_25": "Percy\u2019s insistence on a drink causes Nostoc to agree to sample the ale.",
+    "sent_12|sent_26": "Nostoc\u2019s acceptance of the drink creates the moment Vax uses to pour drinks and play music.",
+    "sent_12|sent_27": "Vax\u2019s performance during the toast leads to the party successfully turning it into a contract toast.",
+    "sent_12|sent_28": "The toast and drinking prompt the group to joke about the ale and revisit the name Balgus.",
+    "sent_12|sent_29": "After the battle, contract, and toast, the party\u2019s situation is summarized as having a job and a lead.",
+    "sent_12|sent_30": "Once the office meeting is done, the party asks for a short rest before leaving.",
+    "sent_12|sent_31": "The requested rest leads Scanlan to perform his song of rest.",
+    "sent_12|sent_32": "During the rest after the battle, Keyleth investigates Hieris and finds a lead to his building.",
+    "sent_12|sent_33": "Keyleth\u2019s investigation leads the group to Hieris\u2019s building and to meeting him there.",
+    "sent_12|sent_34": "The group\u2019s arrival at Hieris\u2019s door causes him to greet them and ask how he can help.",
+    "sent_15|sent_18": "Following Nostoc to his office directly leads into the office conversation.",
+    "sent_15|sent_19": "Once in the office, Nostoc explains Kima\u2019s status and the situation in the mines.",
+    "sent_15|sent_20": "The office discussion leads Nostoc to offer the party a contract.",
+    "sent_15|sent_21": "The contract offer is immediately followed by the reward and access terms.",
+    "sent_15|sent_22": "After hearing the offer, the party presses Nostoc for more details about Kima.",
+    "sent_15|sent_23": "That questioning prompts Nostoc to reveal that Hieris may know more.",
+    "sent_15|sent_24": "The negotiation\u2019s progress leads Percy to insist on sealing the deal with a drink.",
+    "sent_15|sent_25": "Percy\u2019s request causes Nostoc to agree to a sip of ale.",
+    "sent_15|sent_26": "Nostoc\u2019s agreement creates the opening for Vax to pour drinks and play music.",
+    "sent_15|sent_27": "Vax\u2019s performance leads to the toast being formalized and earns him inspiration.",
+    "sent_15|sent_28": "The toast and shared drinks prompt the group to joke about the ale and its name.",
+    "sent_15|sent_29": "After the contract toast, the party\u2019s situation is clarified as a job with a lead and mystery.",
+    "sent_15|sent_30": "Once the office business is done, the party asks for a short rest before leaving.",
+    "sent_15|sent_31": "The short rest leads Scanlan to perform his song of rest during healing.",
+    "sent_15|sent_32": "During the rest, Keyleth investigates Hieris and finds his location.",
+    "sent_15|sent_33": "Finding Hieris\u2019s location leads the group to head there and knock on his door.",
+    "sent_15|sent_34": "Opening the door to Hieris leads to his greeting and the next stage of the investigation.",
+    "sent_16|sent_17": "Vex\u2019s healing of Keyleth helps the party recover, which contributes to their decision-making and readiness before debating their next move.",
+    "sent_16|sent_30": "Once Keyleth is cured and the immediate aftermath settles, the party is able to ask for a short rest before continuing.",
+    "sent_16|sent_31": "The short rest directly enables Scanlan\u2019s song of rest during the healing period.",
+    "sent_16|sent_32": "Recovering from the fight and resting gives Keyleth time to investigate Hieris and gather clues.",
+    "sent_13|sent_14": "Nostoc arriving and cutting through the celebration directly leads to him acknowledging the party and asking them to return to his office.",
+    "sent_13|sent_15": "After Nostoc asks them to come to his office, the group follows him.",
+    "sent_13|sent_16": "The aftermath of the fight leaves Keyleth poisoned, which prompts Vex to cast Protection from Poison.",
+    "sent_13|sent_17": "Being summoned by Nostoc and moving into the office scene leads to the party debating whether to stay or follow him immediately.",
+    "sent_13|sent_18": "Following Nostoc to his office directly results in the scene shifting to him being blunt and guarded there.",
+    "sent_13|sent_19": "Once in the office, Nostoc explains Kima's status and confirms she went into the mines.",
+    "sent_13|sent_20": "Nostoc's discussion with the party leads him to offer them a contract to investigate and eliminate the incursions.",
+    "sent_13|sent_21": "The contract offer is followed by the promised compensation and access terms.",
+    "sent_13|sent_22": "The party pressing Nostoc for more details leads him to admit Kima is probably in the mines.",
+    "sent_13|sent_23": "Their questions about the situation prompt Nostoc to mention Hieris as someone who may know more.",
+    "sent_13|sent_24": "The negotiation over the contract leads Percy to insist on sealing the deal with a drink.",
+    "sent_13|sent_25": "Percy's request for a drink causes Nostoc to reluctantly agree to a sip of the ale.",
+    "sent_13|sent_26": "Once Nostoc agrees to drink, Vax uses the moment to pour drinks and play music for the toast.",
+    "sent_13|sent_27": "Vax's performance and the toast lead to the contract being successfully sealed and him earning inspiration.",
+    "sent_13|sent_28": "The toast and shared drinks prompt the group to joke about the ale and revisit the name Balgus.",
+    "sent_13|sent_29": "The completed negotiation and toast leave the party with a job, a lead on Kima, and a deeper mystery.",
+    "sent_13|sent_30": "After the office negotiation, the party asks for a short rest before leaving.",
+    "sent_13|sent_31": "The granted short rest leads Scanlan to perform his song of rest during healing.",
+    "sent_13|sent_32": "During the rest, Keyleth investigates Hieris and the clues lead her to his building.",
+    "sent_13|sent_33": "Keyleth's investigation and the group's decision to follow the clue lead them to Hieris's location and reveal him at the door.",
+    "sent_13|sent_34": "Finding Hieris at the building leads to his warm greeting and the next stage of the investigation.",
+    "sent_18|sent_19": "Nostoc being blunt and guarded directly leads into him refusing outside help while confirming Kima\u2019s disappearance.",
+    "sent_18|sent_20": "His guarded stance and discussion with the party lead to him offering them a contract to investigate the incursions.",
+    "sent_18|sent_21": "The contract offer is followed by the promised compensation and access terms.",
+    "sent_18|sent_22": "Because Nostoc is answering their questions, the party presses him for more information about Kima.",
+    "sent_18|sent_23": "The ongoing exchange prompts Nostoc to add that Hieris may know more about the creatures.",
+    "sent_18|sent_24": "His guarded negotiation sets up Percy\u2019s insistence on sealing the deal with a drink.",
+    "sent_20|sent_21": "The contract offer is immediately followed by the promised compensation and access terms.",
+    "sent_20|sent_22": "Once the contract is offered, the party presses for more information about Kima and the mines.",
+    "sent_20|sent_23": "The discussion about the contract leads Nostoc to share that Hieris may know more.",
+    "sent_20|sent_24": "The negotiation over the contract prompts Percy to insist it be sealed with a drink.",
+    "sent_20|sent_29": "The contract offer results in the party having a job and a lead on Kima, which the summary notes as the underlying purpose.",
+    "sent_19|sent_20": "Nostoc\u2019s confirmation that Kima is likely in the mines leads directly into his offer of a contract to investigate the incursions and eliminate them.",
+    "sent_19|sent_21": "After confirming Kima\u2019s situation and the mine threat, he offers rewards and access as part of the contract terms.",
+    "sent_19|sent_22": "His admission that Kima is probably in the mines prompts the party to press him for more information about her survival.",
+    "sent_19|sent_23": "The discussion about Kima and the mine threat leads Nostoc to mention Hieris as someone who may know more.",
+    "sent_22|sent_23": "Nostoc\u2019s admission prompts him to add that Hieris may know more about the creatures.",
+    "sent_22|sent_24": "The party\u2019s questioning and negotiation continue into Percy insisting the deal be sealed with a drink.",
+    "sent_22|sent_29": "His confirmation about Kima being in the mines reinforces the party\u2019s lead and the larger mystery.",
+    "sent_23|sent_32": "Nostoc\u2019s mention that Hieris may know more prompts Keyleth to investigate him, leading to clues about his location.",
+    "sent_23|sent_33": "The clues about Hieris\u2019s location lead the party to the secondary building where they find him.",
+    "sent_23|sent_34": "Finding Hieris causes the next interaction, where he greets them and the investigation continues.",
+    "sent_25|sent_26": "Nostoc agreeing to a sip creates the opening for Vax to pour drinks and start the toast.",
+    "sent_25|sent_27": "His agreement to drink enables the toast sequence, which leads to the performance being part of the contract ritual.",
+    "sent_25|sent_28": "The shared drinking/toast prompts the group to joke about the ale and discuss its brand.",
+    "sent_25|sent_29": "The completed toast and drink negotiation leave the party with a formal job and lead on Kima, setting up the next step.",
+    "sent_25|sent_30": "Once the contract talk is done, the party asks for a short rest before leaving.",
+    "sent_21|sent_22": "The promised reward and contract prompt the party to press Nostoc for more information about Kima and the mines.",
+    "sent_21|sent_23": "As part of the contract discussion, Nostoc provides additional leads, including that Hieris may know more.",
+    "sent_21|sent_24": "The offer of payment and access leads into the negotiation, where Percy pushes to seal the deal with a drink.",
+    "sent_21|sent_29": "The contract terms create the party\u2019s job and establish the ongoing mystery beneath the mountain.",
+    "sent_26|sent_27": "Vax\u2019s flute-playing and pouring drinks directly contribute to the toast being completed and the moment becoming a proper contract toast.",
+    "sent_26|sent_28": "The shared drinking and toast prompt the group to joke about the ale and discuss its brand, including the name Balgus.",
+    "sent_26|sent_29": "The successful toast and negotiation leave the party with a job and a lead, preserving the serious purpose beneath the light mood.",
+    "sent_27|sent_28": "The toast and flute performance naturally lead the group into joking about the ale\u2019s age, quality, and name.",
+    "sent_27|sent_29": "The successful toast and light banter leave the party with a job, a lead on Kima, and the broader mystery in focus.",
+    "sent_27|sent_30": "After the contract toast and negotiation, the party asks for a short rest before leaving.",
+    "sent_24|sent_25": "Percy\u2019s insistence on sealing the deal with a drink directly prompts Nostoc to agree to a sip of the ale barrel.",
+    "sent_24|sent_26": "Once Nostoc agrees to drink, Vax uses the moment to pour drinks and play music for the toast.",
+    "sent_24|sent_27": "Vax\u2019s pouring and flute performance leads to the toast being formalized and earns him inspiration.",
+    "sent_24|sent_28": "The shared drinking toast naturally leads the party to joke about the ale and discuss its brand and name.",
+    "sent_24|sent_29": "The toast and negotiation conclude with the party recognizing they now have a job and a lead, preserving the serious purpose of the meeting.",
+    "sent_28|sent_29": "The joking about the ale and Balgus helps complete the toast/negotiation, leading into the settled understanding that they now have a job and a lead.",
+    "sent_28|sent_30": "After the toast and discussion, the party is ready to leave, prompting them to ask for a short rest before moving on.",
+    "sent_30|sent_31": "The short rest enables Scanlan\u2019s song of rest during the healing period.",
+    "sent_30|sent_32": "Taking the rest gives Keyleth time to investigate and ask around about Hieris.",
+    "sent_30|sent_33": "Keyleth\u2019s investigation during the rest leads the group to Hieris\u2019s building.",
+    "sent_30|sent_34": "Finding Hieris causes the next interaction where he greets them and asks how he can help.",
+    "sent_29|sent_30": "The serious purpose of having a job and lead on Kima motivates the party to wrap up the meeting and ask for a short rest before continuing.",
+    "sent_29|sent_32": "Because they have a lead on Kima and a deeper mystery to pursue, Keyleth uses the rest period to investigate Hieris and follow the clues.",
+    "sent_29|sent_33": "The investigation into Hieris leads the group to the secondary building where he is found.",
+    "sent_29|sent_34": "Finding Hieris sets up the next stage of the investigation, directly following from the party\u2019s ongoing job and mystery.",
+    "sent_34|sent_33": "His greeting and invitation to help directly follow the party arriving at Hieris\u2019s door, leading into the next investigation scene.",
+    "sent_32|sent_33": "Keyleth\u2019s investigation leads to the secondary building, which causes the group to go there and find Hieris.",
+    "sent_32|sent_34": "Reaching Hieris at the building directly leads to his warm greeting and the next step of the investigation.",
+    "sent_31|sent_32": "Scanlan\u2019s song of rest occurs during the party\u2019s short rest, which gives them time to investigate and leads into Keyleth asking around about Hieris.",
+    "sent_33|sent_34": "Arriving at Hieris\u2019s door and knocking directly leads to him opening it, greeting them, and starting the next conversation."
+  }
+}

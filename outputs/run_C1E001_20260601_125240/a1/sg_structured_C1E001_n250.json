@@ -1,3 +1,1564 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:de60ecdedfa152f1da9e391f6608d94ac1cf0eb06da723df0f2c182a902841ab
-size 62048
+{
+  "events": [
+    {
+      "id": "sent_0",
+      "description": "The session opens with Matthew Mercer welcoming viewers to the very first episode of *Critical Role*, framing it as a continuation of the group\u2019s long-running home D&D campaign."
+    },
+    {
+      "id": "sent_1",
+      "description": "He explains that the show will be a loose, house-ruled 5th edition game, and that the cast will first be introduced through character backstory videos before the actual play begins."
+    },
+    {
+      "id": "sent_2",
+      "description": "Those introductions establish the party\u2019s core identities and histories."
+    },
+    {
+      "id": "sent_3",
+      "description": "Grog Strongjaw is presented as a hulking goliath barbarian with a love of combat, ale, and women, though his story reveals a softer side: he once spared an elderly gnome, was punished and exiled by his herd, and was later saved by Pike, the gnome cleric who became his close friend."
+    },
+    {
+      "id": "sent_4",
+      "description": "Keyleth is introduced as a shy, awkward half-elven druid from the Air Ashari, raised under immense pressure to succeed her father as headmaster and to complete the Aramente, a spiritual journey meant to prepare her for leadership."
+    },
+    {
+      "id": "sent_5",
+      "description": "Percy\u2019s backstory is darker and more tragic: a noble from Whitestone, he survived the Briarwoods\u2019 violent coup, fled after his sister died protecting him, and later began designing firearms after a mysterious dream of vengeance."
+    },
+    {
+      "id": "sent_6",
+      "description": "Scanlan Shorthalt is a flamboyant gnome bard, a traveling performer with a wounded past and a deep longing for love, especially the kind he has never truly known."
+    },
+    {
+      "id": "sent_7",
+      "description": "Tiberius Stormwind, a proud red dragonborn sorcerer from Draconia, is portrayed as brilliant, ambitious, and restless, driven by a fascination with ancient artifacts and a desire to explore the world beyond his homeland."
+    },
+    {
+      "id": "sent_8",
+      "description": "Vax\u2019ildan and Vex\u2019ahlia are introduced as half-elven twins who grew up between worlds, never fully accepted by either elves or humans; Vax became a cunning rogue and blade-user, while Vex became a skilled ranger and hunter, accompanied by her bear Trinket."
+    },
+    {
+      "id": "sent_9",
+      "description": "After the videos, Mercer returns to explain the game setup and the transition from Pathfinder to 5th edition."
+    },
+    {
+      "id": "sent_10",
+      "description": "He notes that some rules\u2014especially Percy\u2019s gunslinger mechanics\u2014have been customized for the campaign."
+    },
+    {
+      "id": "sent_11",
+      "description": "The cast introduces themselves at the table, with the usual joking and banter establishing the group\u2019s chemistry."
+    },
+    {
+      "id": "sent_12",
+      "description": "Ashley Johnson is absent because she is in London accepting a BAFTA for *The Last of Us*, and Mercer also mentions that donations will soon be part of the stream, with half going to 826LA, a charity supporting children\u2019s literacy and creativity."
+    },
+    {
+      "id": "sent_13",
+      "description": "Mercer then recaps the story so far."
+    },
+    {
+      "id": "sent_14",
+      "description": "The party had previously saved the city of Emon from a demonic insurrection and were rewarded with a keep."
+    },
+    {
+      "id": "sent_15",
+      "description": "During the keep\u2019s construction, they were approached by Allura Vysoren of the Tal\u2019Dorei Council, who asked them to investigate a troubling vision received by Lady Kima of Vord."
+    },
+    {
+      "id": "sent_16",
+      "description": "Kima, a halfling paladin of Bahamut, had gone on pilgrimage and sensed an evil presence growing beneath Kraghammer, the dwarven city."
+    },
+    {
+      "id": "sent_17",
+      "description": "The party traveled there, fought off an ambush by goliath barbarians, and Grog unexpectedly recognized one of them as an old ally, using a successful persuasion check to avoid a full battle."
+    },
+    {
+      "id": "sent_18",
+      "description": "With proper paperwork from Allura, they were finally admitted into Kraghammer."
+    },
+    {
+      "id": "sent_19",
+      "description": "The party enters the underground dwarven metropolis and is immediately struck by its scale and atmosphere: a vast cylindrical city carved into the mountain, lit by strange crimson stone and centered around a massive forge."
+    },
+    {
+      "id": "sent_20",
+      "description": "The group quickly realizes they need lodging and perhaps a guide."
+    },
+    {
+      "id": "sent_21",
+      "description": "Tiberius, the only one who speaks Dwarvish, handles the initial conversation with the guards, who direct them\u2014somewhat mockingly\u2014to the \u201cPig Pits,\u201d a muddy livestock area."
+    },
+    {
+      "id": "sent_22",
+      "description": "Vex wisely bribes the guard for a better recommendation, and they are pointed toward the Iron Hearth Tavern, a proper inn and social hub."
+    },
+    {
+      "id": "sent_23",
+      "description": "At the tavern, the party is greeted by the sounds and smells of a lively dwarven drinking hall: stale ale, smoked wood, laughter, and the occasional brawl."
+    },
+    {
+      "id": "sent_24",
+      "description": "The room includes a built-in fighting circle, and the low ceiling makes Grog uncomfortable."
+    },
+    {
+      "id": "sent_25",
+      "description": "The dwarves immediately take interest in the outsiders, especially Grog, and invite him to drink."
+    },
+    {
+      "id": "sent_26",
+      "description": "Vax seizes the moment and dramatically offers to buy everyone in the tavern a round, which silences the room before the bartender, Adra, enthusiastically accepts."
+    },
+    {
+      "id": "sent_27",
+      "description": "The dwarves are delighted by the generosity, and Adra proves to be a sharp, capable tavern owner who runs the place with authority while her male staff look worn down by the work."
+    },
+    {
+      "id": "sent_28",
+      "description": "The party negotiates rooms for the night, initially misunderstanding the pricing before settling on five rooms for a week in advance at a discounted rate."
+    },
+    {
+      "id": "sent_29",
+      "description": "Adra warns them not to do anything foolish near \u201cthe Carvers,\u201d the city\u2019s law-enforcing military class, whose scar-marked armor has already caught the party\u2019s attention."
+    },
+    {
+      "id": "sent_30",
+      "description": "The group asks about Lady Kima and learns that a halfling woman matching her description stayed at the Firebrook Inn a few weeks earlier, where she got into fights and made quite an impression."
+    },
+    {
+      "id": "sent_31",
+      "description": "They also ask about the city\u2019s fighting champion and learn of Balgus Brewery, an undefeated but currently drunken dwarf who is asleep at the bar."
+    },
+    {
+      "id": "sent_32",
+      "description": "The conversation turns to the Greyspine family and the mithral mine."
+    },
+    {
+      "id": "sent_33",
+      "description": "The party is trying to locate Lord Nostoc Greyspine, but Adra clarifies that there are multiple Greyspines and that the current head of House Greyspine is Ironkeeper Gradim Greyspine, who runs the city council."
+    },
+    {
+      "id": "sent_34",
+      "description": "She explains that the lower levels of Kraghammer are where the mines, forges, and business interests are concentrated, and that the Keystone Quarry\u2014the mithral mine\u2014is tightly controlled by House Greyspine."
+    },
+    {
+      "id": "sent_35",
+      "description": "Outsiders without proper credentials are likely to be questioned heavily if they try to go there."
+    },
+    {
+      "id": "sent_36",
+      "description": "The party makes it clear they are not interested in the mine itself, only in seeing the city and pursuing other business, though their questions and comments reveal both curiosity and a fair amount of ignorance about dwarven customs."
+    },
+    {
+      "id": "sent_37",
+      "description": "Adra gives them a final warning to stay out of trouble, and the scene ends with the party now settled in Kraghammer, having learned that Lady Kima may have passed through, that the Greyspines control the city\u2019s most important mine, and that the lower levels are likely where their next leads lie."
+    }
+  ],
+  "causal_links": [
+    {
+      "cause": "sent_2",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_25",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_26",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_26",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_29",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_34",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_33",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_35",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_37",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_36",
+      "strength": "direct"
+    }
+  ],
+  "reasons": {
+    "sent_2|sent_3": "The introductions are the backstory videos that establish Grog\u2019s identity and history.",
+    "sent_2|sent_4": "The introductions are the backstory videos that establish Keyleth\u2019s identity and history.",
+    "sent_2|sent_5": "The introductions are the backstory videos that establish Percy\u2019s identity and history.",
+    "sent_2|sent_6": "The introductions are the backstory videos that establish Scanlan\u2019s identity and history.",
+    "sent_2|sent_7": "The introductions are the backstory videos that establish Tiberius\u2019s identity and history.",
+    "sent_2|sent_8": "The introductions are the backstory videos that establish Vax and Vex\u2019s identities and histories.",
+    "sent_0|sent_1": "Mercer\u2019s opening welcome leads directly into his explanation of the game format and how the episode will proceed.",
+    "sent_0|sent_2": "Explaining that the cast will be introduced through backstory videos leads to those introductions establishing the party\u2019s identities and histories.",
+    "sent_0|sent_9": "The opening welcome sets up Mercer\u2019s later return to explain the game setup after the videos.",
+    "sent_1|sent_2": "The explanation that the cast will be introduced through backstory videos directly leads to those introductions establishing the party\u2019s identities and histories.",
+    "sent_1|sent_3": "The promised backstory videos result in Grog\u2019s character introduction and history being presented.",
+    "sent_1|sent_4": "The backstory-video format directly leads to Keyleth\u2019s introduction and history.",
+    "sent_1|sent_5": "The backstory-video format directly leads to Percy\u2019s tragic backstory being presented.",
+    "sent_1|sent_6": "The backstory-video format directly leads to Scanlan\u2019s character introduction and history.",
+    "sent_1|sent_7": "The backstory-video format directly leads to Tiberius\u2019s character introduction and history.",
+    "sent_1|sent_8": "The backstory-video format directly leads to Vax and Vex\u2019s character introductions and histories.",
+    "sent_1|sent_9": "Once the backstory videos finish, Mercer returns to explain the game setup and edition transition.",
+    "sent_4|sent_2": "Keyleth\u2019s backstory is one of the character introductions, so her introduction helps establish the party\u2019s core identities and histories.",
+    "sent_5|sent_10": "Percy\u2019s backstory introduces his gunslinger focus, which is why Mercer later notes that Percy\u2019s gunslinger mechanics have been customized for the campaign.",
+    "sent_5|sent_13": "After the character backstory videos, the session moves into Mercer\u2019s recap of the story so far.",
+    "sent_3|sent_2": "Grog\u2019s backstory is one of the character introductions, which collectively establish the party\u2019s identities and histories.",
+    "sent_3|sent_11": "After the backstory videos, the cast introduces themselves at the table.",
+    "sent_3|sent_13": "Once the introductions are done, Mercer returns to recap the story so far.",
+    "sent_6|sent_2": "Scanlan\u2019s backstory is one of the character introductions, so it contributes to establishing the party\u2019s identities and histories.",
+    "sent_8|sent_2": "Introducing Vax and Vex through their backstory is part of the character introductions that establish the party\u2019s identities and histories.",
+    "sent_8|sent_9": "After the character videos, Mercer returns to explain the game setup, so Vax and Vex\u2019s introduction contributes to that transition.",
+    "sent_8|sent_11": "Once the backstory introductions finish, the cast moves to table introductions and banter.",
+    "sent_7|sent_9": "Tiberius\u2019s character introduction is part of the backstory videos, which are followed by Mercer returning to explain the game setup.",
+    "sent_7|sent_10": "His sorcerer introduction is part of the character setup that leads into Mercer\u2019s note about campaign-specific rule customizations.",
+    "sent_7|sent_11": "After the character introductions, the cast introduces themselves at the table.",
+    "sent_7|sent_19": "Tiberius\u2019s Dwarvish knowledge and role in the party help enable their entry into Kraghammer, where the group first enters the underground city.",
+    "sent_7|sent_21": "Because Tiberius is the only one who speaks Dwarvish, he handles the initial conversation with the guards.",
+    "sent_7|sent_23": "Tiberius\u2019s successful handling of the guards helps the party reach the tavern, where the next scene takes place.",
+    "sent_7|sent_36": "Tiberius\u2019s curiosity and outsider perspective contribute to the party\u2019s questions and comments about the city and its customs.",
+    "sent_10|sent_1": "Mentioning customized gunslinger mechanics explains why Mercer says the game is loose and house-ruled 5e.",
+    "sent_10|sent_9": "After noting the custom rules, Mercer returns to explain the overall game setup and edition transition.",
+    "sent_11|sent_12": "The table introductions and banter are followed by Mercer noting Ashley's absence and stream donation info.",
+    "sent_11|sent_13": "After the cast introduces themselves, Mercer returns to recap the story so far.",
+    "sent_15|sent_16": "Allura\u2019s request to investigate Kima\u2019s vision directly leads to the later recap of Kima sensing an evil presence beneath Kraghammer.",
+    "sent_15|sent_17": "The investigation prompted by Allura\u2019s request leads the party to travel to Kraghammer, where they encounter the goliath ambush.",
+    "sent_15|sent_18": "Allura provides the paperwork that allows the party to be admitted into Kraghammer.",
+    "sent_15|sent_19": "Being sent to investigate Kima\u2019s vision brings the party to Kraghammer, where they enter the city.",
+    "sent_9|sent_10": "Mercer first explains the game setup and edition transition, then notes the campaign-specific rule customization.",
+    "sent_9|sent_11": "After explaining the setup, the cast introduces themselves at the table.",
+    "sent_9|sent_12": "Mercer\u2019s setup segment includes the announcement about Ashley\u2019s absence and the upcoming donation plan.",
+    "sent_9|sent_13": "Once the setup is explained, Mercer moves on to recapping the story so far.",
+    "sent_12|sent_13": "Mercer\u2019s mention of Ashley\u2019s absence and the upcoming donation setup is part of the stream intro that leads into his recap of the story so far.",
+    "sent_17|sent_18": "After fighting off the ambush, the party could proceed into Kraghammer once they had the proper paperwork.",
+    "sent_17|sent_19": "Being admitted into Kraghammer directly leads to the party entering the underground city.",
+    "sent_17|sent_20": "Once inside the city, they realize they need lodging and a guide.",
+    "sent_17|sent_21": "Needing to get oriented in Kraghammer leads Tiberius to handle the guard conversation.",
+    "sent_17|sent_22": "The guard\u2019s mock recommendation prompts Vex to bribe for a better one, leading them to the Iron Hearth Tavern.",
+    "sent_17|sent_23": "Arriving at the Iron Hearth Tavern leads to the description of the tavern atmosphere.",
+    "sent_17|sent_24": "The tavern setting naturally includes the fighting circle and low ceiling that affects Grog.",
+    "sent_17|sent_25": "The party\u2019s arrival in the tavern causes the dwarves to take interest and invite Grog to drink.",
+    "sent_17|sent_26": "The dwarves\u2019 interest and invitation set up Vax\u2019s offer to buy a round.",
+    "sent_17|sent_27": "Vax\u2019s round-buying offer causes the dwarves\u2019 delight and Adra\u2019s response.",
+    "sent_17|sent_28": "After settling in at the tavern, the party negotiates rooms for the night.",
+    "sent_17|sent_29": "Their stay in the tavern leads Adra to warn them about the Carvers.",
+    "sent_17|sent_30": "While asking around in Kraghammer, the party learns Lady Kima may have passed through.",
+    "sent_17|sent_31": "Their questions at the tavern also lead them to learn about Balgus Brewery.",
+    "sent_17|sent_32": "The conversation at the tavern turns to the Greyspine family and the mithral mine.",
+    "sent_17|sent_33": "Discussing the Greyspines leads Adra to clarify which Greyspine currently heads the house.",
+    "sent_17|sent_34": "Adra\u2019s clarification leads into her explanation of the lower levels and the Keystone Quarry.",
+    "sent_17|sent_35": "Her explanation that the mine is tightly controlled leads to the warning about outsiders being questioned.",
+    "sent_17|sent_36": "The discussion of the mine prompts the party to state they are not interested in it.",
+    "sent_17|sent_37": "The ambush resolution and arrival in Kraghammer set up the party being settled there and learning their next leads.",
+    "sent_13|sent_14": "Mercer\u2019s recap of the story so far would naturally include the party\u2019s prior victory in Emon and the reward they received.",
+    "sent_13|sent_15": "A recap of prior events would also cover how Allura approached the party during the keep\u2019s construction with Kima\u2019s request.",
+    "sent_13|sent_16": "The recap continues by explaining Kima\u2019s vision and the evil presence beneath Kraghammer, which is the setup Mercer is summarizing.",
+    "sent_13|sent_17": "Mercer\u2019s recap leads into the party\u2019s travel to Kraghammer and the ambush they fought on the way.",
+    "sent_13|sent_18": "The recap includes the result of that prior encounter: with Allura\u2019s paperwork, they were admitted into Kraghammer.",
+    "sent_16|sent_15": "Kima sensing an evil presence beneath Kraghammer is what prompts the party to investigate that location.",
+    "sent_16|sent_17": "Her sensed evil presence beneath Kraghammer leads the party to travel there, where they encounter the goliath ambush.",
+    "sent_16|sent_18": "The investigation into Kima\u2019s vision requires the party to go to Kraghammer, where they are admitted with Allura\u2019s paperwork.",
+    "sent_16|sent_19": "Kima\u2019s warning about evil beneath Kraghammer leads the party to enter the dwarven city to continue the investigation.",
+    "sent_16|sent_30": "Because they are following Kima\u2019s lead, the party asks about her in Kraghammer and learns she passed through the city.",
+    "sent_16|sent_37": "The search for the source of the evil beneath Kraghammer drives the party\u2019s Kraghammer visit and the leads they uncover there.",
+    "sent_14|sent_15": "Saving Emon and earning a keep is the prior situation that leads to the keep\u2019s construction, during which Allura approaches them.",
+    "sent_14|sent_13": "The recap of the story so far follows from the party\u2019s earlier victory in Emon and reward with a keep.",
+    "sent_14|sent_17": "Being sent to investigate Kima\u2019s vision leads the party to travel to Kraghammer and encounter the goliath ambush.",
+    "sent_14|sent_18": "Their prior reward and Allura\u2019s involvement result in them having the paperwork needed to enter Kraghammer.",
+    "sent_14|sent_19": "Once admitted into Kraghammer, the party enters the underground city.",
+    "sent_14|sent_37": "The earlier rescue of Emon and reward with a keep are part of the backstory that frames the scene\u2019s current leads and situation.",
+    "sent_19|sent_20": "Entering the city leads the party to realize they need lodging and a guide.",
+    "sent_19|sent_21": "Their need to navigate the unfamiliar city leads Tiberius to speak with the guards.",
+    "sent_19|sent_22": "The guards\u2019 poor recommendation prompts Vex to bribe them for a better one.",
+    "sent_19|sent_23": "Being directed to the tavern leads the party to arrive there and experience its atmosphere.",
+    "sent_19|sent_24": "Once inside the tavern, its layout and low ceiling are immediately apparent to the party.",
+    "sent_19|sent_25": "Their arrival in the tavern causes the dwarves to take interest in them.",
+    "sent_19|sent_26": "The dwarves\u2019 attention and invitation to drink prompt Vax to buy a round.",
+    "sent_19|sent_27": "Vax\u2019s generosity leads the dwarves to be delighted and Adra to respond positively.",
+    "sent_19|sent_28": "After settling in at the tavern, the party negotiates rooms for the night.",
+    "sent_19|sent_29": "Their presence in Kraghammer and interaction with Adra leads to the warning about the Carvers.",
+    "sent_19|sent_30": "While in the city and talking with locals, the party asks about Lady Kima and learns she passed through.",
+    "sent_19|sent_31": "Their questions in the tavern also lead to learning about the city\u2019s fighting champion.",
+    "sent_19|sent_32": "The party\u2019s conversation with Adra turns to the Greyspine family and the mithral mine.",
+    "sent_19|sent_33": "That discussion leads Adra to clarify which Greyspine currently runs the city council.",
+    "sent_19|sent_34": "The Greyspine discussion leads to details about the lower levels and the Keystone Quarry.",
+    "sent_19|sent_35": "Learning about the tightly controlled mine leads to the warning that outsiders without credentials will be questioned.",
+    "sent_19|sent_36": "The city setting and their inquiries lead the party to state they are not interested in the mine itself.",
+    "sent_19|sent_37": "Their arrival and conversations in Kraghammer culminate in Adra\u2019s warning and the party settling in with new leads.",
+    "sent_18|sent_19": "Being admitted into Kraghammer enables the party to enter the underground city and observe it.",
+    "sent_18|sent_20": "Once inside Kraghammer, the party realizes they need lodging and a guide.",
+    "sent_18|sent_21": "Their entry into the city leads to the initial interaction with the guards.",
+    "sent_18|sent_22": "After the guards\u2019 response, Vex bribes them for a better recommendation, leading to the Iron Hearth Tavern.",
+    "sent_18|sent_23": "Being directed to the tavern leads to the party arriving there and experiencing the atmosphere.",
+    "sent_18|sent_28": "Admission into the city and arrival at the tavern allow the party to negotiate rooms for the night.",
+    "sent_18|sent_29": "Once settled in Kraghammer, Adra can warn them about the Carvers.",
+    "sent_18|sent_30": "Being in Kraghammer and speaking with locals leads the party to ask about Lady Kima.",
+    "sent_18|sent_31": "Their conversation in the tavern also leads them to ask about the city\u2019s fighting champion.",
+    "sent_18|sent_32": "The tavern discussion naturally turns to the Greyspine family and the mithral mine.",
+    "sent_18|sent_33": "Their inquiry about the Greyspines prompts Adra to clarify who actually heads House Greyspine.",
+    "sent_18|sent_34": "Adra\u2019s explanation about the Greyspines leads into details about the lower levels and the Keystone Quarry.",
+    "sent_18|sent_35": "Learning that the mine is controlled by House Greyspine leads to the warning that outsiders without credentials will be questioned.",
+    "sent_18|sent_36": "The information they receive in Kraghammer leads the party to state their intentions and reveal their curiosity and ignorance.",
+    "sent_18|sent_37": "Being admitted and then informed about Kima, the Greyspines, and the lower levels leads to the scene\u2019s closing summary of their situation.",
+    "sent_24|sent_25": "The low ceiling and fighting circle help prompt the dwarves to focus on Grog and invite him to drink.",
+    "sent_24|sent_26": "Grog\u2019s discomfort and the tavern\u2019s fighting-circle atmosphere set up Vax\u2019s chance to make the dramatic round-buying offer.",
+    "sent_24|sent_27": "The tavern\u2019s lively, combative setting and the dwarves\u2019 interest in Grog lead to the room\u2019s reaction to Vax\u2019s generosity and Adra\u2019s response.",
+    "sent_24|sent_28": "Once they are in the tavern and need a place to stay, the setting leads into negotiating rooms for the night.",
+    "sent_24|sent_29": "Being in the tavern and interacting with the locals leads Adra to warn them about the Carvers.",
+    "sent_24|sent_30": "Their tavern stop and conversation there lead them to ask about Lady Kima and learn she passed through.",
+    "sent_24|sent_31": "The tavern setting leads the party to ask about the city\u2019s fighting champion and discover Balgus Brewery.",
+    "sent_24|sent_32": "The tavern conversation naturally shifts from general questions to the Greyspine family and the mithral mine.",
+    "sent_24|sent_33": "Their discussion of the Greyspines leads Adra to clarify which Greyspine currently heads the house.",
+    "sent_24|sent_34": "The Greyspine discussion leads Adra to explain the lower levels and the Keystone Quarry\u2019s control.",
+    "sent_24|sent_35": "Her explanation that the mine is tightly controlled leads to the warning that outsiders without credentials will be questioned.",
+    "sent_24|sent_36": "After learning about the mine and city, the party clarifies their intentions and comments on dwarven customs.",
+    "sent_24|sent_37": "The tavern encounter and the information learned there culminate in the party being settled in Kraghammer with new leads.",
+    "sent_25|sent_26": "The dwarves inviting Grog to drink prompts Vax to seize the moment and offer a round for the tavern.",
+    "sent_25|sent_27": "The generous offer to buy drinks causes the dwarves to be delighted and Adra to respond positively.",
+    "sent_25|sent_28": "After the tavern welcome and drinks, the party proceeds to negotiate rooms for the night.",
+    "sent_27|sent_28": "Adra\u2019s positive reaction to Vax\u2019s generosity leads into negotiating the room rental for the night.",
+    "sent_27|sent_29": "After establishing herself as authoritative, Adra warns the party to avoid trouble near the Carvers.",
+    "sent_27|sent_30": "Once the party is settled and talking with Adra, they ask about Lady Kima and receive information about her stay.",
+    "sent_27|sent_31": "The tavern conversation continues into asking about the city\u2019s fighting champion, leading to Balgus Brewery.",
+    "sent_27|sent_32": "Their questions at the tavern then shift the discussion to the Greyspine family and the mithral mine.",
+    "sent_27|sent_33": "That discussion prompts Adra to clarify which Greyspine actually heads the house.",
+    "sent_27|sent_34": "Adra\u2019s clarification leads her to explain the lower levels and the Keystone Quarry\u2019s control.",
+    "sent_27|sent_35": "Her explanation of the mine\u2019s control leads to the warning that outsiders without credentials will be questioned.",
+    "sent_27|sent_36": "The warning and conversation about the mine prompt the party to state they are not interested in the mine itself.",
+    "sent_27|sent_37": "Adra\u2019s warnings and the information she provides culminate in the party being settled in Kraghammer with their next leads identified.",
+    "sent_23|sent_25": "The tavern\u2019s lively atmosphere and drinking hall setting leads the dwarves to notice the outsiders and invite Grog to drink.",
+    "sent_23|sent_26": "Being in the tavern and receiving the dwarves\u2019 attention creates the moment for Vax to offer a round for everyone.",
+    "sent_23|sent_27": "Vax\u2019s generous offer causes the room to react positively and prompts Adra\u2019s enthusiastic acceptance and display of authority.",
+    "sent_23|sent_28": "Once they are settled in the tavern, the party negotiates rooms for the night.",
+    "sent_23|sent_29": "Their presence in the tavern and interaction with Adra leads to her warning them about the Carvers.",
+    "sent_23|sent_30": "While at the tavern, the party asks locals about Lady Kima and gets information about her passing through the city.",
+    "sent_23|sent_31": "The tavern setting gives them access to ask about the city\u2019s fighting champion, leading to the Balgus Brewery information.",
+    "sent_23|sent_32": "The conversation at the tavern naturally shifts from general questions to the Greyspine family and the mithral mine.",
+    "sent_23|sent_33": "Their inquiry about the Greyspines leads Adra to clarify which Greyspine currently heads the house.",
+    "sent_23|sent_34": "Adra\u2019s clarification about House Greyspine leads into her explanation of the lower levels and the Keystone Quarry.",
+    "sent_23|sent_35": "Her explanation that the quarry is tightly controlled leads to the warning that outsiders without credentials will be questioned.",
+    "sent_23|sent_36": "After learning about the mine and city, the party states they are not interested in the mine itself.",
+    "sent_23|sent_37": "The tavern conversation and warnings culminate in the party being settled in Kraghammer with new leads and cautions.",
+    "sent_26|sent_27": "Vax\u2019s offer to buy a round prompts the tavern\u2019s positive reaction, leading Adra to accept enthusiastically and the dwarves to be delighted.",
+    "sent_26|sent_28": "The successful round-buying and tavern interaction naturally lead into the party negotiating rooms for the night.",
+    "sent_26|sent_29": "Once Adra is engaged with the party, she warns them about the Carvers as part of the same tavern conversation.",
+    "sent_26|sent_30": "After the tavern exchange, the party uses the opportunity to ask Adra about Lady Kima.",
+    "sent_26|sent_31": "The ongoing conversation at the tavern leads them to ask about the city\u2019s fighting champion.",
+    "sent_26|sent_32": "Their questions in the tavern continue by turning to the Greyspine family and the mithral mine.",
+    "sent_26|sent_33": "The discussion of the Greyspines leads Adra to clarify which Greyspine currently heads the house.",
+    "sent_26|sent_34": "Adra\u2019s clarification about House Greyspine leads into her explanation of the lower levels and the Keystone Quarry.",
+    "sent_26|sent_35": "Her explanation that the mine is tightly controlled leads to the warning that outsiders without credentials will be questioned.",
+    "sent_26|sent_36": "After hearing the warnings and information, the party states they are not interested in the mine itself.",
+    "sent_26|sent_37": "The tavern conversation and warnings culminate in the party being settled in Kraghammer with new leads and cautions.",
+    "sent_20|sent_21": "Needing lodging and a guide leads them to ask the guards for directions.",
+    "sent_20|sent_22": "Because they need a better place to stay, Vex bribes the guard and they are directed to the Iron Hearth Tavern.",
+    "sent_20|sent_23": "Finding lodging leads the party to the tavern, where they arrive and experience the drinking hall.",
+    "sent_20|sent_28": "Needing lodging leads them to negotiate rooms for the night.",
+    "sent_20|sent_37": "Their need for lodging and guidance helps set up the scene ending with them settled in Kraghammer and oriented toward next leads.",
+    "sent_22|sent_23": "Being directed to the Iron Hearth Tavern leads directly to the party arriving there and experiencing the tavern atmosphere.",
+    "sent_22|sent_24": "Once they reach the tavern, they can observe its fighting circle and low ceiling.",
+    "sent_22|sent_25": "Arriving at the tavern causes the dwarves to notice and invite the outsiders to drink.",
+    "sent_22|sent_26": "The tavern setting and the dwarves' attention create the moment for Vax to offer a round.",
+    "sent_22|sent_27": "Vax's generous offer leads to the dwarves' delight and Adra's positive response.",
+    "sent_22|sent_28": "After being welcomed at the tavern, the party negotiates rooms for the night.",
+    "sent_22|sent_29": "Their interaction with Adra at the tavern leads to her warning them about the Carvers.",
+    "sent_22|sent_30": "Once settled at the tavern, the party asks Adra about Lady Kima.",
+    "sent_22|sent_31": "The same tavern conversation leads them to ask about the city\u2019s fighting champion.",
+    "sent_22|sent_32": "Their questions at the tavern naturally turn to the Greyspine family and the mithral mine.",
+    "sent_22|sent_33": "Discussing the Greyspines leads Adra to clarify which Greyspine currently heads the house.",
+    "sent_22|sent_34": "The Greyspine discussion prompts Adra to explain the lower levels and the Keystone Quarry.",
+    "sent_22|sent_35": "Her explanation about the mine leads to the warning that outsiders without credentials will be questioned.",
+    "sent_22|sent_36": "The mine discussion and city orientation lead the party to state they are not interested in the mine itself.",
+    "sent_22|sent_37": "Adra's warnings and the information shared at the tavern culminate in the party being settled in Kraghammer with new leads.",
+    "sent_21|sent_22": "Being directed to the Pig Pits prompts Vex to bribe the guard for a better recommendation, leading to the Iron Hearth Tavern.",
+    "sent_21|sent_23": "After the guard points them to lodging, the party goes to the tavern.",
+    "sent_21|sent_24": "Their arrival at the tavern leads them to notice its fighting circle and low ceiling.",
+    "sent_21|sent_25": "Once in the tavern, the dwarves notice the outsiders and invite Grog to drink.",
+    "sent_21|sent_26": "The dwarves' attention and invitation create the moment for Vax to offer a round for everyone.",
+    "sent_21|sent_27": "Vax's generous offer causes the dwarves to be delighted and Adra to accept and assert her authority.",
+    "sent_21|sent_28": "After settling in at the tavern, the party negotiates rooms for the night.",
+    "sent_21|sent_29": "Their interaction with Adra at the tavern leads to her warning them about the Carvers.",
+    "sent_21|sent_30": "While talking with the guard and then moving into local inquiries, the party is able to ask about Lady Kima and learn she stayed nearby.",
+    "sent_21|sent_31": "The same initial lodging conversation opens the way for asking about the city's fighting champion.",
+    "sent_21|sent_32": "The discussion at the tavern naturally turns from lodging to the Greyspine family and the mine.",
+    "sent_21|sent_33": "Their questions about the Greyspines lead Adra to clarify which Greyspine is in charge.",
+    "sent_21|sent_34": "Adra's clarification about the Greyspines leads into her explanation of the lower levels and the mithral mine.",
+    "sent_21|sent_35": "Her explanation that the mine is controlled by House Greyspine leads to the warning that outsiders without credentials will be questioned.",
+    "sent_21|sent_36": "The warnings and information they receive prompt the party to state they are not interested in the mine itself.",
+    "sent_21|sent_37": "The guard's directions and the ensuing tavern visit ultimately contribute to the party settling in Kraghammer and learning their next leads.",
+    "sent_31|sent_32": "Asking about the fighting champion leads the conversation to shift to other local topics, including the Greyspine family and the mithral mine.",
+    "sent_31|sent_33": "The discussion about the champion and local information prompts Adra to clarify the Greyspine family situation.",
+    "sent_31|sent_34": "Once the Greyspines are brought up, Adra explains their control over the lower levels and the Keystone Quarry.",
+    "sent_31|sent_35": "Her explanation of the mine\u2019s control naturally leads to the warning that outsiders without credentials will be questioned if they go there.",
+    "sent_31|sent_36": "After learning about the mine and champion, the party states they are not interested in the mine itself.",
+    "sent_31|sent_37": "The information gathered from the tavern conversation contributes to the scene ending with the party settled in Kraghammer and aware of their next leads.",
+    "sent_28|sent_29": "After settling rooms, Adra continues the tavern interaction by warning them about the Carvers.",
+    "sent_28|sent_30": "Once they have lodging, the party asks local questions, including about Lady Kima.",
+    "sent_28|sent_31": "Their conversation at the tavern leads them to ask about the city\u2019s fighting champion.",
+    "sent_28|sent_32": "After discussing local matters, the conversation turns to the Greyspine family and the mithral mine.",
+    "sent_28|sent_33": "Their inquiry about the Greyspines prompts Adra to clarify which Greyspine is in charge.",
+    "sent_28|sent_34": "Adra\u2019s explanation of the Greyspines naturally leads into details about the lower levels and the Keystone Quarry.",
+    "sent_28|sent_35": "Because the mine is controlled by House Greyspine, she warns outsiders without credentials will be questioned heavily.",
+    "sent_28|sent_36": "The discussion of the mine and city leads the party to state they are not interested in the mine itself.",
+    "sent_28|sent_37": "The room rental and ensuing tavern conversation culminate in the party being settled in Kraghammer with new leads and warnings.",
+    "sent_32|sent_33": "Discussing the Greyspine family naturally leads Adra to clarify which Greyspine is in charge and who controls the city council.",
+    "sent_32|sent_34": "The conversation about the Greyspines and the mithral mine prompts Adra to explain the lower levels and the Keystone Quarry's control.",
+    "sent_32|sent_35": "Once the mine and House Greyspine's control are discussed, it follows that outsiders without credentials would be questioned if they tried to go there.",
+    "sent_32|sent_37": "The discussion of the Greyspines and the mine contributes to the party learning that the Greyspines control the mine and that the lower levels are likely their next leads.",
+    "sent_29|sent_35": "Warning them about the Carvers directly implies outsiders may be questioned or punished if they go near restricted areas, leading to the caution about credentials and scrutiny.",
+    "sent_29|sent_37": "The warning about the Carvers contributes to Adra\u2019s final admonition to stay out of trouble and frames the party\u2019s cautious next steps in Kraghammer.",
+    "sent_30|sent_32": "Asking about Lady Kima leads the conversation onward to related local leads, including the Greyspine family and the mithral mine.",
+    "sent_30|sent_37": "Learning that Kima stayed at the Firebrook Inn contributes to the party\u2019s conclusion that she may have passed through Kraghammer and helps set up their next leads.",
+    "sent_33|sent_34": "Adra\u2019s clarification that Gradim Greyspine heads House Greyspine leads directly into her explanation of the lower levels and the Keystone Quarry being controlled by that house.",
+    "sent_33|sent_35": "Once she explains the mine is tightly controlled by House Greyspine, it follows that outsiders without credentials would be questioned if they try to go there.",
+    "sent_33|sent_37": "Her clarification about the Greyspines and their control of the mine contributes to the party learning that the Greyspines control Kraghammer\u2019s key mine and that the lower levels are likely their next leads.",
+    "sent_35|sent_37": "The warning about outsiders being questioned if they go to the mine helps set up Adra\u2019s final caution and the scene\u2019s conclusion that the lower levels are their next likely leads.",
+    "sent_34|sent_35": "Because the Keystone Quarry is tightly controlled by House Greyspine, outsiders lacking credentials would be questioned heavily if they tried to go there.",
+    "sent_34|sent_37": "The explanation about the mine\u2019s location and Greyspine control contributes to the party learning that the lower levels are likely where their next leads lie.",
+    "sent_36|sent_37": "By saying they are not interested in the mine and want to see the city and pursue other business, the party prompts Adra\u2019s final warning and the scene\u2019s conclusion with them settled in Kraghammer.",
+    "sent_37|sent_36": "Adra\u2019s warning and the information they learned prompt the party to clarify their intentions and say they are not interested in the mine itself."
+  }
+}

@@ -1,3 +1,686 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:7cfcbdf363c81367fd6dd9ead68e7a170a8f362f178b51784efcc8a38dd2512c
-size 19392
+{
+  "events": [
+    {
+      "id": "sent_0",
+      "description": "Ashley Johnson is here, but Laura Bailey will be absent for most of the episode due to filming a show with Wil Wheaton."
+    },
+    {
+      "id": "sent_1",
+      "description": "The character backstory videos for Grog Strongjaw, Keyleth, Percival de Rolo, Scanlan Shorthalt, Tiberius Stormwind, Vax'ildan, and Vex'ahlia are shown."
+    },
+    {
+      "id": "sent_2",
+      "description": "Matt and Ashley apologize for Pike's backstory video not being ready yet, but they should have it next week."
+    },
+    {
+      "id": "sent_3",
+      "description": "Today is Ashley's mom's birthday."
+    },
+    {
+      "id": "sent_4",
+      "description": "The Blackrock Mountain expansion for Hearthstone came out today."
+    },
+    {
+      "id": "sent_5",
+      "description": "Matt voices two characters in it."
+    },
+    {
+      "id": "sent_6",
+      "description": "Sam and Marisha say hi to their moms."
+    },
+    {
+      "id": "sent_7",
+      "description": "Orion leveled his undead holy priest to 64 in World of Warcraft last night."
+    },
+    {
+      "id": "sent_8",
+      "description": "Taliesin's brother, Alex Jaffe, gave a talk on metagame balancing at GDC."
+    },
+    {
+      "id": "sent_9",
+      "description": "The video just went online and Taliesin encourages everyone to go watch it later."
+    },
+    {
+      "id": "sent_10",
+      "description": "\"The party has been sent to the city of Kraghammer, through a friend of theirs named Arcanist Allura Vysoren."
+    },
+    {
+      "id": "sent_11",
+      "description": "A good friend of hers and a folk hero throughout the land known as Lady Kima of Vord, who is a halfling paladin of Bahamut, has gone missing."
+    },
+    {
+      "id": "sent_12",
+      "description": "She went on a vision quest as part of a pilgrimage she has been on for the past year and sensed a dark evil brewing far beneath the city of Kraghammer, disappeared into the city and hasn't been seen for weeks."
+    },
+    {
+      "id": "sent_13",
+      "description": "So Arcanist Allura asked the party, hired them essentially, to go and see her whereabouts."
+    },
+    {
+      "id": "sent_14",
+      "description": "\"Upon getting to Kraghammer, they interacted with some of the local characters, eventually found themselves talking to Lord Nostoc Greyspine, who owns and runs the mines at the very bottom of Kraghammer proper."
+    },
+    {
+      "id": "sent_15",
+      "description": "After a brief encounter with a mutated abomination of a Naga creature, they were then hired by Lord Nostoc to go into the mines, find out whatever is creating these abominations, destroy whatever is the source of them and he will pay well and also pay for each creature head that is brought to him individually."
+    },
+    {
+      "id": "sent_16",
+      "description": "\"After getting into the mines, a few battles ensued with some of the local denizens, a couple umber hulks that were turned into snails and other interesting circumstances, the party then found what looked to be an entirely abandoned goblin city and a series of goblinoid corpses, many of which had bored holes in their skull, in various states of decay."
+    },
+    {
+      "id": "sent_17",
+      "description": "They found a long bridge across an open chasm."
+    },
+    {
+      "id": "sent_18",
+      "description": "Upon traversing it, Scanlan went invisible and found what looked like a duergar warcamp, which are like ashy-skinned evil dwarves that live deep underground, watched a dwarf get executed by what appeared to be some sort of strange alienoid creature that was revealed to be an illithid or mind flayer, a being that is psychic and consumes brains."
+    },
+    {
+      "id": "sent_19",
+      "description": "\"Upon returning, the party had a plan to lead them off an illusionary cliff that went pretty well, ended up taking out a significant portion of the charging army at the time."
+    },
+    {
+      "id": "sent_20",
+      "description": "Vax here, however, got stunned on the way across by the one mind flayer, nearly fell, however was saved by Tiberius at the last moment."
+    },
+    {
+      "id": "sent_21",
+      "description": "Nearly lost their magic carpet, but was retrieved."
+    },
+    {
+      "id": "sent_22",
+      "description": "\"After a brief discussion, Keyleth and Vex decided they didn't want to listen to anyone's bullshit, hijacked the magic carpet, flew down into the chasm below, and discovered behind one of the underground waterfalls some sort of a mind flayer who was cast out from the society, covered in rags, a twisted physical form and, after a very tense discussion, seemed to befriend it under the guise of mutually agreed retribution against those that are oppressive to this whole chasm area.\" Vox Machina and Clarota head back to the abandoned Goblin village to rest."
+    },
+    {
+      "id": "sent_23",
+      "description": "As they approach Vax sees a light up ahead."
+    },
+    {
+      "id": "sent_24",
+      "description": "He and Scanlan go to investigate."
+    },
+    {
+      "id": "sent_25",
+      "description": "Where the duergar were camped, they find Pike examining the symbol carved by Lady Kima on the wall."
+    },
+    {
+      "id": "sent_26",
+      "description": "Scanlan is ecstatic to see her."
+    },
+    {
+      "id": "sent_27",
+      "description": "Upon returning to the rest of the group, Clarota tells them what he knows of K'Varn."
+    },
+    {
+      "id": "sent_28",
+      "description": "\u275dA great battle took place, and it appeared something had sieged the stronghold."
+    },
+    {
+      "id": "sent_29",
+      "description": "Reading the surface thoughts of the deep dwarves I encountered in the following weeks, I found a shift of power."
+    },
+    {
+      "id": "sent_30",
+      "description": "Whatever had taken this whole had now demanded fealty of them."
+    },
+    {
+      "id": "sent_31",
+      "description": "And they accepted when faced with annihilation."
+    },
+    {
+      "id": "sent_32",
+      "description": "This entity, that took the duergar by force, they called K'Varn."
+    },
+    {
+      "id": "sent_33",
+      "description": "I caught no sight of it, but the fear I could sense from within these dwarves was so primal, so great that I knew to keep a distance to be safe."
+    },
+    {
+      "id": "sent_34",
+      "description": "Not but four months ago, one of my estranged people was captured by these ash-skins and brought within the obsidian walls for what I assumed was interrogation."
+    },
+    {
+      "id": "sent_35",
+      "description": "Long after, the bulk of the duergar people marched back through the long, deep tunnels that led to my people's colony and attacked."
+    },
+    {
+      "id": "sent_36",
+      "description": "Strangely, before much bloodshed could occur, what I only assume was the next step in this onslaught, the fighting stopped, and the colony allowed the ash-skins to waltz directly into the temple, unharmed, unchallenged, where our elder brain resides."
+    },
+    {
+      "id": "sent_37",
+      "description": "It wasn't until after, I discovered whomever this K'Varn is, they themselves infiltrated the temple and somehow took the elder brain under their own control."
+    },
+    {
+      "id": "sent_38",
+      "description": "I watched as my people had their will robbed of them."
+    },
+    {
+      "id": "sent_39",
+      "description": "And they took the will of all the others that live and breathe in these tunnels."
+    },
+    {
+      "id": "sent_40",
+      "description": "Now a terrible army is forged of both factions and they walk under the banner of this K'Varn."
+    },
+    {
+      "id": "sent_41",
+      "description": "\u275e Clarota expresses a deep desire to free his people in the hope that they will allow him to rejoin the colony, his family."
+    },
+    {
+      "id": "sent_42",
+      "description": "Vox Machina wants to know if they can jury-rig a helmet like Clarota's for themselves, but Clarota says they don't need it."
+    },
+    {
+      "id": "sent_43",
+      "description": "Grog brings out a large bronze pot from the bag of holding and wears it on his head."
+    },
+    {
+      "id": "sent_44",
+      "description": "Percy negotiates free passage for their help to which Clarota agrees."
+    },
+    {
+      "id": "sent_45",
+      "description": "Clarota suggests that they attack the duergar warcamp and capture their general so that Clarota can \"pry\" him for information on the stronghold below."
+    },
+    {
+      "id": "sent_46",
+      "description": "But Clarota warns that since they have seen Vax, they will be prepared."
+    },
+    {
+      "id": "sent_47",
+      "description": "While they are strategizing how to attack the warcamp, Pike mentions that she experienced a vision where she was pulled down towards the mines, into the tunnels where the dwarves were working, passed the goblinoid creatures and passed a great underground lake, passed a jagged onyx-colored fortress framed in molten rock, passed a field of broken glass and bone."
+    },
+    {
+      "id": "sent_48",
+      "description": "The group briefly considers exploring the lake to see if that yields a way around the duergar warcamp, but Clarota warns that the ancient creature in the lake is best not tampered with."
+    },
+    {
+      "id": "sent_49",
+      "description": "Percy suggests blinding the members in the camp and Clarota mentions that the deep dwarves hate light."
+    },
+    {
+      "id": "sent_50",
+      "description": "Keyleth wants to enchant the flying carpet with a light spell that blinds the duergar as they fly over."
+    },
+    {
+      "id": "sent_51",
+      "description": "Vax asks if he could fight blindfolded without being affected, Clarota is unsure."
+    },
+    {
+      "id": "sent_52",
+      "description": "Scanlan has a ring of mind shielding which Clarota assures would help against psionic influence."
+    },
+    {
+      "id": "sent_53",
+      "description": "Vax suggests that an invisible Scanlan infiltrate the warcamp again and blind the illithid but Clarota reminds them that this would not affect the duergar already under its control."
+    },
+    {
+      "id": "sent_54",
+      "description": "The party finally decides on a two-pronged plan."
+    },
+    {
+      "id": "sent_55",
+      "description": "Vax and Scanlan will sneak in to kill the illithid, while the rest of the party creates a distraction and try to blind them with light."
+    },
+    {
+      "id": "sent_56",
+      "description": "After an uncomfortable sleep filled with unsettling dreams due to Clarota's presence (Pike even wakes up in a cold sweat), the party wakes to the ground rumbling."
+    },
+    {
+      "id": "sent_57",
+      "description": "Scanlan asks Clarota what it is and he says they are creatures and it's best to stay still."
+    },
+    {
+      "id": "sent_58",
+      "description": "The party holds still until the rumbling subsides."
+    },
+    {
+      "id": "sent_59",
+      "description": "When the danger passes Clarota explains that some creatures can detect movement in the sound."
+    }
+  ],
+  "causal_links": [
+    {
+      "cause": "sent_10",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_27",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_50",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_24",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_28",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_24",
+      "effect": "sent_25",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_42",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_28",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_30",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_27",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_32",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_31",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_29",
+      "effect": "sent_33",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_32",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_30",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_31",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_34",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_36",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_37",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_36",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_39",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_38",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_44",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_41",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_35",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_40",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_43",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_40",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_42",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_39",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_45",
+      "effect": "sent_46",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_38",
+      "effect": "sent_41",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_46",
+      "effect": "sent_53",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_45",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_46",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_44",
+      "effect": "sent_45",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_51",
+      "effect": "sent_53",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_47",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_51",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_50",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_48",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_52",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_49",
+      "effect": "sent_50",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_49",
+      "effect": "sent_51",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_49",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_49",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_57",
+      "effect": "sent_58",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_54",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_56",
+      "effect": "sent_58",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_58",
+      "effect": "sent_59",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_56",
+      "effect": "sent_57",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_53",
+      "effect": "sent_55",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_53",
+      "effect": "sent_54",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_57",
+      "effect": "sent_59",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_56",
+      "effect": "sent_59",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_59",
+      "effect": "sent_58",
+      "strength": "direct"
+    }
+  ],
+  "metadata": {
+    "pre_filter_links": 305,
+    "post_filter_links": 87,
+    "filter_model": "gpt-5.4-mini"
+  }
+}

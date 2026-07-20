@@ -1,3 +1,652 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:c512ba9f7b82c26f1ef1039a9dacb5ac5434ba4455fa1e25ad92263a99b8d125
-size 26925
+{
+  "events": [
+    {
+      "id": "sent_0",
+      "description": "The session resumes with Matt recapping the party\u2019s mission and the chaos that brought them to this point: the heroes were hired to enter Kraghammer and find Lady Kima of Vord, the famed halfling paladin of Bahamut who had vanished after sensing evil beneath the city."
+    },
+    {
+      "id": "sent_1",
+      "description": "Their search led them into the Mithril mines, where they discovered strange subterranean incursions, battled umber hulks, and were ambushed by duergar and an intellect devourer."
+    },
+    {
+      "id": "sent_2",
+      "description": "That creature had attacked Grog and reduced his Intelligence to zero, leaving him catatonic and effectively brain-dead when the previous session ended."
+    },
+    {
+      "id": "sent_3",
+      "description": "Before diving back into the action, the cast reintroduces their characters in a playful, self-aware roll call."
+    },
+    {
+      "id": "sent_4",
+      "description": "Marisha introduces Keyleth, Air Ashari druid of the Circle of the Moon; Orion presents Tiberius Stormwind, the dragonborn sorcerer; Sam boasts as Scanlan Shorthalt, the charming gnome bard; Laura introduces Vex\u2019ahlia and her beloved bear Trinket; Travis declares Grog Strongjaw, now tragically reduced to \u201capplesauce\u201d; and Matt notes Liam\u2019s delayed arrival and Ashley\u2019s absence."
+    },
+    {
+      "id": "sent_5",
+      "description": "The group also spends time jokingly plugging their other projects and voice roles before Matt steers the table back to the game."
+    },
+    {
+      "id": "sent_6",
+      "description": "The party is still deep underground in a vast, dark cavern beside a subterranean river and a series of waterfalls."
+    },
+    {
+      "id": "sent_7",
+      "description": "They had just survived the fight with the umber hulks thanks to clever use of Polymorph and tactics, but Grog had then charged toward a light source, stumbled into a duergar ambush, and been mentally destroyed by the intellect devourer."
+    },
+    {
+      "id": "sent_8",
+      "description": "The scene opens with Grog collapsed face-down and unresponsive while the last of the duergar are dealt with."
+    },
+    {
+      "id": "sent_9",
+      "description": "The others rush to him in panic, slapping him, shouting at him, and jokingly suggesting crude remedies."
+    },
+    {
+      "id": "sent_10",
+      "description": "Taliesin\u2019s character performs a medical examination and confirms that Grog has little physical damage but is completely catatonic."
+    },
+    {
+      "id": "sent_11",
+      "description": "The group inspects the remains of the intellect devourer, learning that it was a strange, rubbery, brain-like creature with bestial legs and a body larger than a normal brain should be."
+    },
+    {
+      "id": "sent_12",
+      "description": "The party quickly realizes they may need magical help to restore Grog, but Keyleth\u2019s player notes that she would need time to prepare the right spell."
+    },
+    {
+      "id": "sent_13",
+      "description": "As they debate what to do, Grog adds a bit of comic relief by flatulating, prompting more jokes about \u201cass clouds\u201d and constitution saves."
+    },
+    {
+      "id": "sent_14",
+      "description": "The cavern\u2019s scale is described as immense and dark, with multiple layers and no visible end beyond the party\u2019s light."
+    },
+    {
+      "id": "sent_15",
+      "description": "The group considers camping, but then remembers they still have a wounded duergar prisoner."
+    },
+    {
+      "id": "sent_16",
+      "description": "That prisoner turns out to be a female duergar, pale and bald, with clouded eyes and a badly injured shoulder."
+    },
+    {
+      "id": "sent_17",
+      "description": "Vex, who speaks Undercommon, takes the lead in interrogating her while the others hold her at knife point and keep her from escaping."
+    },
+    {
+      "id": "sent_18",
+      "description": "The interrogation is chaotic and comedic: the duergar claims she did nothing and that \u201cthe brain\u201d was responsible for Grog\u2019s condition, saying he is \u201cgone now\u201d and \u201cdead inside.\u201d She dismisses their concern and tells them to \u201cbury your dead weight,\u201d implying they should abandon Grog."
+    },
+    {
+      "id": "sent_19",
+      "description": "The party presses her for answers about how to fix him and who she works for, but she remains defiant."
+    },
+    {
+      "id": "sent_20",
+      "description": "To increase the pressure, Taliesin\u2019s character decides to cauterize her wounds with a gunshot and the heated barrel, causing a loud blast that echoes through the cavern and visibly intimidates her."
+    },
+    {
+      "id": "sent_21",
+      "description": "Orion\u2019s character adds to the absurdity by using Mage Hand to poke her in the face, which she tries and fails to avoid."
+    },
+    {
+      "id": "sent_22",
+      "description": "Under this combined intimidation, the duergar finally gives a more revealing answer: she calls the party \u201csurface-slime,\u201d says they have already fallen, and declares that \u201cthe Master\u2019s gathered the sheep\u201d and that they will all be harvested for \u201cK\u2019varn.\u201d The exchange ends on that ominous note, with the party left to interpret the cryptic warning and the possibility that a larger force is orchestrating the horrors beneath Kraghammer."
+    }
+  ],
+  "causal_links": [
+    {
+      "cause": "sent_0",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_13",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_18",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_19",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_0",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_22",
+      "strength": "direct"
+    }
+  ],
+  "reasons": {
+    "sent_0|sent_1": "The mission to find Lady Kima leads directly into the search through the Mithril mines and the encounters there.",
+    "sent_0|sent_7": "The recap of the mission and prior chaos includes the sequence of surviving the umber hulks and then Grog being ambushed and mentally destroyed.",
+    "sent_0|sent_8": "Because the recap establishes Grog\u2019s condition at the end of the previous session, the next scene opens with him collapsed and unresponsive.",
+    "sent_0|sent_12": "The mission\u2019s ongoing danger and the recap of Grog\u2019s condition lead the party to realize they may need magical help to restore him.",
+    "sent_0|sent_15": "The recap of the mission\u2019s aftermath and current underground situation leads the group to consider camping before remembering the prisoner.",
+    "sent_1|sent_2": "The ambush by the intellect devourer directly caused Grog\u2019s Intelligence to drop to zero and left him catatonic.",
+    "sent_1|sent_7": "The search into the Mithril mines led to the encounters described here, including the umber hulk fight, duergar ambush, and intellect devourer attack.",
+    "sent_1|sent_8": "After being ambushed by the duergar and intellect devourer, the scene opens with Grog collapsed and the duergar being dealt with.",
+    "sent_1|sent_11": "Because the party was ambushed by the intellect devourer, they inspect its remains to understand what attacked Grog.",
+    "sent_1|sent_12": "The intellect devourer\u2019s attack on Grog makes the party realize they may need magical help to restore him.",
+    "sent_1|sent_18": "The duergar prisoner\u2019s claim that 'the brain' caused Grog\u2019s condition follows from the earlier intellect devourer ambush.",
+    "sent_3|sent_4": "The roll call follows directly from the cast reintroducing their characters before returning to the game.",
+    "sent_3|sent_5": "After the character introductions, the cast continues with joking plugs before Matt steers play back to the session.",
+    "sent_4|sent_3": "The character introductions happen because the session is resuming and the table is reintroducing the party before returning to the action.",
+    "sent_4|sent_5": "The roll call naturally leads into the cast joking about other projects before Matt redirects play back to the game.",
+    "sent_6|sent_14": "Being deep underground in a cavern explains the cavern\u2019s immense, dark setting.",
+    "sent_6|sent_15": "The party\u2019s location in the cavern leads them to consider whether to camp there.",
+    "sent_6|sent_16": "The cavern scene includes the wounded duergar prisoner they remember while deciding what to do next.",
+    "sent_5|sent_3": "Matt\u2019s return to the game after the joking directly leads into the cast\u2019s character roll call.",
+    "sent_5|sent_4": "The playful plugging and table banter are part of the reintroduction of the characters and players.",
+    "sent_5|sent_6": "Matt steering the table back to the game resumes the in-world scene, which is then described as the party being underground.",
+    "sent_5|sent_7": "Returning from the off-topic joking leads back into the recap of what had just happened in the adventure.",
+    "sent_8|sent_9": "Grog being collapsed and unresponsive prompts the others to rush to him in panic.",
+    "sent_8|sent_10": "His unresponsive state leads the party to examine him medically to determine the extent of the damage.",
+    "sent_8|sent_12": "Because Grog is catatonic, the party realizes they may need magical help to restore him.",
+    "sent_8|sent_13": "Grog\u2019s collapsed state is followed by him flatulating, which becomes comic relief during the scene.",
+    "sent_8|sent_15": "With Grog down and the immediate fight ending, the group considers camping before remembering the prisoner.",
+    "sent_8|sent_18": "Grog\u2019s condition is what the duergar later explains and comments on during the interrogation.",
+    "sent_8|sent_19": "Her claim about Grog\u2019s condition leads the party to press her for how to fix him and who she works for.",
+    "sent_7|sent_8": "Grog being mentally destroyed in the ambush directly leads to the scene opening with him collapsed and unresponsive.",
+    "sent_7|sent_9": "His catatonic state causes the others to rush to him in panic and try crude remedies.",
+    "sent_7|sent_10": "Because Grog was mentally destroyed, the party performs an examination to assess the damage and confirm his condition.",
+    "sent_7|sent_12": "Grog's brain damage leads the party to conclude they may need magical help to restore him.",
+    "sent_7|sent_13": "While they are debating how to deal with Grog's condition, he flatulates, creating the comic relief described.",
+    "sent_7|sent_18": "The intellect devourer\u2019s attack on Grog is the subject of the duergar\u2019s explanation that 'the brain' caused his condition.",
+    "sent_7|sent_19": "Because Grog is left in that state, the party presses the prisoner for how to fix him and who is responsible.",
+    "sent_7|sent_22": "The interrogation about Grog's condition and the pressure applied to the duergar culminate in her revealing the larger threat behind the attacks.",
+    "sent_2|sent_8": "Grog being mentally destroyed directly results in him being collapsed and unresponsive when the scene resumes.",
+    "sent_2|sent_9": "His catatonic state prompts the others to rush over in panic and try crude remedies.",
+    "sent_2|sent_10": "Because Grog was reduced to zero Intelligence, the party examines him to confirm the extent of the damage.",
+    "sent_2|sent_12": "His brain damage leads the party to conclude they may need magical help to restore him.",
+    "sent_2|sent_13": "Grog\u2019s catatonic condition is the setup for the later comic beat where he unexpectedly flatulates.",
+    "sent_2|sent_18": "The duergar\u2019s claim that the intellect devourer caused Grog\u2019s condition directly responds to and explains the source event.",
+    "sent_2|sent_19": "Her explanation that the brain caused Grog\u2019s state leads the party to press her for a way to fix him and for more information.",
+    "sent_12|sent_13": "Realizing Grog needs magical help leads directly into the group debating what to do, during which Grog flatulates and the scene turns comedic.",
+    "sent_12|sent_15": "Because Keyleth needs time to prepare the needed spell, the party considers camping while they wait.",
+    "sent_14|sent_6": "Describing the cavern\u2019s immense scale follows from the party being deep underground in that location.",
+    "sent_9|sent_10": "Their panic leads directly into examining Grog to assess what happened to him.",
+    "sent_9|sent_12": "Seeing Grog unresponsive prompts the group to consider magical help to restore him.",
+    "sent_9|sent_13": "Their frantic attempts to help and debate what to do set up the comic relief when Grog flatulates.",
+    "sent_9|sent_15": "After panicking over Grog, the group shifts to deciding whether to camp and what to do next.",
+    "sent_17|sent_19": "Vex\u2019s interrogation leads the party to press the duergar for answers about how to fix Grog and who she works for.",
+    "sent_17|sent_20": "The ongoing interrogation and lack of cooperation prompt the party to escalate pressure by intimidating her further.",
+    "sent_17|sent_21": "The interrogation scene\u2019s escalating tension leads Orion\u2019s character to add the Mage Hand poke as part of the intimidation.",
+    "sent_17|sent_22": "Vex\u2019s interrogation and the combined intimidation directly cause the duergar to finally reveal the ominous information about the Master and K\u2019varn.",
+    "sent_13|sent_3": "Grog\u2019s comic flatulence prompts the table to shift into more joking banter and playful reactions.",
+    "sent_13|sent_4": "The joke about Grog being \u201capplesauce\u201d is part of the character reintroduction banter that follows his flatulence.",
+    "sent_13|sent_5": "The ongoing joke-fueled banter leads into the cast plugging projects before Matt redirects play.",
+    "sent_13|sent_9": "Grog\u2019s flatulence triggers the others to react with more jokes and crude remedies.",
+    "sent_10|sent_12": "The medical exam confirms Grog is catatonic, which leads the party to conclude they may need magical help to restore him.",
+    "sent_10|sent_13": "Confirming Grog is otherwise physically fine but catatonic sets up the ensuing debate, during which his flatulence becomes comic relief.",
+    "sent_10|sent_15": "Once the exam shows Grog is catatonic, the party starts considering next steps like camping and dealing with the prisoner.",
+    "sent_15|sent_16": "Remembering the wounded duergar prisoner leads directly to identifying who that prisoner is.",
+    "sent_15|sent_17": "Once they recall the prisoner, they interrogate her to decide what to do next.",
+    "sent_15|sent_18": "The interrogation produces the duergar\u2019s claims about Grog and the situation.",
+    "sent_15|sent_19": "Her defiance prompts the party to keep pressing her for answers.",
+    "sent_15|sent_20": "Because she stays defiant, they escalate pressure by injuring her to intimidate her.",
+    "sent_15|sent_21": "The ongoing interrogation and intimidation lead Orion\u2019s character to add the Mage Hand poke.",
+    "sent_15|sent_22": "The combined intimidation culminates in her revealing the ominous warning about K\u2019varn.",
+    "sent_18|sent_19": "Her dismissive claim that Grog is beyond help prompts the party to keep pressing her for a way to fix him and for information about her employer.",
+    "sent_18|sent_20": "Because she refuses to help and tells them to abandon Grog, the party escalates the interrogation by intimidating her further.",
+    "sent_18|sent_21": "The ongoing interrogation pressure leads another party member to add a mocking Mage Hand poke.",
+    "sent_18|sent_22": "Her defiant, unhelpful response sets up the later intimidation that finally forces her to reveal the ominous information.",
+    "sent_11|sent_12": "Inspecting the intellect devourer helps the party understand what attacked Grog and leads them to conclude they may need magical help to restore him.",
+    "sent_11|sent_18": "Learning the creature\u2019s appearance and nature supports the later interrogation where the duergar identifies 'the brain' as responsible for Grog\u2019s condition.",
+    "sent_11|sent_19": "The inspection and resulting understanding of the intellect devourer motivate the party to question the prisoner about how to fix Grog and who is behind it.",
+    "sent_11|sent_22": "Examining the intellect devourer contributes to the party\u2019s realization that a larger force is involved, which is later reinforced by the duergar\u2019s ominous explanation about 'the Master' and K\u2019varn.",
+    "sent_16|sent_17": "Identifying the prisoner as a duergar leads directly to Vex interrogating her.",
+    "sent_16|sent_18": "Once the prisoner is identified and interrogated, she responds with claims about the brain and Grog's condition.",
+    "sent_16|sent_19": "Her defiant answers prompt the party to keep pressing her for more information.",
+    "sent_16|sent_20": "Her resistance leads the party to escalate intimidation by cauterizing her wounds.",
+    "sent_16|sent_21": "The ongoing interrogation and intimidation prompt Orion's character to add the Mage Hand poke.",
+    "sent_16|sent_22": "The combined intimidation of the interrogation leads her to finally reveal the ominous warning about the Master and K'varn.",
+    "sent_22|sent_0": "The duergar\u2019s ominous warning about a larger force and K\u2019varn ties back to the party\u2019s original mission and the evil beneath Kraghammer.",
+    "sent_22|sent_1": "Her mention of the Master and K\u2019varn is a continuation of the subterranean threat the party uncovered in the mines.",
+    "sent_22|sent_2": "The source follows from the earlier intellect devourer attack that left Grog catatonic.",
+    "sent_22|sent_12": "The duergar\u2019s cryptic warning reinforces that Grog likely needs magical help and that the situation is more serious than a simple injury.",
+    "sent_20|sent_22": "The gunshot and cauterizing intimidation escalates the interrogation, directly prompting the duergar to break and reveal the ominous information about the Master and K'varn.",
+    "sent_19|sent_20": "Their continued questioning and her defiance prompt the party to escalate intimidation by cauterizing her wounds.",
+    "sent_19|sent_21": "The interrogation pressure leads Orion\u2019s character to add further intimidation by poking her with Mage Hand.",
+    "sent_19|sent_22": "The combined intimidation from their questioning and threats causes her to finally reveal the ominous warning about the Master and K\u2019varn.",
+    "sent_21|sent_22": "The Mage Hand poke adds to the intimidation during the interrogation, helping pressure the duergar into giving the more revealing answer."
+  }
+}

@@ -1,3 +1,437 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:53125251876adc31efa0e53809725c88be1372b3cf31db4838b6df34afd462db
-size 11144
+{
+  "events": [
+    {
+      "id": "sent_0",
+      "description": "The session resumes with Matt recapping the party\u2019s mission in Kraghammer: they were hired to find Lady Kima of Vord, the famed halfling paladin of Bahamut, who vanished after sensing evil beneath the city."
+    },
+    {
+      "id": "sent_1",
+      "description": "The trail led them into the Mithril mines, where they discovered strange subterranean incursions, battled umber hulks, and were ambushed by duergar and an intellect devourer."
+    },
+    {
+      "id": "sent_2",
+      "description": "That creature attacked Grog directly, reducing his intelligence to zero and leaving him catatonic."
+    },
+    {
+      "id": "sent_3",
+      "description": "The recap ends on that grim note, with the table jokingly introducing the characters and catching up after technical difficulties."
+    },
+    {
+      "id": "sent_4",
+      "description": "The introductions are full of the cast\u2019s usual banter."
+    },
+    {
+      "id": "sent_5",
+      "description": "Marisha introduces Keyleth, the Air Ashari druid; Orion introduces Tiberius, the dragonborn sorcerer; Sam presents Scanlan, the vain and charming bard; Laura introduces Vex\u2019ahlia and proudly praises Trinket; Travis introduces Grog, now tragically reduced to \u201cbrain made of applesauce\u201d; and Matt notes Liam\u2019s delayed arrival and Ashley\u2019s absence."
+    },
+    {
+      "id": "sent_6",
+      "description": "The group also plugs various projects and games before settling back into the action."
+    },
+    {
+      "id": "sent_7",
+      "description": "When play resumes, the party is standing in a dark subterranean cavern near a deep underground river and a cliff edge."
+    },
+    {
+      "id": "sent_8",
+      "description": "The last duergar have been defeated, and Grog lies face-down and unresponsive after the intellect devourer\u2019s attack."
+    },
+    {
+      "id": "sent_9",
+      "description": "The others rush to him in panic, slapping him, shouting at him, and jokingly suggesting increasingly absurd remedies."
+    },
+    {
+      "id": "sent_10",
+      "description": "Taliesin\u2019s character performs a medical examination and confirms that Grog has suffered no obvious physical trauma\u2014no bleeding, no visible wounds\u2014but is completely catatonic."
+    },
+    {
+      "id": "sent_11",
+      "description": "The remains of the intellect devourer are examined, revealing a slimy, rubbery, brain-like creature with strange reddish-brown limbs and a body larger than a normal brain, roughly the size of a small dog when intact."
+    },
+    {
+      "id": "sent_12",
+      "description": "The party quickly realizes they may need magical help to restore Grog, but Keyleth\u2019s player notes that she may have a spell for it, though she would need time to prepare it properly."
+    },
+    {
+      "id": "sent_13",
+      "description": "As they debate what to do, Grog unexpectedly lets out a fart, prompting more jokes and a brief discussion of whether the stench might affect the group."
+    },
+    {
+      "id": "sent_14",
+      "description": "The cavern\u2019s layout is described as a vast, multi-tiered underground space with waterfalls and darkness stretching far beyond their light."
+    },
+    {
+      "id": "sent_15",
+      "description": "At this point, the group considers camping for the night, but Matt reminds them they are also holding a duergar prisoner."
+    },
+    {
+      "id": "sent_16",
+      "description": "The party had nearly forgotten her in the chaos."
+    },
+    {
+      "id": "sent_17",
+      "description": "They identify the captive as female, and Vex notes that she speaks Undercommon, which she can understand."
+    },
+    {
+      "id": "sent_18",
+      "description": "Matt describes the duergar as pale, bald, sunken-faced, with clouded white eyes and sharp yellow teeth."
+    },
+    {
+      "id": "sent_19",
+      "description": "The table briefly pauses for a real-world interruption when pizza and donuts arrive, much to everyone\u2019s delight, before returning to the interrogation plan."
+    },
+    {
+      "id": "sent_20",
+      "description": "The final exchange of the transcript centers on the prisoner\u2019s fate."
+    },
+    {
+      "id": "sent_21",
+      "description": "Scanlan argues that she is badly injured and should be healed just enough to talk, while Vex insists they should wait until after she gives them information."
+    },
+    {
+      "id": "sent_22",
+      "description": "Liam\u2019s character presses the issue, asking whether she is unconscious, and the group begins negotiating how to extract answers without giving away too much mercy."
+    },
+    {
+      "id": "sent_23",
+      "description": "The scene ends with the party poised between interrogation and triage, with Grog still brain-dead, a duergar captive in hand, and the dark mines stretching ahead."
+    }
+  ],
+  "causal_links": [
+    {
+      "cause": "sent_2",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_11",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_0",
+      "effect": "sent_1",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_3",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_8",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_2",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_2",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_1",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_4",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_5",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_4",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_5",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_6",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_3",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_14",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_7",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_9",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_6",
+      "effect": "sent_7",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_11",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_9",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_10",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_14",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_8",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_10",
+      "effect": "sent_12",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_13",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_16",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_18",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_12",
+      "effect": "sent_15",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_15",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_17",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_21",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_17",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_20",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_16",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_22",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_21",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_23",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_22",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_19",
+      "effect": "sent_20",
+      "strength": "direct"
+    },
+    {
+      "cause": "sent_23",
+      "effect": "sent_20",
+      "strength": "direct"
+    }
+  ],
+  "metadata": {
+    "pre_filter_links": 120,
+    "post_filter_links": 66,
+    "filter_model": "gpt-5.4-mini"
+  }
+}
