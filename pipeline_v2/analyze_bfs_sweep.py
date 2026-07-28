@@ -102,6 +102,11 @@ def run_bfs_sweep(episodes, k_values, out_dir, workers=8):
 
     # ── Save aggregated results ──────────────────────────────────────────
     json_path = os.path.join(out_dir, "bfs_sweep_results.json")
+    if os.path.exists(json_path):
+        existing = json.load(open(json_path))
+        existing = [r for r in existing if r['episode'] not in episodes]
+        all_results = existing + all_results
+
     with open(json_path, "w") as f:
         json.dump(all_results, f, indent=2)
 
@@ -141,8 +146,8 @@ def run_bfs_sweep(episodes, k_values, out_dir, workers=8):
 
         plt.figure(figsize=(10, 6))
         
-        # Sort K values for consistent coloring (put '∞' last)
-        k_keys = sorted(list(k_n_precisions.keys()), key=lambda x: 9999 if x == '∞' else int(x))
+        # Sort K values for consistent coloring (put 'unbounded' last)
+        k_keys = sorted(list(k_n_precisions.keys()), key=lambda x: 9999 if str(x) in ['∞', 'unbounded'] else int(x))
         
         for k in k_keys:
             n_vals = sorted(list(k_n_precisions[k].keys()))
