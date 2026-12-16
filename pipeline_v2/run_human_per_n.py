@@ -109,7 +109,7 @@ def run_human_per_n(episode_id, run_dir=None):
         fargs = FilterArgs()
         fargs.sg = sg_path
         fargs.out = sg_filt_path
-        fargs.workers = 16
+        fargs.workers = 4
         filter_cmd_run(fargs)
 
         sg_filtered = json.load(open(sg_filt_path))

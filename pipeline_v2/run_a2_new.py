@@ -148,7 +148,7 @@ def run_a2(episode_id, filtered_graph_path=None, out_dir=None):
             fargs = FilterArgs()
             fargs.sg = sg_path
             fargs.out = sg_filt_path
-            fargs.workers = 16
+            fargs.workers = 4
             from step4c_filter_summary import cmd_run
             cmd_run(fargs)
 

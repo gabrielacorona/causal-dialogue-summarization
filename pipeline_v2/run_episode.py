@@ -396,7 +396,7 @@ def run_episode(episode_id, skip_a5=False, run_causal_aware=False):
         fargs = FilterArgs()
         fargs.sg = sg_path
         fargs.out = sg_filt_path
-        fargs.workers = 16
+        fargs.workers = 4
         from step4c_filter_summary import cmd_run
         cmd_run(fargs)
 

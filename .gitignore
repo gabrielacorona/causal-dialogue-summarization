@@ -10,6 +10,8 @@
 __pycache__/
 *.pyc
 *.pyo
+.venv/
+venv/
 
 # Raw cache directory — stored as pipeline_v2/cache.tar.zst instead
 pipeline_v2/.api_cache/
